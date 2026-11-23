@@ -62,8 +62,11 @@ export function streak(today) {
   return n;
 }
 
-// ── 간격 반복(SRS). 틀린 항목은 1일 뒤에 다시 나오고, 맞힐 때마다 3 → 7 → 14일로 벌어진 뒤 졸업한다.
-const INTERVALS = [1, 3, 7, 14];
+// ── 간격 반복(SRS)
+// 틀리면 3일 뒤에 다시 나온다. 복습에서 맞히면 7일 뒤 한 번 더, 그것도 맞히면 졸업한다.
+// 복습에서 또 틀리면 다시 3일 뒤(다음 날로 당겨지지 않는다).
+const INTERVALS = [3, 7];
+const SRS_VERSION = 2;
 export const loadSrs = () => read("srs", {});
 export function updateSrs(key, correct, today) {
   const srs = loadSrs();
@@ -76,9 +79,26 @@ export function updateSrs(key, correct, today) {
   }
   write("srs", srs);
 }
-export function dueKeys(today) {
-  return Object.entries(loadSrs()).filter(([, v]) => v.due <= today).map(([k]) => k);
+// 예전 일정(다음 날 복습)으로 잡힌 항목을 새 규칙에 맞게 한 번만 옮긴다. 최소 이틀은 쉬게 한다.
+export function migrateSrs(today) {
+  if (read("srsVersion", 1) >= SRS_VERSION) return;
+  const srs = loadSrs();
+  const earliest = addDays(today, 2);
+  for (const k of Object.keys(srs)) {
+    srs[k] = { box: Math.min(srs[k].box, INTERVALS.length - 1), due: srs[k].due < earliest ? earliest : srs[k].due };
+  }
+  write("srs", srs);
+  write("srsVersion", SRS_VERSION);
 }
+// 복습할 때가 된 항목. 오래 기다린 것부터.
+export function dueKeys(today) {
+  return Object.entries(loadSrs())
+    .filter(([, v]) => v.due <= today)
+    .sort((a, b) => a[1].due.localeCompare(b[1].due) || a[0].localeCompare(b[0]))
+    .map(([k]) => k);
+}
+// 복습 일정이 잡혀 있는 모든 항목(아직 때가 안 된 것 포함)
+export const scheduledKeys = () => Object.keys(loadSrs());
 export function scheduledCount() {
   return Object.keys(loadSrs()).length;
 }

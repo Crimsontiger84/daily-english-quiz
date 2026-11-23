@@ -20,7 +20,7 @@ export function ReviewNote({ items, scheduled, onRemove, onBack, onRetry }) {
       h("h2", {}, "복습 노트"),
       h("span", { class: "view__count" }, `${items.length}개`)
     ),
-    h("p", { class: "view__lead" }, `틀린 표현은 1 → 3 → 7 → 14일 간격으로 오늘의 퀴즈에 다시 나옵니다. 현재 예약 ${scheduled}개.`),
+    h("p", { class: "view__lead" }, `틀린 표현은 3일 뒤 오늘의 퀴즈에 다시 나오고, 맞히면 7일 뒤 한 번 더 확인한 뒤 졸업합니다. 복습 문항은 하루 최대 3개입니다. 현재 예약 ${scheduled}개.`),
     items.length ? h("button", { class: "btn btn--primary btn--big", type: "button", onclick: onRetry }, `지금 다시 풀기 (${items.length}문항)`) : null,
     list
   );

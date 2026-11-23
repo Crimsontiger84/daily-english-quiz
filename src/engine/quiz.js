@@ -3,9 +3,10 @@
 // 구성(쉬운 것 → 어려운 것 순서)
 //   다이어리 6: 뜻 고르기 1 · 표현 고르기 1 · 빈칸 쓰기 2 · 영작 2
 //   구동사   4: 문장 빈칸 쓰기 2 · 문장 영작 2 (보기에서 고르는 문항 없음)
-// 복습 예정(due) 항목은 직접 써야 하는 문항 자리에 먼저 배치한다.
+// 복습 문항은 하루 최대 MAX_REVIEW개, 오래 기다린 것부터 낸다. 나머지는 새 문항.
 
 const RESET_HOUR = 8;
+const MAX_REVIEW = 3;
 
 function seededRandom(seedText) {
   let h = 1779033703 ^ seedText.length;
@@ -74,12 +75,26 @@ export function flattenPhrasals(groups) {
   );
 }
 
-// dueKeys: 복습 예정 항목의 키 목록. "word:<일기id>", "expr:<일기id>", "pv:<구동사 예문 id>"
-export function buildDailySet(date, diary, phrasalGroups, recentIds = [], dueKeys = []) {
+// dueKeys: 복습할 때가 된 항목의 키(오래된 순). "word:<일기id>", "expr:<일기id>", "pv:<구동사 예문 id>"
+// scheduled: 복습 일정이 잡힌 모든 키. 아직 때가 안 된 항목은 새 문항으로도 내지 않는다.
+export function buildDailySet(date, diary, phrasalGroups, recentIds = [], dueKeys = [], scheduled = []) {
   const rnd = seededRandom(date);
-  const avoid = new Set(recentIds);
-  const dueOf = (kind) => new Set(dueKeys.filter((k) => k.startsWith(`${kind}:`)).map((k) => k.slice(kind.length + 1)));
   const byNewest = diary.slice().sort((a, b) => b.id.localeCompare(a.id));
+  const pvs = flattenPhrasals(phrasalGroups);
+  const entry = new Map(diary.map((e) => [e.id, e]));
+  const pvIds = new Set(pvs.map((p) => p.id));
+  const idOf = (k) => k.slice(k.indexOf(":") + 1);
+  // 데이터가 바뀌어 낼 수 없게 된 복습 항목이 상한 자리를 막지 않도록 걸러 낸다.
+  const servable = (k) => {
+    const id = idOf(k);
+    if (k.startsWith("pv:")) return pvIds.has(id);
+    const e = entry.get(id);
+    if (!e) return false;
+    return k.startsWith("word:") ? !!(e.word && e.meaning) : !!(e.expr && e.exprKo);
+  };
+  const chosen = dueKeys.filter(servable).slice(0, MAX_REVIEW);
+  const avoid = new Set([...recentIds, ...scheduled.filter((k) => !chosen.includes(k)).map(idOf)]);
+  const dueOf = (kind) => new Set(chosen.filter((k) => k.startsWith(`${kind}:`)).map(idOf));
   const used = new Set();
   const byWord = (e) => (e.word ?? e.id).toLowerCase(); // 같은 표현이 하루에 두 번 나오지 않게
   const withWord = byNewest.filter((e) => e.word && e.meaning); // 단어 없이 주요 표현만 있는 날도 있다
@@ -90,7 +105,8 @@ export function buildDailySet(date, diary, phrasalGroups, recentIds = [], dueKey
   const clozes = pick(clozePool.slice(0, 10), wordDue.size ? 0 : 1, rnd, { avoid, used, key: byWord });
   clozes.push(...pick(clozePool, 2 - clozes.length, rnd, { avoid, due: wordDue, used, key: byWord }));
   // ── 다이어리: 4지선다 2
-  const mcs = pick(withWord, 2, rnd, { avoid, used, key: byWord });
+  // 빈칸 예문이 없는 단어의 복습은 고르기 문항으로 낸다.
+  const mcs = pick(withWord, 2, rnd, { avoid, due: wordDue, used, key: byWord });
   // ── 다이어리: 영작 2
   const writes = pick(byNewest.filter((e) => e.expr && e.exprKo), 2, rnd, { avoid, due: dueOf("expr"), used: new Set(clozes.map((c) => c.item.id)) });
 
@@ -100,13 +116,13 @@ export function buildDailySet(date, diary, phrasalGroups, recentIds = [], dueKey
   const [m1, m2] = mcs.map((m) => m.item);
   const diaryQs = [
     {
-      id: `d-meaning-${m1.id}`, src: m1.id, srs: `word:${m1.id}`, part: "diary", type: "choice",
+      id: `d-meaning-${m1.id}`, src: m1.id, srs: `word:${m1.id}`, part: "diary", type: "choice", review: mcs[0].review,
       label: "오늘의 단어 · 뜻 고르기", ask: "이 표현의 뜻은?",
       text: m1.word, choices: options(m1.meaning, meanings, rnd), answer: m1.meaning,
       full: `${m1.word} — ${m1.meaning}`, explain: m1.cloze ? parseCloze(m1.cloze).full : null, from: from(m1),
     },
     {
-      id: `d-word-${m2.id}`, src: m2.id, srs: `word:${m2.id}`, part: "diary", type: "choice",
+      id: `d-word-${m2.id}`, src: m2.id, srs: `word:${m2.id}`, part: "diary", type: "choice", review: mcs[1].review,
       label: "오늘의 단어 · 표현 고르기", ask: "이 뜻에 맞는 표현은?",
       text: m2.meaning, choices: options(m2.word, words, rnd), answer: m2.word,
       full: `${m2.word} — ${m2.meaning}`, explain: m2.cloze ? parseCloze(m2.cloze).full : null, from: from(m2),
@@ -123,7 +139,6 @@ export function buildDailySet(date, diary, phrasalGroups, recentIds = [], dueKey
   ];
 
   // ── 구동사 4: 복습 예정 항목은 직접 쓰는 자리(전치사 쓰기, 영작)에 먼저 넣는다.
-  const pvs = flattenPhrasals(phrasalGroups);
   // 구동사는 문장에 따라 뜻이 달라지므로 보기에서 고르는 문항은 내지 않는다.
   // 항상 문장 전체와 그 문장에서의 뜻(해석)을 보여 주고, 빈칸을 직접 쓰거나 문장을 통째로 쓴다.
   const picked = pick(pvs, 4, rnd, { avoid, due: dueOf("pv"), key: (p) => p.phrase });

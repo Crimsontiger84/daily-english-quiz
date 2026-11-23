@@ -9,7 +9,7 @@ import * as store from "./engine/store.js";
 
 const app = document.getElementById("app");
 const today = todayKey(); // 학습일: 오전 8시에 바뀐다
-const SET_VERSION = 3; // 문항 구성을 바꿀 때 올린다
+const SET_VERSION = 4; // 문항 구성을 바꿀 때 올린다
 let day; // {date, questions, answers: [{correct, your}], done}
 
 async function loadJson(path) {
@@ -84,7 +84,8 @@ async function init() {
       loadJson("docs/data/diary.json"),
       loadJson("docs/data/phrasal_verbs.json"),
     ]);
-    const set = buildDailySet(today, diary.entries, phrasal.groups, store.recentSrcIds(), store.dueKeys(today));
+    store.migrateSrs(today);
+    const set = buildDailySet(today, diary.entries, phrasal.groups, store.recentSrcIds(), store.dueKeys(today), store.scheduledKeys());
     day = { ...set, v: SET_VERSION, answers: [], done: false };
     store.saveDay(day); // 하루 1세트 캐싱
   }
