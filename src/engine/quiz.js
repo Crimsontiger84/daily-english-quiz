@@ -1,12 +1,15 @@
-// 하루 10문항 세트 생성기. 같은 "학습일"에는 항상 같은 세트가 나온다(날짜 시드).
-// 학습일은 오전 8시에 바뀐다.
-// 구성(쉬운 것 → 어려운 것 순서)
-//   다이어리 6: 뜻 고르기 1 · 표현 고르기 1 · 빈칸 쓰기 2 · 영작 2
-//   구동사   4: 문장 빈칸 쓰기 2 · 문장 영작 2 (보기에서 고르는 문항 없음)
-// 복습 문항은 하루 최대 MAX_REVIEW개, 오래 기다린 것부터 낸다. 나머지는 새 문항.
+// 하루 10문항 세트 생성기. 같은 "학습일"에는 항상 같은 세트가 나온다(날짜 시드). 학습일은 오전 8시에 바뀐다.
+// 자료: docs/data/study.json — Aartie 수업 PDF + AI 복습 학습지에서 뽑은 문항(최근 한 달)
+// 구성(쉬운 것 → 어려운 것): 수업 표현 빈칸 3 · 문법 패턴 빈칸 3 · 내 실수 고치기 4
+// 기준 자료: "전날 학습지" — 오늘 날짜보다 앞선 가장 최근 AI 복습 학습지. 오늘 아침 새로 생긴 자료는 다음 날 퀴즈에 쓴다.
+// 출제 순서: ① 복습할 때가 된 문항(하루 최대 3개) ② 전날 학습지 문항 ③ 아직 안 본 문항, 최신 자료부터 ④ 이미 본 문항(최근 5일 제외)
 
 const RESET_HOUR = 8;
 const MAX_REVIEW = 3;
+const WINDOW_DAYS = 31; // 이보다 오래된 자료는 새 문항으로 내지 않는다(복습은 예외)
+export const QUOTA = { cloze: 3, pattern: 3, fix: 4 };
+export const ORDER = ["cloze", "pattern", "fix"];
+export const LABEL = { cloze: "수업 표현 · 빈칸", pattern: "문법 패턴 · 빈칸", fix: "내 실수 고치기" };
 
 function seededRandom(seedText) {
   let h = 1779033703 ^ seedText.length;
@@ -32,131 +35,103 @@ function shuffle(list, rnd) {
   return a;
 }
 
-// 복습 예정 항목 → 최근에 안 나온 항목 → 나머지 순으로 count개를 고른다.
-function pick(pool, count, rnd, { avoid, due = new Set(), used = new Set(), key = (x) => x.id }) {
-  const out = [];
-  const take = (list) => {
-    for (const item of shuffle(list, rnd)) {
-      if (out.length >= count) return;
-      if (used.has(key(item))) continue;
-      used.add(key(item));
-      out.push({ item, review: due.has(item.id) });
-    }
-  };
-  take(pool.filter((x) => due.has(x.id)));
-  take(pool.filter((x) => !avoid.has(x.id)));
-  take(pool);
-  return out;
-}
-
-function parseCloze(cloze) {
-  const m = cloze.match(/\{\{(.+?)\}\}/);
-  return { text: cloze.replace(/\{\{.+?\}\}/, "_____"), answer: m[1], full: cloze.replace(/\{\{(.+?)\}\}/, "$1") };
-}
-
-// 보기 4개: 정답 + 서로 다른 오답 3개
-function options(answer, candidates, rnd) {
-  const wrong = shuffle([...new Set(candidates)].filter((c) => c !== answer), rnd).slice(0, 3);
-  return shuffle([answer, ...wrong], rnd);
-}
-
 export function todayKey(now = new Date()) {
   const d = new Date(now.getTime() - RESET_HOUR * 3600 * 1000);
   const p = (n) => String(n).padStart(2, "0");
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
 }
 
-export function flattenPhrasals(groups) {
-  return groups.flatMap((g) =>
-    g.examples.map(([cloze, ko], i) => ({
-      id: `${g.phrase.replace(/\s+/g, "-")}-${i + 1}`,
-      phrase: g.phrase, meaning: g.meaning, cloze, ko,
-    }))
-  );
+function shiftDate(dateKey, days) {
+  const d = new Date(`${dateKey}T12:00:00`);
+  d.setDate(d.getDate() + days);
+  const p = (n) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
 }
 
-// dueKeys: 복습할 때가 된 항목의 키(오래된 순). "word:<일기id>", "expr:<일기id>", "pv:<구동사 예문 id>"
-// scheduled: 복습 일정이 잡힌 모든 키. 아직 때가 안 된 항목은 새 문항으로도 내지 않는다.
-export function buildDailySet(date, diary, phrasalGroups, recentIds = [], dueKeys = [], scheduled = []) {
-  const rnd = seededRandom(date);
-  const byNewest = diary.slice().sort((a, b) => b.id.localeCompare(a.id));
-  const pvs = flattenPhrasals(phrasalGroups);
-  const entry = new Map(diary.map((e) => [e.id, e]));
-  const pvIds = new Set(pvs.map((p) => p.id));
-  const idOf = (k) => k.slice(k.indexOf(":") + 1);
-  // 데이터가 바뀌어 낼 수 없게 된 복습 항목이 상한 자리를 막지 않도록 걸러 낸다.
-  const servable = (k) => {
-    const id = idOf(k);
-    if (k.startsWith("pv:")) return pvIds.has(id);
-    const e = entry.get(id);
-    if (!e) return false;
-    return k.startsWith("word:") ? !!(e.word && e.meaning) : !!(e.expr && e.exprKo);
+// "review-2026-12-08" / "2026-12-02" → "2026-12-08" / "2026-12-02"
+export const lessonDate = (lessonId) => lessonId.slice(-10);
+
+function parseCloze(sentence) {
+  const m = sentence.match(/\{\{(.+?)\}\}/);
+  return {
+    text: sentence.replace(/\{\{.+?\}\}/, "_____"),
+    answer: m[1],
+    full: sentence.replace(/\{\{(.+?)\}\}/, "$1"),
   };
-  const chosen = dueKeys.filter(servable).slice(0, MAX_REVIEW);
-  const avoid = new Set([...recentIds, ...scheduled.filter((k) => !chosen.includes(k)).map(idOf)]);
-  const dueOf = (kind) => new Set(chosen.filter((k) => k.startsWith(`${kind}:`)).map(idOf));
-  const used = new Set();
-  const byWord = (e) => (e.word ?? e.id).toLowerCase(); // 같은 표현이 하루에 두 번 나오지 않게
-  const withWord = byNewest.filter((e) => e.word && e.meaning); // 단어 없이 주요 표현만 있는 날도 있다
+}
 
-  // ── 다이어리: 빈칸 쓰기 2 (복습 예정 우선, 없으면 1번은 최근 일기 10건에서)
-  const clozePool = withWord.filter((e) => e.cloze);
-  const wordDue = dueOf("word");
-  const clozes = pick(clozePool.slice(0, 10), wordDue.size ? 0 : 1, rnd, { avoid, used, key: byWord });
-  clozes.push(...pick(clozePool, 2 - clozes.length, rnd, { avoid, due: wordDue, used, key: byWord }));
-  // ── 다이어리: 4지선다 2
-  // 빈칸 예문이 없는 단어의 복습은 고르기 문항으로 낸다.
-  const mcs = pick(withWord, 2, rnd, { avoid, due: wordDue, used, key: byWord });
-  // ── 다이어리: 영작 2
-  const writes = pick(byNewest.filter((e) => e.expr && e.exprKo), 2, rnd, { avoid, due: dueOf("expr"), used: new Set(clozes.map((c) => c.item.id)) });
+export function toQuestion(item, lesson, review = false) {
+  const base = {
+    id: `q-${item.id}`, src: item.id, srs: `item:${item.id}`, part: item.type, label: LABEL[item.type],
+    review, ko: item.ko, explain: item.tip, topic: item.topic, from: lesson?.title ?? "",
+  };
+  if (item.type === "fix") {
+    return { ...base, type: "fix", wrong: item.wrong, model: item.answer, accept: item.accept ?? [], hint: item.tip };
+  }
+  const c = parseCloze(item.sentence);
+  // 빈칸 정답과 같은 자리에 들어갈 수 있는 다른 정답은, 문장 전체 비교용으로 바꿔 둔다.
+  return {
+    ...base, type: "cloze", ...c, accept: item.accept ?? [],
+    hint: item.type === "pattern" ? `패턴: ${item.topic}` : `첫 글자: ${c.answer[0]} (${c.answer.replace(/\s/g, "").length}글자)`,
+  };
+}
 
-  const from = (e) => (e.title ? `${e.id} · ${e.title}` : e.id);
-  const meanings = withWord.map((e) => e.meaning);
-  const words = withWord.map((e) => e.word);
-  const [m1, m2] = mcs.map((m) => m.item);
-  const diaryQs = [
-    {
-      id: `d-meaning-${m1.id}`, src: m1.id, srs: `word:${m1.id}`, part: "diary", type: "choice", review: mcs[0].review,
-      label: "오늘의 단어 · 뜻 고르기", ask: "이 표현의 뜻은?",
-      text: m1.word, choices: options(m1.meaning, meanings, rnd), answer: m1.meaning,
-      full: `${m1.word} — ${m1.meaning}`, explain: m1.cloze ? parseCloze(m1.cloze).full : null, from: from(m1),
-    },
-    {
-      id: `d-word-${m2.id}`, src: m2.id, srs: `word:${m2.id}`, part: "diary", type: "choice", review: mcs[1].review,
-      label: "오늘의 단어 · 표현 고르기", ask: "이 뜻에 맞는 표현은?",
-      text: m2.meaning, choices: options(m2.word, words, rnd), answer: m2.word,
-      full: `${m2.word} — ${m2.meaning}`, explain: m2.cloze ? parseCloze(m2.cloze).full : null, from: from(m2),
-    },
-    ...clozes.map(({ item: e, review }) => ({
-      id: `d-cloze-${e.id}`, src: e.id, srs: `word:${e.id}`, part: "diary", type: "cloze", review,
-      label: "오늘의 단어 · 빈칸 쓰기", ...parseCloze(e.cloze),
-      ko: e.clozeKo, hint: `기본형: ${e.word}`, explain: `${e.word} — ${e.meaning}`, from: from(e),
-    })),
-    ...writes.map(({ item: e, review }) => ({
-      id: `d-write-${e.id}`, src: e.id, srs: `expr:${e.id}`, part: "diary", type: "write", review,
-      label: "영어 표현 · 영작", ko: e.exprKo, model: e.expr, hint: `첫 두 단어: ${e.expr.split(" ").slice(0, 2).join(" ")} …`, from: from(e),
-    })),
-  ];
+// study: {lessons, items}. opts: recentIds(최근 5일), seenIds(지금까지 본 것), dueKeys(오래된 순), scheduled(복습 예약 전부)
+export function buildDailySet(date, study, { recentIds = [], seenIds = [], dueKeys = [], scheduled = [] } = {}) {
+  const rnd = seededRandom(date);
+  const lessons = new Map(study.lessons.map((l) => [l.id, l]));
+  const byId = new Map(study.items.map((it) => [it.id, it]));
+  const idOf = (k) => k.slice(k.indexOf(":") + 1);
 
-  // ── 구동사 4: 복습 예정 항목은 직접 쓰는 자리(전치사 쓰기, 영작)에 먼저 넣는다.
-  // 구동사는 문장에 따라 뜻이 달라지므로 보기에서 고르는 문항은 내지 않는다.
-  // 항상 문장 전체와 그 문장에서의 뜻(해석)을 보여 주고, 빈칸을 직접 쓰거나 문장을 통째로 쓴다.
-  const picked = pick(pvs, 4, rnd, { avoid, due: dueOf("pv"), key: (p) => p.phrase });
-  const pvQs = [
-    ...picked.slice(0, 2).map(({ item: p, review }) => {
-      const c = parseCloze(p.cloze);
-      return {
-        id: `p-cloze-${p.id}`, src: p.id, srs: `pv:${p.id}`, part: "phrasal", type: "cloze", review,
-        label: "구동사 · 문장 빈칸 쓰기", ...c, ko: p.ko,
-        hint: `첫 글자: ${c.answer[0]} (${c.answer.length}글자)`, explain: `${p.phrase} — ${p.meaning}`,
-      };
-    }),
-    ...picked.slice(2).map(({ item: p, review }) => ({
-      id: `p-write-${p.id}`, src: p.id, srs: `pv:${p.id}`, part: "phrasal", type: "write", review,
-      label: "구동사 · 문장 영작", ko: p.ko, model: parseCloze(p.cloze).full,
-      hint: `${p.phrase} 사용`, explain: `${p.phrase} — ${p.meaning}`,
-    })),
-  ];
+  // ① 복습: 오래 기다린 것부터, 지금 데이터에 남아 있는 것만, 하루 최대 3개
+  const chosen = dueKeys.filter((k) => k.startsWith("item:") && byId.has(idOf(k))).slice(0, MAX_REVIEW);
+  const reviewIds = new Set(chosen.map(idOf));
+  const blocked = new Set([...recentIds, ...scheduled.map(idOf)]); // 최근에 냈거나 복습 대기 중인 것은 새 문항으로 안 낸다
+  const seen = new Set(seenIds);
+  const since = shiftDate(date, -WINDOW_DAYS);
+  // 오늘 날짜의 자료는 아직 공부 전이므로 제외한다(전날까지의 자료만).
+  const inWindow = (it) => lessonDate(it.lesson) >= since && lessonDate(it.lesson) < date;
+  const focus = focusLesson(study, date);
 
-  return { date, questions: [...diaryQs, ...pvQs] };
+  const picked = { cloze: [], pattern: [], fix: [] };
+  const usedTopics = new Set(); // 같은 표현·패턴이 하루에 두 번 나오지 않게
+  const take = (it, review) => {
+    const topic = `${it.type}:${it.topic}`;
+    if (picked[it.type].some((p) => p.item.id === it.id) || usedTopics.has(topic)) return false;
+    picked[it.type].push({ item: it, review });
+    usedTopics.add(topic);
+    return true;
+  };
+  for (const id of reviewIds) take(byId.get(id), true);
+
+  // ② 안 본 문항: 최신 자료부터(같은 자료 안에서는 섞어서) ③ 이미 본 문항: 섞어서
+  const fresh = study.items.filter((it) => inWindow(it) && !blocked.has(it.id) && !reviewIds.has(it.id));
+  const focused = shuffle(fresh.filter((it) => focus && it.lesson === focus.id), rnd);
+  const unseen = shuffle(fresh.filter((it) => !seen.has(it.id)), rnd)
+    .sort((a, b) => lessonDate(b.lesson).localeCompare(lessonDate(a.lesson)));
+  const again = shuffle(fresh.filter((it) => seen.has(it.id)), rnd);
+  const fallback = shuffle(study.items.filter((it) => !reviewIds.has(it.id)), rnd); // 자료가 너무 적을 때만
+
+  const fill = (type, quota) => {
+    for (const list of [focused, unseen, again, fallback]) {
+      for (const it of list) {
+        if (picked[type].length >= quota) return;
+        if (it.type === type) take(it, false);
+      }
+    }
+  };
+  for (const type of ORDER) fill(type, QUOTA[type]);
+  // 어떤 유형이 모자라면 다른 유형으로 10문항을 채운다.
+  const total = () => ORDER.reduce((n, t) => n + picked[t].length, 0);
+  for (const type of ORDER) if (total() < 10) fill(type, picked[type].length + (10 - total()));
+
+  const questions = ORDER.flatMap((type) => picked[type].map(({ item, review }) => toQuestion(item, lessons.get(item.lesson), review)));
+  return { date, questions, focus: focus?.title ?? null };
+}
+
+// 기준이 되는 "전날 학습지": 오늘보다 앞선 날짜의 학습지 중 가장 최근 것(주말·휴일엔 마지막 학습지)
+export function focusLesson(study, date) {
+  return study.lessons
+    .filter((l) => l.kind === "review" && lessonDate(l.id) < date)
+    .sort((a, b) => lessonDate(b.id).localeCompare(lessonDate(a.id)))[0] ?? null;
 }

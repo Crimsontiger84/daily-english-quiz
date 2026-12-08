@@ -1,0 +1,83 @@
+"""퀴즈 데이터(docs/data/study.json) 규격 검사.
+
+study.json 은 Aartie 수업 PDF 와 AI 영어복습 학습지에서 뽑은 문항 모음이다.
+  lessons: [{id, title, kind: class|review, fileId, topics}]
+  items:   cloze/pattern → sentence({{빈칸}} 정확히 1개), fix → wrong/answer
+           공통: id, lesson, type, topic, ko, tip, accept(선택)
+
+사용법:
+  python scripts/check_data.py           # 요약
+  python scripts/check_data.py --check   # 오류가 있으면 종료 코드 1
+"""
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+DATA = Path(__file__).resolve().parent.parent / "docs" / "data" / "study.json"
+BLANK = re.compile(r"\{\{.+?\}\}")
+TYPES = {"cloze", "pattern", "fix"}
+
+
+def norm(s):
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9' ]", " ", s.lower().replace("’", "'"))).strip()
+
+
+def main():
+    data = json.loads(DATA.read_text(encoding="utf-8"))
+    lessons = {l["id"]: l for l in data["lessons"]}
+    errors = []
+    for l in data["lessons"]:
+        if not re.fullmatch(r"(review-)?\d{4}-\d{2}-\d{2}", l["id"]):
+            errors.append(f"lesson {l['id']}: id 형식 오류")
+        for k in ("title", "kind", "fileId"):
+            if not l.get(k):
+                errors.append(f"lesson {l['id']}: {k} 없음")
+
+    seen_ids, seen_text = set(), {}
+    for it in data["items"]:
+        iid = it.get("id", "?")
+        if iid in seen_ids:
+            errors.append(f"{iid}: id 중복")
+        seen_ids.add(iid)
+        if it.get("type") not in TYPES:
+            errors.append(f"{iid}: type 오류 {it.get('type')}")
+        if it.get("lesson") not in lessons:
+            errors.append(f"{iid}: 없는 lesson {it.get('lesson')}")
+        for k in ("topic", "ko", "tip"):
+            if not it.get(k):
+                errors.append(f"{iid}: {k} 없음")
+        if not isinstance(it.get("accept", []), list):
+            errors.append(f"{iid}: accept 는 배열이어야 함")
+        if it.get("type") == "fix":
+            if not it.get("wrong") or not it.get("answer"):
+                errors.append(f"{iid}: wrong/answer 없음")
+            elif norm(it["wrong"]) == norm(it["answer"]):
+                errors.append(f"{iid}: wrong 과 answer 가 같음")
+            text = it.get("answer", "")
+        else:
+            s = it.get("sentence", "")
+            if len(BLANK.findall(s)) != 1:
+                errors.append(f"{iid}: sentence 에 {{{{ }}}} 빈칸이 정확히 1개여야 함")
+            text = BLANK.sub(lambda m: m.group(0)[2:-2], s)
+        key = norm(text)
+        if key in seen_text:
+            errors.append(f"{iid}: {seen_text[key]} 와 같은 문장")
+        seen_text[key] = iid
+
+    by_type = Counter(it["type"] for it in data["items"])
+    by_lesson = Counter(it["lesson"] for it in data["items"])
+    print(f"자료 {len(lessons)}개, 문항 {len(data['items'])}개 ({', '.join(f'{t} {by_type[t]}' for t in sorted(TYPES))})")
+    for lid in sorted(lessons, key=lambda x: x[-10:]):
+        print(f"  {lessons[lid]['title']}: {by_lesson[lid]}문항")
+    for e in errors:
+        print("ERROR", e)
+    if errors and "--check" in sys.argv:
+        sys.exit(1)
+    if not errors:
+        print("OK")
+
+
+if __name__ == "__main__":
+    main()

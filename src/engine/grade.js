@@ -1,4 +1,4 @@
-// 채점. 빈칸·선택은 자동 채점, 영작은 유사도를 참고로 보여 주고 학습자가 스스로 판정한다.
+// 채점. 빈칸·선택은 자동 채점. 문장 고치기는 정답과 같으면 자동 정답, 다르면 모범 답안을 보고 스스로 판정한다.
 
 export function normalize(text) {
   return String(text ?? "")
@@ -12,6 +12,11 @@ export function normalize(text) {
 
 export function isExact(input, answer) {
   return normalize(input) === normalize(answer);
+}
+
+// 정답 또는 함께 인정하는 답 중 하나와 같으면 정답
+export function matchesAny(input, answers) {
+  return answers.filter(Boolean).some((a) => isExact(input, a));
 }
 
 // 모범 답안의 단어 중 내 답에 들어 있는 비율(0~1).

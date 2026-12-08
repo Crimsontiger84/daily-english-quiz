@@ -50,6 +50,9 @@ export function recordResult(date, score, total, srcIds) {
   write("history", [{ date, score, total, srcIds }, ...rest].slice(0, 60));
 }
 
+// 지금까지 이 기기에서 푼 문항(최근 60일 기록 기준)
+export const seenSrcIds = () => loadHistory().flatMap((h) => h.srcIds);
+
 export function recentSrcIds(days = 5) {
   return loadHistory().slice(0, days).flatMap((h) => h.srcIds);
 }
@@ -66,7 +69,7 @@ export function streak(today) {
 // 틀리면 3일 뒤에 다시 나온다. 복습에서 맞히면 7일 뒤 한 번 더, 그것도 맞히면 졸업한다.
 // 복습에서 또 틀리면 다시 3일 뒤(다음 날로 당겨지지 않는다).
 const INTERVALS = [3, 7];
-const SRS_VERSION = 2;
+const SRS_VERSION = 3;
 export const loadSrs = () => read("srs", {});
 export function updateSrs(key, correct, today) {
   const srs = loadSrs();
@@ -79,15 +82,14 @@ export function updateSrs(key, correct, today) {
   }
   write("srs", srs);
 }
-// 예전 일정(다음 날 복습)으로 잡힌 항목을 새 규칙에 맞게 한 번만 옮긴다. 최소 이틀은 쉬게 한다.
-export function migrateSrs(today) {
+// 저장 형식이 바뀔 때 한 번만 정리한다.
+// v3(2026-12): 노션 일기·구동사 퀴즈를 수업·학습지 퀴즈로 바꾸면서, 예전 문항의 복습 일정과 복습 노트를 지운다.
+export function migrateSrs() {
   if (read("srsVersion", 1) >= SRS_VERSION) return;
   const srs = loadSrs();
-  const earliest = addDays(today, 2);
-  for (const k of Object.keys(srs)) {
-    srs[k] = { box: Math.min(srs[k].box, INTERVALS.length - 1), due: srs[k].due < earliest ? earliest : srs[k].due };
-  }
+  for (const k of Object.keys(srs)) if (!k.startsWith("item:")) delete srs[k];
   write("srs", srs);
+  write("review", loadReview().filter((r) => r.q?.srs?.startsWith("item:")));
   write("srsVersion", SRS_VERSION);
 }
 // 복습할 때가 된 항목. 오래 기다린 것부터.

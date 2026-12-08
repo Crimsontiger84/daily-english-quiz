@@ -4,13 +4,15 @@ import { QuizCard } from "./components/QuizCard.js";
 import { ResultModal, resultPayload } from "./components/ResultModal.js";
 import * as logsync from "./engine/logsync.js";
 import { ReviewNote } from "./components/ReviewNote.js";
-import { buildDailySet, todayKey } from "./engine/quiz.js";
+import { buildDailySet, todayKey, lessonDate, QUOTA } from "./engine/quiz.js";
+import { prompt as promptOf } from "./components/ResultModal.js";
 import * as store from "./engine/store.js";
 
 const app = document.getElementById("app");
 const today = todayKey(); // 학습일: 오전 8시에 바뀐다
-const SET_VERSION = 4; // 문항 구성을 바꿀 때 올린다
+const SET_VERSION = 5; // 문항 구성을 바꿀 때 올린다
 let day; // {date, questions, answers: [{correct, your}], done}
+let study = null; // docs/data/study.json (새 세트를 만들 때만 불러온다)
 
 async function loadJson(path) {
   const res = await fetch(path, { cache: "no-cache" });
@@ -80,13 +82,18 @@ async function init() {
   // 문항 구성이 바뀌었으면, 아직 풀기 시작하지 않은 세트는 새 구성으로 다시 만든다.
   if (day && day.v !== SET_VERSION && day.answers.length === 0) day = null;
   if (!day) {
-    const [diary, phrasal] = await Promise.all([
-      loadJson("docs/data/diary.json"),
-      loadJson("docs/data/phrasal_verbs.json"),
-    ]);
+    study = await loadJson("docs/data/study.json");
     store.migrateSrs(today);
-    const set = buildDailySet(today, diary.entries, phrasal.groups, store.recentSrcIds(), store.dueKeys(today), store.scheduledKeys());
-    day = { ...set, v: SET_VERSION, answers: [], done: false };
+    const set = buildDailySet(today, study, {
+      recentIds: store.recentSrcIds(), seenIds: store.seenSrcIds(),
+      dueKeys: store.dueKeys(today), scheduled: store.scheduledKeys(),
+    });
+    // 홈 화면에 "어떤 자료로 만든 퀴즈인지" 보여 준다: 기준 학습지 + 그 전에 있었던 가장 최근 수업
+    const lastClass = study.lessons
+      .filter((l) => l.kind === "class" && lessonDate(l.id) < today)
+      .sort((a, b) => lessonDate(b.id).localeCompare(lessonDate(a.id)))[0];
+    const materials = [set.focus, lastClass?.title].filter(Boolean);
+    day = { ...set, materials, v: SET_VERSION, answers: [], done: false };
     store.saveDay(day); // 하루 1세트 캐싱
   }
   showHome();
@@ -110,12 +117,13 @@ function showHome() {
 
   const lead = day.done
     ? `오늘 ${score} / ${total} 완료. 내일 오전 8시에 새 문제가 나와요.`
-    : `내 일기 표현 6문항 + 구동사 4문항${reviewToday ? ` · 그중 복습 ${reviewToday}문항` : ""}`;
+    : `수업 표현 ${QUOTA.cloze} · 문법 패턴 ${QUOTA.pattern} · 내 실수 고치기 ${QUOTA.fix}${reviewToday ? ` · 그중 복습 ${reviewToday}문항` : ""}`;
 
   show(h("section", { class: "home" },
     h("p", { class: "home__date" }, `${today} · 매일 오전 8시 갱신`),
     h("h1", { class: "home__title" }, "Daily English Quiz"),
     h("p", { class: "home__lead" }, lead),
+    day.materials?.length ? h("p", { class: "home__materials" }, `오늘의 기준 자료: ${day.materials.join(" · ")}`) : null,
     h("div", { class: "stats" },
       h("div", { class: "stat" }, h("strong", {}, `${store.streak(today)}`), h("span", {}, "연속 학습일")),
       h("div", { class: "stat" }, h("strong", {}, `${reviewCount}`), h("span", {}, "복습 노트"))
@@ -189,7 +197,7 @@ function showLogSettings(note) {
 function reviewItem(q, your) {
   return {
     id: q.id, date: today, label: q.label, your, q,
-    prompt: q.type === "write" ? q.ko : [q.ask, q.text, q.ko && `(${q.ko})`].filter(Boolean).join(" "),
+    prompt: promptOf(q),
     answer: q.model ?? q.full,
     note: q.explain,
   };

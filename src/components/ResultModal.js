@@ -20,7 +20,10 @@ export function resultPayload(day, device) {
   };
 }
 
-const prompt = (q) => (q.type === "write" ? q.ko : [q.ask, q.text, q.ko && `(${q.ko})`].filter(Boolean).join(" "));
+export const prompt = (q) =>
+  q.type === "write" ? q.ko
+  : q.type === "fix" ? `고치기: ${q.wrong} (${q.ko})`
+  : [q.ask, q.text, q.ko && `(${q.ko})`].filter(Boolean).join(" ");
 const answer = (q) => q.model ?? q.full;
 
 // 채점 결과를 노션에 붙여 넣을 수 있는 마크다운으로 만든다. 틀린 문제를 먼저, 자세히 적는다.
