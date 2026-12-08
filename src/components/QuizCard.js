@@ -91,6 +91,69 @@ export function QuizCard({ q, index, total, isLast, onAnswer, onNext }) {
       form,
     ];
     queueMicrotask(() => input.focus({ preventScroll: true }));
+  } else if (q.type === "cloze") {
+    // 빈칸 채우기: 정답이 여러 단어면 단어마다 칸을 따로 만들고, 칸 너비를 단어 길이에 맞춘다(take on → 긴 칸 + 짧은 칸).
+    const words = q.answer.trim().split(/\s+/);
+    const at = q.full.indexOf(q.answer);
+    const before = at >= 0 ? q.full.slice(0, at) : "";
+    const after = at >= 0 ? q.full.slice(at + q.answer.length) : "";
+    const blanks = words.map((w, i) =>
+      h("input", {
+        class: "blank", type: "text", autocomplete: "off", autocapitalize: "off", spellcheck: false,
+        enterKeyHint: i === words.length - 1 ? "done" : "next",
+        size: Math.max(2, w.length), style: `width: ${Math.max(2, w.length) + 1.2}ch`,
+        "aria-label": `빈칸 ${i + 1} / ${words.length}`,
+      })
+    );
+    const sentence = h("p", { class: "card__sentence card__cloze" }, before.trimEnd(), " ");
+    blanks.forEach((b, i) => sentence.append(b, i < blanks.length - 1 ? " " : ""));
+    sentence.append(after.startsWith(" ") || after === "" || /^[.,!?;:)'’]/.test(after) ? "" : " ", after);
+
+    const hintBox = h("p", { class: "card__hint", hidden: true }, q.hint);
+    const hintBtn = q.hint && h("button", { class: "btn btn--ghost", type: "button", onclick: () => { hintBox.hidden = false; hintBtn.hidden = true; } }, "힌트 보기");
+    const submit = h("button", { class: "btn btn--primary", type: "submit" }, "확인");
+    const form = h("form", {
+      class: "answer",
+      onsubmit: (e) => {
+        e.preventDefault();
+        const your = blanks.map((b) => b.value.trim()).filter(Boolean).join(" ");
+        const empty = blanks.find((b) => !b.value.trim());
+        if (empty) { empty.focus(); return; } // 모든 칸을 채워야 제출된다(모르면 아무 단어나 써서 제출)
+        blanks.forEach((b) => { b.readOnly = true; });
+        submit.hidden = true;
+        if (hintBtn) hintBtn.hidden = true;
+        settle(matchesAny(your, [q.answer, ...(q.accept ?? [])]), your, [
+          h("p", { class: "feedback__model" }, q.full),
+          q.explain && h("p", { class: "feedback__note" }, q.explain),
+        ]);
+      },
+    }, hintBox, h("div", { class: "answer__actions" }, hintBtn, submit));
+
+    // 스페이스·엔터로 다음 칸, 빈 칸에서 백스페이스로 앞 칸. 마지막 칸에서 엔터는 제출.
+    blanks.forEach((b, i) => b.addEventListener("keydown", (e) => {
+      if (e.isComposing) return;
+      if ((e.key === " " || e.key === "Enter") && i < blanks.length - 1) { e.preventDefault(); blanks[i + 1].focus(); }
+      else if (e.key === "Enter") { e.preventDefault(); form.requestSubmit(); }
+      else if (e.key === "Backspace" && !b.value && i > 0) { e.preventDefault(); blanks[i - 1].focus(); }
+    }));
+    // 휴대폰에서 두 단어를 한 칸에 붙여 쓴 경우: 공백 뒤 내용을 다음 칸으로 넘긴다.
+    blanks.forEach((b, i) => b.addEventListener("input", () => {
+      if (i < blanks.length - 1 && /\s/.test(b.value)) {
+        const [head, ...rest] = b.value.split(/\s+/);
+        b.value = head;
+        blanks[i + 1].value = rest.join(" ") + blanks[i + 1].value;
+        blanks[i + 1].focus();
+        blanks[i + 1].dispatchEvent(new Event("input")); // 남은 단어를 그다음 칸들로 계속 넘긴다
+      }
+    }));
+
+    body = [
+      words.length > 1 && h("p", { class: "card__ask" }, `빈칸 ${words.length}개 — 한 칸에 한 단어씩`),
+      sentence,
+      h("p", { class: "card__ko" }, q.ko),
+      form,
+    ];
+    queueMicrotask(() => blanks[0].focus({ preventScroll: true }));
   } else {
     const isCloze = q.type === "cloze";
     const input = isCloze

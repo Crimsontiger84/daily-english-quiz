@@ -118,6 +118,26 @@ ul { padding: 0; list-style: none; }
 .tag--cloze { color: var(--diary); background: var(--diary-bg); }
 .tag--pattern { color: var(--phrasal); background: var(--phrasal-bg); }
 .tag--fix { color: var(--no); background: var(--no-bg); }
+.card__cloze { line-height: 2.1; }
+.blank {
+  font: inherit;
+  font-weight: 700;
+  color: var(--accent);
+  text-align: center;
+  padding: 0 2px;
+  margin: 0 1px;
+  border: 0;
+  border-bottom: 2px solid var(--ink-soft);
+  border-radius: 4px 4px 0 0;
+  background: var(--bg);
+  min-width: 2.5ch;
+  max-width: 100%;
+  vertical-align: baseline;
+}
+.blank:focus { outline: none; border-bottom-color: var(--accent); background: var(--diary-bg); }
+.blank[readonly] { color: var(--ink); }
+.is-correct .blank { border-bottom-color: var(--ok); }
+.is-wrong .blank { border-bottom-color: var(--no); }
 .card__wrong { text-decoration: line-through; text-decoration-color: var(--no); text-decoration-thickness: 2px; color: var(--ink-soft); }
 .tag--review { color: var(--no); background: var(--no-bg); }
 .card__ask { color: var(--ink-soft); font-size: 0.9rem; }

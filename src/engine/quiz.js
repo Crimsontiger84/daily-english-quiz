@@ -54,7 +54,8 @@ export const lessonDate = (lessonId) => lessonId.slice(-10);
 function parseCloze(sentence) {
   const m = sentence.match(/\{\{(.+?)\}\}/);
   return {
-    text: sentence.replace(/\{\{.+?\}\}/, "_____"),
+    // 기록·복습 노트용 표시: 단어마다 그 길이만큼 밑줄(take on → "____ __")
+    text: sentence.replace(/\{\{(.+?)\}\}/, (_, a) => a.trim().split(/\s+/).map((w) => "_".repeat(Math.max(2, w.length))).join(" ")),
     answer: m[1],
     full: sentence.replace(/\{\{(.+?)\}\}/, "$1"),
   };
@@ -72,7 +73,9 @@ export function toQuestion(item, lesson, review = false) {
   // 빈칸 정답과 같은 자리에 들어갈 수 있는 다른 정답은, 문장 전체 비교용으로 바꿔 둔다.
   return {
     ...base, type: "cloze", ...c, accept: item.accept ?? [],
-    hint: item.type === "pattern" ? `패턴: ${item.topic}` : `첫 글자: ${c.answer[0]} (${c.answer.replace(/\s/g, "").length}글자)`,
+    hint: item.type === "pattern"
+      ? `패턴: ${item.topic}`
+      : `첫 글자: ${c.answer.trim().split(/\s+/).map((w) => `${w[0]}(${w.length})`).join(" · ")}`,
   };
 }
 
