@@ -38,7 +38,7 @@ private/quiz-log.gs           구글 시트 Apps Script 원본(연동 키 포함
 - 로컬 실행: `python -m http.server 8765` 후 http://localhost:8765 (ES 모듈이라 파일을 직접 열면 동작하지 않는다).
 - 문항 데이터는 `docs/specs/data_rules.md`를 따라 만들고 `python scripts/check_data.py --check`를 통과시킨다. 문항 id는 바꾸지 않는다(복습 일정이 id에 묶여 있다).
 - 매일 07:10 예약 작업 `english-quiz-update`("영어 퀴즈 자료 갱신")가 새 자료를 반영해 푸시한다.
-- 구글 시트 기록: 시트 `10WaORaSqHZyukHCQZZDGqy8nXEMUkAau17gTmpnPpRc`(「Daily English Quiz 기록」). Apps Script 원본 `private/quiz-log.gs`에는 연동 키가 있으므로 키나 연동 링크를 저장소·문서·채팅에 적지 않는다. 스크립트를 고치면 시트의 Apps Script 편집기에 반영하고, 배포 관리에서 두 웹 앱 배포를 새 버전으로 올린다.
-- 노션 「Daily English Quiz 학습 기록」(https://app.notion.com/p/4145d750ba6c812699bccc8bf0702f5f): 사용자가 "채점 결과 복사" 내용을 붙여 주면 "시험 기록" 아래 최신이 맨 위에 오도록 추가한다.
+- 구글 시트 기록(12/8~ 새 퀴즈): 시트 `14Lpsp59kOdGtZ7AVCKln82OQEjHV51bzZztP_EeYwUg`(「Daily English Quiz 기록 (12/8 개편 · 수업·학습지 퀴즈)」). 기록을 보내는 Apps Script는 이전 퀴즈 시트 `10WaORaSqHZyukHCQZZDGqy8nXEMUkAau17gTmpnPpRc`(이전 기록 보관용)에 붙어 있고, `TARGET_ID`로 새 시트에 쓴다. 원본 `private/quiz-log.gs`에는 연동 키가 있으므로 키나 연동 링크를 저장소·문서·채팅에 적지 않는다. 스크립트를 고치면 Apps Script 편집기에 반영하고, 배포 관리에서 두 웹 앱 배포를 새 버전으로 올린다.
+- 노션 학습 기록(12/8~): 「Daily English Quiz 학습 기록 (12/8~ 수업·학습지 퀴즈)」 https://app.notion.com/p/4305d750ba6c816890bbe402760b3768 — 사용자가 "채점 결과 복사" 내용을 붙여 주면 "시험 기록" 아래 최신이 맨 위에 오도록 추가한다. 이전 퀴즈 페이지(4145d750ba6c812699bccc8bf0702f5f)는 보관용이라 고치지 않는다.
 - 데이터 구조나 문항 유형을 바꾸면 `docs/specs/quiz_flow.md`를 같이 고친다.
 - 보고는 간결하게: 바뀐 파일, 실행할 명령, 다음 단계 순으로.

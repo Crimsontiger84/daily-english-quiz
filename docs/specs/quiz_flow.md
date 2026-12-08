@@ -32,7 +32,7 @@ Claude Code가 관리한다. 엔진(`src/engine/`)이 실제로 하는 일을 �
 ## 채점 결과 기록
 
 - 결과 모달: 문항별 ○/×, 정답, 틀린 문항은 내 답과 설명.
-- **구글 시트 자동 기록:** 퀴즈를 끝내면 결과를 시트 「Daily English Quiz 기록」으로 보낸다(`src/engine/logsync.js`). 시트의 Apps Script 웹 앱이 "요약"·"문항" 탭에 줄을 추가하고, "대시보드"·"오답 노트" 탭이 자동으로 갱신된다. 연동 링크는 기기의 `localStorage`(`logConfig`)에만 둔다. 전송 실패분은 `outbox`에 남겨 다시 보낸다.
+- **구글 시트 자동 기록:** 퀴즈를 끝내면 결과를 시트 「Daily English Quiz 기록 (12/8 개편 · 수업·학습지 퀴즈)」으로 보낸다(12/8 이전 기록은 이전 시트에 보관)(`src/engine/logsync.js`). 시트의 Apps Script 웹 앱이 "요약"·"문항" 탭에 줄을 추가하고, "대시보드"·"오답 노트" 탭이 자동으로 갱신된다. 연동 링크는 기기의 `localStorage`(`logConfig`)에만 둔다. 전송 실패분은 `outbox`에 남겨 다시 보낸다.
 - "채점 결과 복사" 버튼은 결과를 마크다운으로 복사한다(노션 기록용).
 
 ## 데이터 (`docs/data/study.json`)
