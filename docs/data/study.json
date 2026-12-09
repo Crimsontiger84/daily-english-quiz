@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-09",
+ "syncedAt": "2026-12-10",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -263,6 +263,31 @@
     "there has/have been",
     "형용사 부정",
     "다이어리 12/8 교정"
+   ]
+  },
+  {
+   "id": "2026-12-09",
+   "title": "Aartie 수업 12/9 (#17)",
+   "kind": "class",
+   "fileId": "1XuiAHnH8j8hWPYt7ItrT735GYwFiggaf",
+   "topics": [
+    "Looking back vs You never know",
+    "there must be / might be / used to be",
+    "for good",
+    "express concerns",
+    "N Seoul Tower 기사 어휘"
+   ]
+  },
+  {
+   "id": "review-2026-12-10",
+   "title": "AI 복습 학습지 12/10",
+   "kind": "review",
+   "fileId": "1l1ULt7P_76UiALQ2FnMp2_Ylul2ci8Fo",
+   "topics": [
+    "12/9 수업 복습: There must / might / used to be",
+    "Looking back vs You never know",
+    "since 오용 (TOP7 #6)",
+    "for good · express concerns · by chance"
    ]
   }
  ],
@@ -4762,6 +4787,502 @@
    "accept": [],
    "ko": "바쁜 한 주였어요. 연말 회의가 한창이에요.",
    "tip": "be in full swing: 한창 진행 중이다"
+  },
+  {
+   "id": "c1209-01",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "Looking back — 돌이켜 보면",
+   "sentence": "{{Looking back}}, I think moving to Seoul was one of the best decisions I've ever made.",
+   "accept": [],
+   "ko": "돌이켜 보면, 서울로 이사한 건 내가 한 최고의 결정 중 하나였던 것 같아.",
+   "tip": "Looking back: 과거를 돌아보며 말할 때"
+  },
+  {
+   "id": "c1209-02",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "Looking back — 돌이켜 보면",
+   "sentence": "{{Looking back}}, I wish I had spent more time with my family when I was younger.",
+   "accept": [],
+   "ko": "돌이켜 보면, 젊었을 때 가족과 더 많은 시간을 보냈으면 좋았을 텐데.",
+   "tip": "Looking back, I wish I had p.p.: 지나고 보니 ~했으면 좋았을 텐데"
+  },
+  {
+   "id": "c1209-03",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "Looking back — 돌이켜 보면",
+   "sentence": "{{Looking back}}, I learned a lot from that difficult experience.",
+   "accept": [],
+   "ko": "돌이켜 보면, 그 힘든 경험에서 많이 배웠어.",
+   "tip": "Looking back: 지난 일을 되돌아볼 때 문장 맨 앞에"
+  },
+  {
+   "id": "c1209-04",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "You never know — 어떻게 될지 몰라",
+   "sentence": "You should apply for the position. {{You never know}} what might happen!",
+   "accept": [],
+   "ko": "그 자리에 지원해 봐. 무슨 일이 생길지 모르잖아!",
+   "tip": "You never know (what might happen): 앞일은 모른다 → 해 보라고 권할 때"
+  },
+  {
+   "id": "c1209-05",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "You never know — 어떻게 될지 몰라",
+   "sentence": "Don't give up just yet. {{You never know}}! You might get another opportunity.",
+   "accept": [],
+   "ko": "아직 포기하지 마. 혹시 모르잖아! 또 기회가 올지도 몰라.",
+   "tip": "You never know!: 혹시 모르잖아 (희망을 줄 때)"
+  },
+  {
+   "id": "c1209-06",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "You never know — 어떻게 될지 몰라",
+   "sentence": "Don't reject the offer right away. {{You never know}}, it could lead to something great.",
+   "accept": [],
+   "ko": "그 제안 바로 거절하지 마. 혹시 알아, 좋은 일로 이어질지.",
+   "tip": "미래 가능성 → You never know / 과거 회상 → Looking back"
+  },
+  {
+   "id": "c1209-07",
+   "lesson": "2026-12-09",
+   "type": "pattern",
+   "topic": "There must be — 분명 ~가 있을 거야",
+   "sentence": "{{There must be}} a mistake.",
+   "accept": [],
+   "ko": "분명 실수가 있을 거야.",
+   "tip": "There must be + 명사: 강한 추측"
+  },
+  {
+   "id": "c1209-08",
+   "lesson": "2026-12-09",
+   "type": "pattern",
+   "topic": "There must be — 분명 ~가 있을 거야",
+   "sentence": "{{There must be}} a reason.",
+   "accept": [],
+   "ko": "분명 이유가 있을 거야.",
+   "tip": "There must be + 명사 (There must be happy X → 뒤에는 명사)"
+  },
+  {
+   "id": "c1209-09",
+   "lesson": "2026-12-09",
+   "type": "pattern",
+   "topic": "There might be — ~가 있을지도 몰라",
+   "sentence": "{{There might be}} a problem.",
+   "accept": [],
+   "ko": "문제가 있을지도 몰라.",
+   "tip": "There might be + 명사: 약한 가능성 (must보다 확신이 낮음)"
+  },
+  {
+   "id": "c1209-10",
+   "lesson": "2026-12-09",
+   "type": "pattern",
+   "topic": "There might be — ~가 있을지도 몰라",
+   "sentence": "{{There might be}} a chance.",
+   "accept": [],
+   "ko": "기회가 있을지도 몰라.",
+   "tip": "There might be + 명사: ~가 있을지도 몰라"
+  },
+  {
+   "id": "c1209-11",
+   "lesson": "2026-12-09",
+   "type": "pattern",
+   "topic": "There used to be — 예전에는 ~가 있었다",
+   "sentence": "{{There used to be}} a small cafe here.",
+   "accept": [],
+   "ko": "예전에는 여기에 작은 카페가 있었어.",
+   "tip": "There used to be: 예전엔 있었지만 지금은 없음"
+  },
+  {
+   "id": "c1209-12",
+   "lesson": "2026-12-09",
+   "type": "pattern",
+   "topic": "There used to be — 예전에는 ~가 있었다",
+   "sentence": "{{There used to be}} a lot of trees in this area.",
+   "accept": [],
+   "ko": "예전에는 이 지역에 나무가 많았어.",
+   "tip": "There used to be + 명사: 지금은 달라졌다는 뉘앙스"
+  },
+  {
+   "id": "c1209-13",
+   "lesson": "2026-12-09",
+   "type": "pattern",
+   "topic": "There used to be — 예전에는 ~가 있었다",
+   "sentence": "{{There used to be}} a park here, but now there's a shopping mall.",
+   "accept": [],
+   "ko": "예전에는 여기에 공원이 있었는데 지금은 쇼핑몰이 있어.",
+   "tip": "과거(There used to be) ↔ 지금(there's) 대비"
+  },
+  {
+   "id": "c1209-14",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "for good — 영원히, 완전히",
+   "sentence": "They decided to close the store {{for good}}.",
+   "accept": [],
+   "ko": "그들은 가게를 영구적으로 폐업하기로 했다.",
+   "tip": "for good: 영원히, 완전히 (좋은 뜻 아님!)"
+  },
+  {
+   "id": "c1209-15",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "for good — 영원히, 완전히",
+   "sentence": "I'm deleting my social media accounts {{for good}}.",
+   "accept": [],
+   "ko": "나 SNS 계정들 영원히 삭제할 거야.",
+   "tip": "for good: 다시 돌아오지 않게, 영구적으로"
+  },
+  {
+   "id": "c1209-16",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "express concerns — 우려를 표하다",
+   "sentence": "My friends have {{expressed concerns}} about how much I work.",
+   "accept": [],
+   "ko": "친구들이 내가 일을 너무 많이 하는 것에 대해 걱정해 왔어.",
+   "tip": "express concerns about ~: ~에 대해 우려를 표하다"
+  },
+  {
+   "id": "c1209-17",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "express concerns — 우려를 표하다",
+   "sentence": "I didn't {{express my concerns}} because I didn't want to upset him.",
+   "accept": [],
+   "ko": "그를 속상하게 하고 싶지 않아서 걱정을 표현하지 않았어.",
+   "tip": "express my concerns: 내 걱정을 말하다"
+  },
+  {
+   "id": "c1209-18",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "signature — 상징적인, 대표적인",
+   "sentence": "N Seoul Tower's {{signature}} love locks will be removed as part of the overhaul.",
+   "accept": [],
+   "ko": "남산타워의 상징인 사랑의 자물쇠가 전면 정비의 일환으로 철거된다.",
+   "tip": "signature + 명사: 대표적인, 상징적인 · overhaul: 전면 개편"
+  },
+  {
+   "id": "c1209-19",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "aging facilities — 노후화된 시설",
+   "sentence": "The renovation will replace {{aging}} facilities throughout the landmark.",
+   "accept": [],
+   "ko": "이번 보수 공사로 랜드마크 곳곳의 노후화된 시설을 교체한다.",
+   "tip": "aging facilities: 노후화된 시설"
+  },
+  {
+   "id": "c1209-20",
+   "lesson": "2026-12-09",
+   "type": "cloze",
+   "topic": "alternative — 대안",
+   "sentence": "YTN plans to develop a safer {{alternative}} for visitors.",
+   "accept": [],
+   "ko": "YTN은 방문객을 위한 더 안전한 대안을 마련할 계획이다.",
+   "tip": "alternative: 대안, 대체 수단"
+  },
+  {
+   "id": "m1209-01",
+   "lesson": "2026-12-09",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "My father-in-law don't like whiskey, but he like Jinro.",
+   "answer": "My father-in-law doesn't like whiskey, but he likes Jinro.",
+   "accept": [
+    "My father-in-law does not like whiskey, but he likes Jinro."
+   ],
+   "ko": "장인어른은 위스키는 안 좋아하시고 진로를 좋아하셔.",
+   "tip": "he/she 주어 → doesn't, likes (TOP7 #4)"
+  },
+  {
+   "id": "m1209-02",
+   "lesson": "2026-12-09",
+   "type": "fix",
+   "topic": "drunk vs hangover",
+   "wrong": "They turned to hangover.",
+   "answer": "They were all drunk.",
+   "accept": [
+    "They all got drunk.",
+    "They were drunk."
+   ],
+   "ko": "다들 취했어.",
+   "tip": "hangover는 다음 날 숙취 · 그날 취한 건 be drunk"
+  },
+  {
+   "id": "m1209-03",
+   "lesson": "2026-12-09",
+   "type": "fix",
+   "topic": "keep -ing (과거)",
+   "wrong": "Last weekend, they keep trying to drink more.",
+   "answer": "Last weekend, they kept drinking.",
+   "accept": [
+    "Last weekend, they kept drinking more.",
+    "Last weekend, they kept trying to drink more."
+   ],
+   "ko": "지난 주말에 그분들은 계속 술을 드셨어.",
+   "tip": "keep + -ing(계속 ~하다), 지난 일이니 kept"
+  },
+  {
+   "id": "m1209-04",
+   "lesson": "2026-12-09",
+   "type": "fix",
+   "topic": "과거시제 · 부사 slowly",
+   "wrong": "I was not drunk because I drink slow.",
+   "answer": "I wasn't drunk because I drank slowly.",
+   "accept": [
+    "I was not drunk because I drank slowly."
+   ],
+   "ko": "나는 천천히 마셔서 안 취했어.",
+   "tip": "지난 일은 drank (TOP7 #3) · 동사 꾸밀 땐 부사 slowly"
+  },
+  {
+   "id": "m1209-05",
+   "lesson": "2026-12-09",
+   "type": "fix",
+   "topic": "go home · by herself",
+   "wrong": "She went to her house alone.",
+   "answer": "She went home by herself.",
+   "accept": [
+    "She went home alone.",
+    "She went home on her own."
+   ],
+   "ko": "그녀는 혼자 집에 갔어.",
+   "tip": "go home은 전치사 X (TOP7 #2) · 혼자 = by herself"
+  },
+  {
+   "id": "m1209-06",
+   "lesson": "2026-12-09",
+   "type": "fix",
+   "topic": "get used to",
+   "wrong": "I can't be used to it.",
+   "answer": "I can't get used to it.",
+   "accept": [],
+   "ko": "도저히 익숙해지지 않아.",
+   "tip": "익숙해지다 = get used to (be used to는 이미 익숙한 상태)"
+  },
+  {
+   "id": "m1209-07",
+   "lesson": "2026-12-09",
+   "type": "fix",
+   "topic": "taste + 형용사",
+   "wrong": "Small yellowtail didn't taste.",
+   "answer": "Small yellowtail doesn't taste as good.",
+   "accept": [
+    "Small yellowtail doesn't taste good.",
+    "Small yellowtail does not taste as good."
+   ],
+   "ko": "소방어는 (대방어만큼) 맛있지 않아.",
+   "tip": "taste 뒤에 good 같은 형용사 · 일반적인 사실은 현재시제"
+  },
+  {
+   "id": "m1209-08",
+   "lesson": "2026-12-09",
+   "type": "fix",
+   "topic": "see + 사람 + -ing",
+   "wrong": "When I saw my daughter and her friend play happy, it made me happy.",
+   "answer": "When I saw my daughter and her friend having fun, it made me happy.",
+   "accept": [
+    "When I saw my daughter and her friend having fun together, it made me happy as well.",
+    "When I saw my daughter and her friend having fun, it made me happy too."
+   ],
+   "ko": "딸이 친구랑 즐겁게 노는 걸 보니 나도 행복했어.",
+   "tip": "see + 사람 + -ing(~하는 걸 보다) · 즐겁게 놀다 = have fun"
+  },
+  {
+   "id": "m1209-09",
+   "lesson": "2026-12-09",
+   "type": "fix",
+   "topic": "go back to + 장소",
+   "wrong": "After the military, I went back university.",
+   "answer": "After the military, I went back to university.",
+   "accept": [
+    "After the military, I went back to school."
+   ],
+   "ko": "군대 다녀와서 대학에 복학했어.",
+   "tip": "go back to + 장소 (to 빠뜨리지 않기, TOP7 #2)"
+  },
+  {
+   "id": "m1209-10",
+   "lesson": "2026-12-09",
+   "type": "fix",
+   "topic": "found–founded (설립하다)",
+   "wrong": "My senior found a golf camp in New Zealand.",
+   "answer": "My senior founded a golf camp in New Zealand.",
+   "accept": [],
+   "ko": "선배가 뉴질랜드에 골프 캠프를 세웠어.",
+   "tip": "find–found(찾았다) / found–founded(설립했다)"
+  },
+  {
+   "id": "r1210-01",
+   "lesson": "review-2026-12-10",
+   "type": "fix",
+   "topic": "since 오용 → when I was",
+   "wrong": "I started taekwondo since ten years.",
+   "answer": "I started taekwondo when I was ten.",
+   "accept": [
+    "I started taekwondo when I was 10.",
+    "I started taekwondo at the age of ten."
+   ],
+   "ko": "열 살 때 태권도를 시작했어.",
+   "tip": "시작한 시점은 when I was ten (since ten years X, TOP7 #6)"
+  },
+  {
+   "id": "r1210-02",
+   "lesson": "review-2026-12-10",
+   "type": "fix",
+   "topic": "주어 it",
+   "wrong": "I was very hard job.",
+   "answer": "It was a very hard job.",
+   "accept": [],
+   "ko": "그건 정말 힘든 일이었어.",
+   "tip": "일이 힘들었다 → 주어는 it (내가 일이 아님!)"
+  },
+  {
+   "id": "r1210-03",
+   "lesson": "review-2026-12-10",
+   "type": "fix",
+   "topic": "There are no + 복수",
+   "wrong": "There is no people in the office yet.",
+   "answer": "There are no people in the office yet.",
+   "accept": [
+    "There's nobody in the office yet.",
+    "There is nobody in the office yet."
+   ],
+   "ko": "아직 사무실에 아무도 없어.",
+   "tip": "people은 복수 → There are no people"
+  },
+  {
+   "id": "r1210-04",
+   "lesson": "review-2026-12-10",
+   "type": "fix",
+   "topic": "There must be + 명사",
+   "wrong": "There must be happy.",
+   "answer": "There must be happiness.",
+   "accept": [],
+   "ko": "분명 행복이 있을 거야.",
+   "tip": "There must be 뒤에는 명사 (사람이 주어면 He must be happy)"
+  },
+  {
+   "id": "r1210-05",
+   "lesson": "review-2026-12-10",
+   "type": "pattern",
+   "topic": "There must be — 분명 ~가 있을 거야",
+   "sentence": "{{There must be}} a better way to do this.",
+   "accept": [],
+   "ko": "분명 이걸 하는 더 좋은 방법이 있을 거야.",
+   "tip": "강한 추측 → There must be + 명사"
+  },
+  {
+   "id": "r1210-06",
+   "lesson": "review-2026-12-10",
+   "type": "pattern",
+   "topic": "There might be — ~가 있을지도 몰라",
+   "sentence": "{{There might be}} some traffic on the way to Songdo.",
+   "accept": [],
+   "ko": "송도 가는 길에 차가 좀 막힐지도 몰라.",
+   "tip": "가능성 → There might be + 명사"
+  },
+  {
+   "id": "r1210-07",
+   "lesson": "review-2026-12-10",
+   "type": "pattern",
+   "topic": "There used to be — 예전에는 ~가 있었다",
+   "sentence": "{{There used to be}} a small mountain near my house.",
+   "accept": [],
+   "ko": "예전엔 우리 집 근처에 작은 산이 있었어.",
+   "tip": "예전엔 있었고 지금은 없음 → There used to be"
+  },
+  {
+   "id": "r1210-08",
+   "lesson": "review-2026-12-10",
+   "type": "pattern",
+   "topic": "There used to be — 예전에는 ~가 있었다",
+   "sentence": "{{There used to be}} a family restaurant near Gangnam Station, but it closed.",
+   "accept": [],
+   "ko": "예전엔 강남역 근처에 패밀리 레스토랑이 있었는데 문 닫았어.",
+   "tip": "There used to be ~, but it closed: 지금은 없어진 곳"
+  },
+  {
+   "id": "r1210-09",
+   "lesson": "review-2026-12-10",
+   "type": "cloze",
+   "topic": "Looking back — 돌이켜 보면",
+   "sentence": "{{Looking back}}, going to New Zealand was one of the best decisions I've ever made.",
+   "accept": [],
+   "ko": "돌이켜 보면, 뉴질랜드에 간 건 내가 한 최고의 결정 중 하나였어.",
+   "tip": "Looking back: 돌이켜 보면"
+  },
+  {
+   "id": "r1210-10",
+   "lesson": "review-2026-12-10",
+   "type": "cloze",
+   "topic": "Looking back — 돌이켜 보면",
+   "sentence": "{{Looking back}}, I wish I had studied English harder in my twenties.",
+   "accept": [],
+   "ko": "돌이켜 보면, 20대에 영어 공부를 더 열심히 했으면 좋았을 텐데.",
+   "tip": "Looking back, I wish I had p.p."
+  },
+  {
+   "id": "r1210-11",
+   "lesson": "review-2026-12-10",
+   "type": "cloze",
+   "topic": "by chance — 우연히",
+   "sentence": "I never imagined that I would work in the golf industry. It happened {{by chance}}.",
+   "accept": [
+    "by accident",
+    "by coincidence"
+   ],
+   "ko": "골프 업계에서 일하게 될 줄은 상상도 못 했어. 우연히 그렇게 됐지.",
+   "tip": "by chance = by accident = by coincidence: 우연히"
+  },
+  {
+   "id": "r1210-12",
+   "lesson": "review-2026-12-10",
+   "type": "cloze",
+   "topic": "lose contact — 연락이 끊기다",
+   "sentence": "I {{lost contact}} with him.",
+   "accept": [],
+   "ko": "그 사람한테 연락이 끊겼어.",
+   "tip": "lose contact with + 사람: ~와 연락이 끊기다"
+  },
+  {
+   "id": "r1210-13",
+   "lesson": "review-2026-12-10",
+   "type": "cloze",
+   "topic": "for good — 영원히, 완전히",
+   "sentence": "I want to quit late-night snacks {{for good}}.",
+   "accept": [],
+   "ko": "야식을 완전히 끊고 싶어.",
+   "tip": "for good: 영원히, 완전히"
+  },
+  {
+   "id": "r1210-14",
+   "lesson": "review-2026-12-10",
+   "type": "cloze",
+   "topic": "express concerns — 우려를 표하다",
+   "sentence": "I'd like to {{express my concerns}} about the schedule.",
+   "accept": [
+    "express concerns"
+   ],
+   "ko": "일정에 대해 우려를 말씀드리고 싶어요.",
+   "tip": "express (my) concerns about ~: 회의에서 정중하게 걱정을 말할 때"
+  },
+  {
+   "id": "r1210-15",
+   "lesson": "review-2026-12-10",
+   "type": "cloze",
+   "topic": "pose risks — 위험을 초래하다",
+   "sentence": "Deteriorating locks may {{pose risks}} to visitors.",
+   "accept": [],
+   "ko": "낡아 가는 자물쇠가 방문객에게 위험할 수 있어.",
+   "tip": "pose risks to ~: ~에 위험을 초래하다 · deteriorating: 낡아 가는"
   }
  ]
 }
