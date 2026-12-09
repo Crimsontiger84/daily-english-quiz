@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-08",
+ "syncedAt": "2026-12-09",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -251,6 +251,18 @@
    "topics": [
     "전치사 (TOP7 #2): listen to, focus on, wait for, succeed in / contact, reach, go home",
     "11/4 수업 복습"
+   ]
+  },
+  {
+   "id": "review-2026-12-09",
+   "title": "AI 복습 학습지 12/9",
+   "kind": "review",
+   "fileId": "1AQ2CknLRkEoSBmWr9fdgqZvnoFivpXBI",
+   "topics": [
+    "수업 전 워밍업: 12/2 수업 패턴",
+    "there has/have been",
+    "형용사 부정",
+    "다이어리 12/8 교정"
    ]
   }
  ],
@@ -4504,6 +4516,252 @@
    "accept": [],
    "ko": "어릴 때 만화책 읽던 게 그리워요.",
    "tip": "nostalgic about = ~을 그리워하는"
+  },
+  {
+   "id": "r1209-01",
+   "lesson": "review-2026-12-09",
+   "type": "fix",
+   "topic": "날씨 주어 it",
+   "wrong": "I happened about rain this morning.",
+   "answer": "It rained this morning.",
+   "accept": [],
+   "ko": "오늘 아침에 비가 왔어.",
+   "tip": "날씨는 it을 주어로 말해요: It rained. (I happened about rain X)"
+  },
+  {
+   "id": "r1209-02",
+   "lesson": "review-2026-12-09",
+   "type": "fix",
+   "topic": "out of order",
+   "wrong": "The elevator couldn't work this morning.",
+   "answer": "The elevator was out of order this morning.",
+   "accept": [
+    "The elevator wasn't working this morning."
+   ],
+   "ko": "오늘 아침 엘리베이터가 고장 났어.",
+   "tip": "기계가 고장 난 상태는 be out of order (couldn't work X)"
+  },
+  {
+   "id": "r1209-03",
+   "lesson": "review-2026-12-09",
+   "type": "fix",
+   "topic": "decide는 능동",
+   "wrong": "My daughter and I were decided to take the stairs down.",
+   "answer": "My daughter and I decided to take the stairs down.",
+   "accept": [],
+   "ko": "딸과 나는 계단으로 내려가기로 했어.",
+   "tip": "decide는 능동으로: decided (were decided X) · 계단으로 가다 = take the stairs"
+  },
+  {
+   "id": "r1209-04",
+   "lesson": "review-2026-12-09",
+   "type": "fix",
+   "topic": "because vs because of",
+   "wrong": "She slipped because of she wore rain boots.",
+   "answer": "She slipped because she wore rain boots.",
+   "accept": [
+    "She slipped because she had rain boots on."
+   ],
+   "ko": "장화를 신고 있어서 미끄러졌어.",
+   "tip": "because of + 명사 / because + 주어 + 동사"
+  },
+  {
+   "id": "r1209-05",
+   "lesson": "review-2026-12-09",
+   "type": "fix",
+   "topic": "regret은 동사",
+   "wrong": "I was regret that I didn't check the weather.",
+   "answer": "I regretted that I didn't check the weather.",
+   "accept": [
+    "I regretted not checking the weather.",
+    "I regret not checking the weather."
+   ],
+   "ko": "날씨를 확인하지 않은 걸 후회했어.",
+   "tip": "regret은 동사: I regretted (was regret X) · regret not -ing도 좋아요"
+  },
+  {
+   "id": "r1209-06",
+   "lesson": "review-2026-12-09",
+   "type": "fix",
+   "topic": "last night",
+   "wrong": "I heard about the broken elevator yesterday night.",
+   "answer": "I heard about the broken elevator last night.",
+   "accept": [],
+   "ko": "어젯밤에 엘리베이터 고장 소식을 들었어.",
+   "tip": "어젯밤은 항상 last night (yesterday night X)"
+  },
+  {
+   "id": "r1209-07",
+   "lesson": "review-2026-12-09",
+   "type": "fix",
+   "topic": "hurt vs sick",
+   "wrong": "She sick her knees on the stairs.",
+   "answer": "She hurt her knees on the stairs.",
+   "accept": [],
+   "ko": "딸이 계단에서 무릎을 다쳤어.",
+   "tip": "다쳐서 아플 땐 hurt (sick은 병이 났을 때)"
+  },
+  {
+   "id": "r1209-08",
+   "lesson": "review-2026-12-09",
+   "type": "fix",
+   "topic": "famous는 형용사",
+   "wrong": "Our simulator didn't famous in Japan.",
+   "answer": "Our simulator isn't famous in Japan.",
+   "accept": [
+    "Our simulator is not famous in Japan.",
+    "Our simulator isn't well known in Japan."
+   ],
+   "ko": "우리 시뮬레이터는 일본에서 유명하지 않아요.",
+   "tip": "famous는 형용사라 be동사로 부정해요: isn't famous (didn't famous X)"
+  },
+  {
+   "id": "r1209-09",
+   "lesson": "review-2026-12-09",
+   "type": "pattern",
+   "topic": "there has/have been",
+   "sentence": "{{There has been}} a lot of traffic on my way to work lately.",
+   "accept": [
+    "There's been"
+   ],
+   "ko": "요즘 출근길에 차가 많이 막혀.",
+   "tip": "셀 수 없는 명사(traffic) + 최근까지 → There has been"
+  },
+  {
+   "id": "r1209-10",
+   "lesson": "review-2026-12-09",
+   "type": "pattern",
+   "topic": "there has/have been",
+   "sentence": "{{There have been}} two big changes in my team since October.",
+   "accept": [
+    "There've been"
+   ],
+   "ko": "10월 이후로 우리 팀에 큰 변화가 두 번 있었어.",
+   "tip": "복수 명사 + since → There have been"
+  },
+  {
+   "id": "r1209-11",
+   "lesson": "review-2026-12-09",
+   "type": "pattern",
+   "topic": "Have there been ~?",
+   "sentence": "{{Have there been}} any problems with the new simulator recently?",
+   "accept": [],
+   "ko": "최근 새 시뮬레이터에 문제 있었어요?",
+   "tip": "질문은 두 단어 순서만 바꾸기: There have been → Have there been ~?"
+  },
+  {
+   "id": "r1209-12",
+   "lesson": "review-2026-12-09",
+   "type": "pattern",
+   "topic": "형용사 부정 (be동사)",
+   "sentence": "Our company {{isn't}} well known in Europe yet.",
+   "accept": [
+    "is not"
+   ],
+   "ko": "우리 회사는 아직 유럽에서 잘 알려져 있지 않아.",
+   "tip": "well known·famous는 형용사 → be동사로 부정"
+  },
+  {
+   "id": "r1209-13",
+   "lesson": "review-2026-12-09",
+   "type": "pattern",
+   "topic": "형용사 부정 (be동사)",
+   "sentence": "My daughter {{isn't}} interested in math.",
+   "accept": [
+    "is not"
+   ],
+   "ko": "딸은 수학에 관심이 없어.",
+   "tip": "interested는 형용사 → isn't interested (doesn't interested X)"
+  },
+  {
+   "id": "r1209-14",
+   "lesson": "review-2026-12-09",
+   "type": "pattern",
+   "topic": "It depends on how + 형용사 + 주어 + be",
+   "sentence": "It depends on how big {{the budget is}}.",
+   "accept": [],
+   "ko": "예산이 얼마나 크냐에 달렸어.",
+   "tip": "how + 형용사에서 끊지 말고 주어 + be까지: how big the budget is"
+  },
+  {
+   "id": "r1209-15",
+   "lesson": "review-2026-12-09",
+   "type": "cloze",
+   "topic": "up to — ~에게 달린",
+   "sentence": "Which restaurant we go to is {{up to}} my wife.",
+   "accept": [],
+   "ko": "어느 식당에 갈지는 아내에게 달렸어.",
+   "tip": "be up to + 사람: ~에게 달려 있다"
+  },
+  {
+   "id": "r1209-16",
+   "lesson": "review-2026-12-09",
+   "type": "cloze",
+   "topic": "pay off — 결실을 맺다",
+   "sentence": "I practiced my swing all summer, but it didn't {{pay off}}.",
+   "accept": [],
+   "ko": "여름 내내 스윙 연습했는데 성과가 없었어.",
+   "tip": "pay off: (노력이) 결실을 맺다"
+  },
+  {
+   "id": "r1209-17",
+   "lesson": "review-2026-12-09",
+   "type": "cloze",
+   "topic": "mixed — 복잡한, 엇갈린",
+   "sentence": "I have {{mixed}} feelings about moving to a new team.",
+   "accept": [],
+   "ko": "새 팀으로 옮기는 건 기분이 복잡해.",
+   "tip": "mixed feelings: 좋기도 하고 걱정되기도 한 복잡한 심정"
+  },
+  {
+   "id": "r1209-18",
+   "lesson": "review-2026-12-09",
+   "type": "cloze",
+   "topic": "wind down — 점차 종료하다",
+   "sentence": "We're {{winding down}} the old app before the new one comes out.",
+   "accept": [],
+   "ko": "새 앱이 나오기 전에 옛날 앱을 점차 종료하고 있어.",
+   "tip": "wind down: (사업·생산을) 서서히 줄이다, 마무리하다"
+  },
+  {
+   "id": "r1209-19",
+   "lesson": "review-2026-12-09",
+   "type": "cloze",
+   "topic": "make room for — 자리를 만들다",
+   "sentence": "I cleaned my desk to {{make room for}} a second monitor.",
+   "accept": [],
+   "ko": "모니터 하나 더 놓을 자리를 만들려고 책상을 치웠어.",
+   "tip": "make room for: ~을 위한 공간을 마련하다"
+  },
+  {
+   "id": "r1209-20",
+   "lesson": "review-2026-12-09",
+   "type": "cloze",
+   "topic": "out of order — 고장 난",
+   "sentence": "The elevator was {{out of order}}, so we took the stairs.",
+   "accept": [],
+   "ko": "엘리베이터가 고장 나서 계단으로 갔어.",
+   "tip": "out of order: (기계가) 고장 난"
+  },
+  {
+   "id": "r1209-21",
+   "lesson": "review-2026-12-09",
+   "type": "cloze",
+   "topic": "have ~ on — 입고/신고 있다",
+   "sentence": "She fell because she had rain boots {{on}}.",
+   "accept": [],
+   "ko": "장화를 신고 있어서 넘어졌어.",
+   "tip": "have + 옷/신발 + on: 입고(신고) 있다"
+  },
+  {
+   "id": "r1209-22",
+   "lesson": "review-2026-12-09",
+   "type": "cloze",
+   "topic": "in full swing — 한창인",
+   "sentence": "It's been a busy week. Year-end meetings are {{in full swing}}.",
+   "accept": [],
+   "ko": "바쁜 한 주였어요. 연말 회의가 한창이에요.",
+   "tip": "be in full swing: 한창 진행 중이다"
   }
  ]
 }
