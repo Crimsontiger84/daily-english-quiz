@@ -2,7 +2,7 @@
 
 study.json 은 Aartie 수업 PDF 와 AI 영어복습 학습지에서 뽑은 문항 모음이다.
   lessons: [{id, title, kind: class|review, fileId, topics}]
-  items:   cloze/pattern → sentence({{빈칸}} 정확히 1개), fix → wrong/answer
+  items:   cloze/pattern → sentence({{빈칸}} 정확히 1개), fix → wrong/answer/distractors(오답 보기 3개)
            공통: id, lesson, type, topic, ko, tip, accept(선택)
 
 사용법:
@@ -55,6 +55,15 @@ def main():
                 errors.append(f"{iid}: wrong/answer 없음")
             elif norm(it["wrong"]) == norm(it["answer"]):
                 errors.append(f"{iid}: wrong 과 answer 가 같음")
+            ds = it.get("distractors")
+            if not isinstance(ds, list) or len(ds) != 3 or not all(isinstance(x, str) and x.strip() for x in ds):
+                errors.append(f"{iid}: distractors 는 문장 3개여야 함 (객관식 오답 보기)")
+            else:
+                taken = {norm(it["answer"]), norm(it.get("wrong", ""))} | {norm(a) for a in it.get("accept", [])}
+                if len({norm(x) for x in ds}) != 3:
+                    errors.append(f"{iid}: distractors 끼리 같음")
+                if any(norm(x) in taken for x in ds):
+                    errors.append(f"{iid}: distractors 가 answer/accept/wrong 과 같음")
             text = it.get("answer", "")
         else:
             s = it.get("sentence", "")

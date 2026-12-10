@@ -46,9 +46,9 @@ export function QuizCard({ q, index, total, isLast, onAnswer, onNext }) {
     const long = q.choices.some((c) => c.length > 7);
     body = [
       q.ask && h("p", { class: "card__ask" }, q.ask),
-      h("p", { class: "card__sentence" }, q.text),
+      h("p", { class: `card__sentence ${q.strike ? "card__wrong" : ""}` }, q.text),
       q.ko && h("p", { class: "card__ko" }, q.ko),
-      h("div", { class: `choices ${long ? "choices--stack" : ""}` }, buttons),
+      h("div", { class: `choices ${long ? "choices--stack" : ""} ${q.strike ? "choices--sentences" : ""}` }, buttons),
     ];
   } else if (q.type === "fix") {
     // 내 실수 고치기: 틀린 문장을 미리 넣어 두고, 틀린 곳만 고쳐서 제출한다.

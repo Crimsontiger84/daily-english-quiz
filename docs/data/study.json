@@ -484,7 +484,12 @@
     "I'm struggling a lot financially."
    ],
    "ko": "요즘 (경제적으로) 많이 힘들어요.",
-   "tip": "struggle은 동사라 very로 꾸밀 수 없어요. 동사 강조는 a lot을 뒤에 붙여요."
+   "tip": "struggle은 동사라 very로 꾸밀 수 없어요. 동사 강조는 a lot을 뒤에 붙여요.",
+   "distractors": [
+    "I'm struggle a lot.",
+    "I'm struggled a lot.",
+    "I struggling a lot."
+   ]
   },
   {
    "id": "m1104-03",
@@ -498,7 +503,12 @@
     "I've had a fine before."
    ],
    "ko": "벌금을 받아 본 적이 있어요.",
-   "tip": "have been to 뒤에는 장소가 와요. '~해 본 적 있다'는 have + p.p.: I've gotten a fine."
+   "tip": "have been to 뒤에는 장소가 와요. '~해 본 적 있다'는 have + p.p.: I've gotten a fine.",
+   "distractors": [
+    "I've get a fine before.",
+    "I've been gotten a fine before.",
+    "I've getting a fine before."
+   ]
   },
   {
    "id": "m1104-04",
@@ -511,7 +521,12 @@
     "When I entered the restaurant, it was packed."
    ],
    "ko": "식당에 들어갔을 때 꽉 차 있었어요.",
-   "tip": "was + 동사를 겹쳐 쓰지 마세요. 과거는 entered 하나면 돼요. (TOP7 #1)"
+   "tip": "was + 동사를 겹쳐 쓰지 마세요. 과거는 entered 하나면 돼요. (TOP7 #1)",
+   "distractors": [
+    "When I was enter the restaurant, it was full.",
+    "When I entered to the restaurant, it was full.",
+    "When I am entered the restaurant, it was full."
+   ]
   },
   {
    "id": "m1104-05",
@@ -526,7 +541,12 @@
     "That is a sad story."
    ],
    "ko": "슬픈 이야기예요.",
-   "tip": "슬픈 건 '이야기'라 주어는 It, 셀 수 있는 명사라 a sad story."
+   "tip": "슬픈 건 '이야기'라 주어는 It, 셀 수 있는 명사라 a sad story.",
+   "distractors": [
+    "I'm a sad story.",
+    "It's sad story.",
+    "It's a sadly story."
+   ]
   },
   {
    "id": "m1104-06",
@@ -541,7 +561,12 @@
     "I cannot focus on reading."
    ],
    "ko": "읽는 데 집중이 안 돼요.",
-   "tip": "focus 뒤에는 on이 필요해요: focus on ~. (TOP7 #2)"
+   "tip": "focus 뒤에는 on이 필요해요: focus on ~. (TOP7 #2)",
+   "distractors": [
+    "I can't focus at the reading.",
+    "I can't focus in the reading.",
+    "I can't focus to the reading."
+   ]
   },
   {
    "id": "m1104-07",
@@ -556,7 +581,12 @@
     "Yesterday, I pushed myself to eat a salad."
    ],
    "ko": "어제 억지로 샐러드를 먹었어요.",
-   "tip": "'억지로 ~하다'는 force myself to ~. 과거형은 forced (first X)."
+   "tip": "'억지로 ~하다'는 force myself to ~. 과거형은 forced (first X).",
+   "distractors": [
+    "Yesterday I forced myself eat a salad.",
+    "Yesterday I forced me to eat a salad.",
+    "Yesterday I forced myself to eating a salad."
+   ]
   },
   {
    "id": "m1104-09",
@@ -569,7 +599,12 @@
     "I read the entire book."
    ],
    "ko": "그 책을 전부 다 읽었어요.",
-   "tip": "old(오래된)와 whole(전체)을 헷갈렸어요. '전부'는 the whole book."
+   "tip": "old(오래된)와 whole(전체)을 헷갈렸어요. '전부'는 the whole book.",
+   "distractors": [
+    "I read the hole book.",
+    "I read the all book.",
+    "I read whole the book."
+   ]
   },
   {
    "id": "m1104-10",
@@ -583,7 +618,12 @@
     "My wife's been working there for eight months."
    ],
    "ko": "아내는 거기서 8개월째 일하고 있어요.",
-   "tip": "지금까지 이어지는 기간(for 8 months)은 현재완료(진행): has been working. (TOP7 #6)"
+   "tip": "지금까지 이어지는 기간(for 8 months)은 현재완료(진행): has been working. (TOP7 #6)",
+   "distractors": [
+    "My wife is working there for eight months.",
+    "My wife has been work there for eight months.",
+    "My wife has been working there since eight months."
+   ]
   },
   {
    "id": "c1111-01",
@@ -782,7 +822,12 @@
     "Unfortunately the police saw me."
    ],
    "ko": "운 나쁘게도 경찰이 저를 봤어요.",
-   "tip": "hope for 뒤에 절(주어+동사)은 못 와요. 그리고 '운 나쁘게'는 hope가 아니라 Unfortunately."
+   "tip": "hope for 뒤에 절(주어+동사)은 못 와요. 그리고 '운 나쁘게'는 hope가 아니라 Unfortunately.",
+   "distractors": [
+    "Unfortunate, the police saw me.",
+    "Unfortunately, the police seen me.",
+    "Unfortunately, the police were saw me."
+   ]
   },
   {
    "id": "m1111-04",
@@ -796,7 +841,12 @@
     "I was happy when I was drinking."
    ],
    "ko": "술 마시는 동안 행복했어요.",
-   "tip": "during 뒤에는 명사, 주어+동사(또는 -ing)는 while. (TOP7 #7)"
+   "tip": "during 뒤에는 명사, 주어+동사(또는 -ing)는 while. (TOP7 #7)",
+   "distractors": [
+    "I was happy during I was drinking.",
+    "I was happy while I drinking.",
+    "I was happy while I was drink."
+   ]
   },
   {
    "id": "m1111-06",
@@ -809,7 +859,12 @@
     "The happiest day in my life was when my daughter was born."
    ],
    "ko": "제 인생에서 가장 행복한 날은 딸이 태어났을 때예요.",
-   "tip": "'~했을 때'는 what이 아니라 when. '태어나다'는 was born."
+   "tip": "'~했을 때'는 what이 아니라 when. '태어나다'는 was born.",
+   "distractors": [
+    "The happiest day of my life was when my daughter born.",
+    "The happiest day of my life was what my daughter was born.",
+    "The happiest day of my life was when my daughter is born."
+   ]
   },
   {
    "id": "m1111-07",
@@ -824,7 +879,12 @@
     "It's been five years since I joined this golf club."
    ],
    "ko": "이 골프 모임에 들어온 지 5년 됐어요.",
-   "tip": "지금까지 이어진 기간은 현재완료: have been ~ for five years. (TOP7 #6)"
+   "tip": "지금까지 이어진 기간은 현재완료: have been ~ for five years. (TOP7 #6)",
+   "distractors": [
+    "I am being in this golf club for five years.",
+    "I have been in this golf club since five years.",
+    "I have be in this golf club for five years."
+   ]
   },
   {
    "id": "m1111-08",
@@ -838,7 +898,12 @@
     "The book is composed of ten chapters."
    ],
    "ko": "그 책은 10개 장으로 이루어져 있어요.",
-   "tip": "consist of는 수동태로 못 써요 (is consisted X). 3인칭이라 consists."
+   "tip": "consist of는 수동태로 못 써요 (is consisted X). 3인칭이라 consists.",
+   "distractors": [
+    "The book is consisting of ten chapters.",
+    "The book consist of ten chapters.",
+    "The book consists with ten chapters."
+   ]
   },
   {
    "id": "m1111-09",
@@ -851,7 +916,12 @@
     "A happy life consists of having an interest in life."
    ],
    "ko": "행복한 삶은 삶에 흥미를 갖는 것으로 이루어져요.",
-   "tip": "interested는 형용사라 have가 아니라 be와 써요: being interested in. (TOP7 #5)"
+   "tip": "interested는 형용사라 have가 아니라 be와 써요: being interested in. (TOP7 #5)",
+   "distractors": [
+    "A happy life consists of be interested in life.",
+    "A happy life consists of being interesting in life.",
+    "A happy life consists of being interested on life."
+   ]
   },
   {
    "id": "m1111-10",
@@ -865,7 +935,12 @@
     "Does the wind affect your golf?"
    ],
    "ko": "바람이 골프 치는 데 영향을 주나요?",
-   "tip": "'영향을 주다'는 동사 affect. effect는 명사예요."
+   "tip": "'영향을 주다'는 동사 affect. effect는 명사예요.",
+   "distractors": [
+    "Does the wind effects your golf play?",
+    "Does the wind affects your golf play?",
+    "Is the wind affect your golf play?"
+   ]
   },
   {
    "id": "c1118-02",
@@ -1044,7 +1119,12 @@
     "It has been ten days since I last went to the gym."
    ],
    "ko": "헬스장에 마지막으로 간 지 10일 됐어요.",
-   "tip": "since 뒤에는 부정문이 아니라 '마지막으로 한 일': since I last went. (TOP7 #6)"
+   "tip": "since 뒤에는 부정문이 아니라 '마지막으로 한 일': since I last went. (TOP7 #6)",
+   "distractors": [
+    "It's been 10 days since I didn't last go to the gym.",
+    "It's been 10 days since I last go to the gym.",
+    "It's been 10 days since I last went the gym."
+   ]
   },
   {
    "id": "m1118-02",
@@ -1059,7 +1139,12 @@
     "It's been fifteen years since I started working at this company."
    ],
    "ko": "이 회사에서 일한 지 15년 됐어요.",
-   "tip": "since I worked는 '그만둔 뒤로'라는 뜻이 돼요. 지금도 다니면 since I started working. (TOP7 #6)"
+   "tip": "since I worked는 '그만둔 뒤로'라는 뜻이 돼요. 지금도 다니면 since I started working. (TOP7 #6)",
+   "distractors": [
+    "It's been 15 years since I start working at this company.",
+    "It's been 15 years since I started to working at this company.",
+    "It's been 15 years since I was started working at this company."
+   ]
   },
   {
    "id": "m1118-03",
@@ -1072,7 +1157,12 @@
     "While I was on vacation, I played golf every day."
    ],
    "ko": "휴가 동안 매일 골프를 쳤어요.",
-   "tip": "명사(my vacation) 앞은 during, while 뒤에는 주어+동사. (TOP7 #7)"
+   "tip": "명사(my vacation) 앞은 during, while 뒤에는 주어+동사. (TOP7 #7)",
+   "distractors": [
+    "During I was on vacation, I played golf every day.",
+    "Since my vacation, I played golf every day.",
+    "During my vacation, I was play golf every day."
+   ]
   },
   {
    "id": "m1118-04",
@@ -1086,7 +1176,12 @@
     "I don't want my brother to come."
    ],
    "ko": "(형 얘기) 형이 안 왔으면 좋겠어요.",
-   "tip": "다른 사람이 오는 걸 원하지 않으면 want + 사람 + to: want him to come."
+   "tip": "다른 사람이 오는 걸 원하지 않으면 want + 사람 + to: want him to come.",
+   "distractors": [
+    "I don't want him come.",
+    "I don't want that he come.",
+    "I don't want he to come."
+   ]
   },
   {
    "id": "m1118-05",
@@ -1102,7 +1197,12 @@
     "The problem isn't solved yet."
    ],
    "ko": "그 문제는 (아직) 해결되지 않았어요.",
-   "tip": "문제가 '해결되는' 거라 수동태: isn't solved / hasn't been solved. is + don't를 섞지 마세요. (TOP7 #1)"
+   "tip": "문제가 '해결되는' 거라 수동태: isn't solved / hasn't been solved. is + don't를 섞지 마세요. (TOP7 #1)",
+   "distractors": [
+    "The problem isn't solve.",
+    "The problem doesn't solved.",
+    "The problem isn't solving."
+   ]
   },
   {
    "id": "m1118-06",
@@ -1115,7 +1215,12 @@
     "Yesterday, I drank two bottles of wine."
    ],
    "ko": "어제 와인 두 병을 마셨어요.",
-   "tip": "어제 일이라 drink → drank. 'A 두 병'은 two bottles of A. (TOP7 #3)"
+   "tip": "어제 일이라 drink → drank. 'A 두 병'은 two bottles of A. (TOP7 #3)",
+   "distractors": [
+    "Yesterday I drink two bottles of wine.",
+    "Yesterday I drank two bottle of wine.",
+    "Yesterday I drunk two bottles of wine."
+   ]
   },
   {
    "id": "m1118-07",
@@ -1130,7 +1235,12 @@
     "I did not do any housework."
    ],
    "ko": "집안일을 하나도 안 했어요.",
-   "tip": "housework는 명사라 동사 do가 필요해요: do housework."
+   "tip": "housework는 명사라 동사 do가 필요해요: do housework.",
+   "distractors": [
+    "I didn't any housework.",
+    "I didn't make any housework.",
+    "I didn't did any housework."
+   ]
   },
   {
    "id": "m1118-08",
@@ -1144,7 +1254,12 @@
     "I came down with a stomach flu."
    ],
    "ko": "배탈이 났어요.",
-   "tip": "come down with 뒤에는 병명이 와요 (a cold, a stomach bug). stomach는 '위'일 뿐이에요."
+   "tip": "come down with 뒤에는 병명이 와요 (a cold, a stomach bug). stomach는 '위'일 뿐이에요.",
+   "distractors": [
+    "I came down a stomach bug.",
+    "I came up with a stomach bug.",
+    "I came down to a stomach bug."
+   ]
   },
   {
    "id": "r1119-01",
@@ -1159,7 +1274,12 @@
     "It's been 15 years since I started working here."
    ],
    "ko": "이 회사에서 일한 지 15년 됐어요.",
-   "tip": "since I worked는 '이미 그만뒀다'는 뜻 → since I started working"
+   "tip": "since I worked는 '이미 그만뒀다'는 뜻 → since I started working",
+   "distractors": [
+    "It's been fifteen years since I start working at this company.",
+    "It's been fifteen years since I started to working at this company.",
+    "It's been fifteen years since I was started working at this company."
+   ]
   },
   {
    "id": "r1119-02",
@@ -1170,7 +1290,12 @@
    "answer": "During my vacation, I met some old friends.",
    "accept": [],
    "ko": "휴가 동안 옛 친구들을 만났어요.",
-   "tip": "명사 앞은 during, 주어+동사 앞은 while"
+   "tip": "명사 앞은 during, 주어+동사 앞은 while",
+   "distractors": [
+    "During I was on vacation, I met some old friends.",
+    "Since my vacation, I met some old friends.",
+    "During my vacation, I was met some old friends."
+   ]
   },
   {
    "id": "r1119-03",
@@ -1181,7 +1306,12 @@
    "answer": "Last weekend I stayed at home and just rested.",
    "accept": [],
    "ko": "지난 주말에는 집에서 그냥 쉬었어요.",
-   "tip": "지난 일은 과거형: rest → rested"
+   "tip": "지난 일은 과거형: rest → rested",
+   "distractors": [
+    "Last weekend I stay at home and just rested.",
+    "Last weekend I stayed at home and just resting.",
+    "Last weekend I stayed at home and just rests."
+   ]
   },
   {
    "id": "r1119-04",
@@ -1195,7 +1325,12 @@
     "The problem has not been solved yet."
    ],
    "ko": "그 문제는 아직 해결되지 않았어요.",
-   "tip": "'아직 해결 안 됐다' = hasn't been + p.p. + yet"
+   "tip": "'아직 해결 안 됐다' = hasn't been + p.p. + yet",
+   "distractors": [
+    "The problem hasn't solved yet.",
+    "The problem isn't been solved yet.",
+    "The problem hasn't been solve yet."
+   ]
   },
   {
    "id": "r1119-05",
@@ -1206,7 +1341,12 @@
    "answer": "Last night I drank two bottles of wine.",
    "accept": [],
    "ko": "어젯밤에 와인 두 병을 마셨어요.",
-   "tip": "two bottles of wine · 지난 일은 drank"
+   "tip": "two bottles of wine · 지난 일은 drank",
+   "distractors": [
+    "Last night I drink two bottles of wine.",
+    "Last night I drank two bottle of wine.",
+    "Last night I drunk two bottles of wine."
+   ]
   },
   {
    "id": "r1119-06",
@@ -1220,7 +1360,12 @@
     "Last night I suddenly got a stomachache."
    ],
    "ko": "어젯밤에 갑자기 배가 아팠어요.",
-   "tip": "come down with + 병명(a cold, the flu) · 배탈은 have a stomachache"
+   "tip": "come down with + 병명(a cold, the flu) · 배탈은 have a stomachache",
+   "distractors": [
+    "Last night I suddenly have a stomachache.",
+    "Last night I suddenly had the stomach.",
+    "Last night I suddenly was a stomachache."
+   ]
   },
   {
    "id": "r1119-07",
@@ -1231,7 +1376,12 @@
    "answer": "My company is famous in Korea, but not in other countries.",
    "accept": [],
    "ko": "우리 회사는 한국에서는 유명하지만 다른 나라에서는 아니에요.",
-   "tip": "'~에서는 아니다' = but not in + 장소"
+   "tip": "'~에서는 아니다' = but not in + 장소",
+   "distractors": [
+    "My company is famous in Korea, but not other countries.",
+    "My company is famous in Korea, but not in other country.",
+    "My company is famous in Korea, but in not other countries."
+   ]
   },
   {
    "id": "r1119-08",
@@ -1242,7 +1392,12 @@
    "answer": "I'm afraid of speaking English in front of other people.",
    "accept": [],
    "ko": "다른 사람 앞에서 영어로 말하는 게 두려워요.",
-   "tip": "afraid of + -ing (전치사 빠뜨리기 주의)"
+   "tip": "afraid of + -ing (전치사 빠뜨리기 주의)",
+   "distractors": [
+    "I'm afraid of speak English in front of other people.",
+    "I'm afraid about speaking English in front of other people.",
+    "I'm afraid for speaking English in front of other people."
+   ]
   },
   {
    "id": "r1119-09",
@@ -1253,7 +1408,12 @@
    "answer": "It took a lot of courage.",
    "accept": [],
    "ko": "용기가 많이 필요했어요.",
-   "tip": "'용기가 필요했다' = It took (a lot of) courage"
+   "tip": "'용기가 필요했다' = It took (a lot of) courage",
+   "distractors": [
+    "It took a lot of brave.",
+    "It took a lot of courageous.",
+    "It was took a lot of courage."
+   ]
   },
   {
    "id": "r1119-10",
@@ -1264,7 +1424,12 @@
    "answer": "I was angry about the situation.",
    "accept": [],
    "ko": "그 상황에 화가 났어요.",
-   "tip": "angry about + 상황 (전치사 필요)"
+   "tip": "angry about + 상황 (전치사 필요)",
+   "distractors": [
+    "I was angry for the situation.",
+    "I was angry on the situation.",
+    "I was anger about the situation."
+   ]
   },
   {
    "id": "r1119-11",
@@ -1275,7 +1440,12 @@
    "answer": "I feel sorry for my daughter.",
    "accept": [],
    "ko": "딸에게 미안한 마음이 들어요.",
-   "tip": "'~에게 미안/안쓰럽다' = feel sorry for + 사람"
+   "tip": "'~에게 미안/안쓰럽다' = feel sorry for + 사람",
+   "distractors": [
+    "I feel sorry to my daughter.",
+    "I feel sorry with my daughter.",
+    "I'm feel sorry for my daughter."
+   ]
   },
   {
    "id": "r1119-12",
@@ -1286,7 +1456,12 @@
    "answer": "I worked late, so I was exhausted today.",
    "accept": [],
    "ko": "늦게까지 일해서 오늘 녹초가 됐어요.",
-   "tip": "exhausted는 형용사 → was exhausted"
+   "tip": "exhausted는 형용사 → was exhausted",
+   "distractors": [
+    "I worked late, so I was exhausting today.",
+    "I worked late, so I was exhaust today.",
+    "I worked late, so I did exhausted today."
+   ]
   },
   {
    "id": "r1119-13",
@@ -1297,7 +1472,12 @@
    "answer": "Last week I caught a cold, so I saw a doctor.",
    "accept": [],
    "ko": "지난주에 감기에 걸려서 병원에 갔어요.",
-   "tip": "지난 일은 caught · 진료는 see a doctor"
+   "tip": "지난 일은 caught · 진료는 see a doctor",
+   "distractors": [
+    "Last week I catched a cold, so I saw a doctor.",
+    "Last week I caught a cold, so I met a doctor.",
+    "Last week I caught a cold, so I see a doctor."
+   ]
   },
   {
    "id": "r1119-14",
@@ -1308,7 +1488,12 @@
    "answer": "I used Claude AI yesterday.",
    "accept": [],
    "ko": "어제 Claude AI를 썼어요.",
-   "tip": "어제 일은 과거형 used · 제품 이름 앞 a 없음"
+   "tip": "어제 일은 과거형 used · 제품 이름 앞 a 없음",
+   "distractors": [
+    "I use Claude AI yesterday.",
+    "I was use Claude AI yesterday.",
+    "I using Claude AI yesterday."
+   ]
   },
   {
    "id": "r1119-15",
@@ -1349,7 +1534,12 @@
    "answer": "Whiskey and raw fish are a good pairing.",
    "accept": [],
    "ko": "위스키와 회는 잘 어울리는 조합이에요.",
-   "tip": "주어가 둘이면 are · pairing 앞에 a"
+   "tip": "주어가 둘이면 are · pairing 앞에 a",
+   "distractors": [
+    "Whiskey and raw fish is a good pairing.",
+    "Whiskey and raw fish are good pairing.",
+    "Whiskey and raw fish are a good pairings."
+   ]
   },
   {
    "id": "r1120-02",
@@ -1363,7 +1553,12 @@
     "I did no housework last weekend."
    ],
    "ko": "지난 주말에 집안일을 하나도 안 했어요.",
-   "tip": "housework는 명사 → do housework"
+   "tip": "housework는 명사 → do housework",
+   "distractors": [
+    "I didn't any housework last weekend.",
+    "I didn't make any housework last weekend.",
+    "I didn't did any housework last weekend."
+   ]
   },
   {
    "id": "r1120-03",
@@ -1377,7 +1572,12 @@
     "I don't hate sushi, but I'm just not a big fan of it."
    ],
    "ko": "초밥이 싫은 건 아닌데, 그냥 별로 안 좋아해요.",
-   "tip": "prefer는 비교 대상이 필요 → not a big fan of"
+   "tip": "prefer는 비교 대상이 필요 → not a big fan of",
+   "distractors": [
+    "I don't hate sushi. I'm just not a big fan for it.",
+    "I don't hate sushi. I'm just not big fan of it.",
+    "I don't hate sushi. I just not a big fan of it."
+   ]
   },
   {
    "id": "r1120-04",
@@ -1388,7 +1588,12 @@
    "answer": "My daughter can ride an elephant.",
    "accept": [],
    "ko": "딸은 코끼리를 탈 수 있어요.",
-   "tip": "ride an elephant (on X, 관사 an 필요)"
+   "tip": "ride an elephant (on X, 관사 an 필요)",
+   "distractors": [
+    "My daughter can ride a elephant.",
+    "My daughter can ride elephant.",
+    "My daughter can rides an elephant."
+   ]
   },
   {
    "id": "r1120-05",
@@ -1471,7 +1676,12 @@
     "I was happy while drinking with my friends."
    ],
    "ko": "친구들이랑 술 마시는 동안 행복했어요.",
-   "tip": "동작(drinking)에는 while + 주어 + 동사"
+   "tip": "동작(drinking)에는 while + 주어 + 동사",
+   "distractors": [
+    "I was happy during I was drinking with my friends.",
+    "I was happy while I drinking with my friends.",
+    "I was happy while I was drink with my friends."
+   ]
   },
   {
    "id": "r1123-02",
@@ -1482,7 +1692,12 @@
    "answer": "I always follow traffic rules.",
    "accept": [],
    "ko": "저는 항상 교통 법규를 지켜요.",
-   "tip": "한 문장에 동사는 하나: am 삭제"
+   "tip": "한 문장에 동사는 하나: am 삭제",
+   "distractors": [
+    "I always am follow traffic rules.",
+    "I always following traffic rules.",
+    "I always follows traffic rules."
+   ]
   },
   {
    "id": "r1123-03",
@@ -1493,7 +1708,12 @@
    "answer": "I go to the gym every morning.",
    "accept": [],
    "ko": "매일 아침 헬스장에 가요.",
-   "tip": "습관은 현재형: I'm 다음이 -ing가 아니면 am 삭제"
+   "tip": "습관은 현재형: I'm 다음이 -ing가 아니면 am 삭제",
+   "distractors": [
+    "I going to the gym every morning.",
+    "I go to the gym in every morning.",
+    "I goes to the gym every morning."
+   ]
   },
   {
    "id": "r1123-04",
@@ -1504,7 +1724,12 @@
    "answer": "This event takes place twice a year.",
    "accept": [],
    "ko": "이 행사는 1년에 두 번 열려요.",
-   "tip": "빈도는 twice a year (on X)"
+   "tip": "빈도는 twice a year (on X)",
+   "distractors": [
+    "This event takes place twice for a year.",
+    "This event takes place twice the year.",
+    "This event takes place twice a years."
+   ]
   },
   {
    "id": "r1123-05",
@@ -1515,7 +1740,12 @@
    "answer": "My family consists of three people.",
    "accept": [],
    "ko": "우리 가족은 세 명이에요.",
-   "tip": "consist of는 수동태로 쓰지 않음"
+   "tip": "consist of는 수동태로 쓰지 않음",
+   "distractors": [
+    "My family is consisting of three people.",
+    "My family consist of three people.",
+    "My family consists with three people."
+   ]
   },
   {
    "id": "r1123-06",
@@ -1616,7 +1846,12 @@
    "answer": "I'm going on a diet this month.",
    "accept": [],
    "ko": "이번 달에 다이어트를 할 거예요.",
-   "tip": "예정/진행은 am + -ing"
+   "tip": "예정/진행은 am + -ing",
+   "distractors": [
+    "I'm going in a diet this month.",
+    "I'm went on a diet this month.",
+    "I going on a diet this month."
+   ]
   },
   {
    "id": "r1124-02",
@@ -1629,7 +1864,12 @@
     "I slept only five hours last night."
    ],
    "ko": "어젯밤에 다섯 시간밖에 못 잤어요.",
-   "tip": "과거는 slept만: am 삭제"
+   "tip": "과거는 slept만: am 삭제",
+   "distractors": [
+    "I'm sleep for only five hours last night.",
+    "I was slept for only five hours last night.",
+    "I sleep for only five hours last night."
+   ]
   },
   {
    "id": "r1124-03",
@@ -1640,7 +1880,12 @@
    "answer": "I lay awake all night thinking about work.",
    "accept": [],
    "ko": "일 생각에 밤새 잠을 못 이뤘어요.",
-   "tip": "lie(눕다)의 과거는 lay · was 삭제"
+   "tip": "lie(눕다)의 과거는 lay · was 삭제",
+   "distractors": [
+    "I laid awake all night thinking about work.",
+    "I was lain awake all night thinking about work.",
+    "I lied awake all night thinking about work."
+   ]
   },
   {
    "id": "r1124-04",
@@ -1651,7 +1896,12 @@
    "answer": "My daughter goes to school at eight thirty.",
    "accept": [],
    "ko": "딸은 8시 30분에 학교에 가요.",
-   "tip": "be동사 삭제 + 3인칭 단수 goes"
+   "tip": "be동사 삭제 + 3인칭 단수 goes",
+   "distractors": [
+    "My daughter go to school at eight thirty.",
+    "My daughter is goes to school at eight thirty.",
+    "My daughter going to school at eight thirty."
+   ]
   },
   {
    "id": "r1124-05",
@@ -1662,7 +1912,12 @@
    "answer": "I live in Gwangjin with my family.",
    "accept": [],
    "ko": "가족과 광진구에 살아요.",
-   "tip": "사실은 현재형: I live"
+   "tip": "사실은 현재형: I live",
+   "distractors": [
+    "I living in Gwangjin with my family.",
+    "I am lived in Gwangjin with my family.",
+    "I lives in Gwangjin with my family."
+   ]
   },
   {
    "id": "r1124-06",
@@ -1673,7 +1928,12 @@
    "answer": "I drank too much coffee yesterday.",
    "accept": [],
    "ko": "어제 커피를 너무 많이 마셨어요.",
-   "tip": "과거는 drank만: am 삭제"
+   "tip": "과거는 drank만: am 삭제",
+   "distractors": [
+    "I was drank too much coffee yesterday.",
+    "I drink too much coffee yesterday.",
+    "I drank too many coffee yesterday."
+   ]
   },
   {
    "id": "r1124-07",
@@ -1948,7 +2208,12 @@
     "I prefer small IMAX theaters to big ones."
    ],
    "ko": "저는 큰 IMAX보다 작은 IMAX가 좋아요.",
-   "tip": "than을 쓰려면 비교급이 필요해요: like A more than B / prefer A to B."
+   "tip": "than을 쓰려면 비교급이 필요해요: like A more than B / prefer A to B.",
+   "distractors": [
+    "I like small IMAX most than large IMAX.",
+    "I like small IMAX more then large IMAX.",
+    "I like small IMAX much than large IMAX."
+   ]
   },
   {
    "id": "m1125-03",
@@ -1962,7 +2227,12 @@
     "Daedo Sikdang is a franchise, but it failed."
    ],
    "ko": "대도식당은 프랜차이즈인데, 그 프랜차이즈는 망했어요.",
-   "tip": "fail은 동사라 is failed X → failed (망했다 = went bankrupt). franchise 앞에 a. (TOP7 #1)"
+   "tip": "fail은 동사라 is failed X → failed (망했다 = went bankrupt). franchise 앞에 a. (TOP7 #1)",
+   "distractors": [
+    "Daedo Sikdang is a franchise, but the franchise was failed.",
+    "Daedo Sikdang is a franchise, but the franchise is fail.",
+    "Daedo Sikdang is franchise, but the franchise failed."
+   ]
   },
   {
    "id": "m1125-04",
@@ -1976,7 +2246,12 @@
     "I celebrated my college graduation there."
    ],
    "ko": "거기서 대학 졸업을 축하했어요.",
-   "tip": "'내 졸업'은 my university graduation 처럼 소유격 + 명사로 말해요."
+   "tip": "'내 졸업'은 my university graduation 처럼 소유격 + 명사로 말해요.",
+   "distractors": [
+    "I celebrated graduation of my university there.",
+    "I celebrated my university graduate there.",
+    "I celebrated my graduation of university there."
+   ]
   },
   {
    "id": "m1125-05",
@@ -1990,7 +2265,12 @@
     "I celebrated my wedding in that restaurant."
    ],
    "ko": "그 식당에서 결혼식 축하를 했어요.",
-   "tip": "지난 일이라 celebrated. 결혼 '행사'는 wedding, 소유격 my/our를 붙여요. (TOP7 #3)"
+   "tip": "지난 일이라 celebrated. 결혼 '행사'는 wedding, 소유격 my/our를 붙여요. (TOP7 #3)",
+   "distractors": [
+    "I celebrate my wedding at that restaurant.",
+    "I celebrated my wedding to that restaurant.",
+    "I was celebrated my wedding at that restaurant."
+   ]
   },
   {
    "id": "m1125-06",
@@ -2004,7 +2284,12 @@
     "He is living in Cheongju."
    ],
    "ko": "그는 청주에 살아요.",
-   "tip": "주어가 He면 동사에 -s: lives. (TOP7 #4)"
+   "tip": "주어가 He면 동사에 -s: lives. (TOP7 #4)",
+   "distractors": [
+    "He is live in Cheongju.",
+    "He living in Cheongju.",
+    "He lives at Cheongju."
+   ]
   },
   {
    "id": "m1125-07",
@@ -2018,7 +2303,12 @@
     "So he has to go to a basketball game the next day."
    ],
    "ko": "그래서 그는 다음 날 농구 경기에 가야 해요.",
-   "tip": "He 뒤에는 has to. '그다음 날'은 the next day. (TOP7 #4)"
+   "tip": "He 뒤에는 has to. '그다음 날'은 the next day. (TOP7 #4)",
+   "distractors": [
+    "So he have to go to a basketball match the next day.",
+    "So he has to going to a basketball match the next day.",
+    "So he has to go a basketball match the next day."
+   ]
   },
   {
    "id": "m1125-08",
@@ -2031,7 +2321,12 @@
     "He has to take his students to a basketball game the next day."
    ],
    "ko": "그는 다음 날 학생들을 데리고 농구 경기에 가야 해요.",
-   "tip": "운동 '경기'는 match/game. challenge는 '도전'이에요."
+   "tip": "운동 '경기'는 match/game. challenge는 '도전'이에요.",
+   "distractors": [
+    "He has to take his students to a basketball matching the next day.",
+    "He has to take his students a basketball match the next day.",
+    "He have to take his students to a basketball match the next day."
+   ]
   },
   {
    "id": "m1125-09",
@@ -2047,7 +2342,12 @@
     "When I'm stressed out, I have a drink with my friends."
    ],
    "ko": "스트레스를 받으면 친구들과 술을 마셔요.",
-   "tip": "'스트레스를 받다'는 receive stress가 아니라 be/get stressed (out)."
+   "tip": "'스트레스를 받다'는 receive stress가 아니라 be/get stressed (out).",
+   "distractors": [
+    "When I'm stressful, I drink with my friends.",
+    "When I get stress, I drink with my friends.",
+    "When I'm stress, I drink with my friends."
+   ]
   },
   {
    "id": "m1125-11",
@@ -2060,7 +2360,12 @@
     "Tom Holland usually speaks with an English accent on talk shows."
    ],
    "ko": "톰 홀랜드는 토크쇼에서 보통 영국 억양으로 말해요.",
-   "tip": "목적어 없이 '말하다'는 talk/speak (tell X). 방송 출연은 on a show."
+   "tip": "목적어 없이 '말하다'는 talk/speak (tell X). 방송 출연은 on a show.",
+   "distractors": [
+    "Tom Holland usually tells with an English accent on talk shows.",
+    "Tom Holland usually says with an English accent on talk shows.",
+    "Tom Holland usually talk with an English accent on talk shows."
+   ]
   },
   {
    "id": "m1125-12",
@@ -2075,7 +2380,12 @@
     "I didn't have the courage."
    ],
    "ko": "저는 용기가 없어요.",
-   "tip": "brave는 형용사라 have 뒤에 못 와요. 명사는 courage."
+   "tip": "brave는 형용사라 have 뒤에 못 와요. 명사는 courage.",
+   "distractors": [
+    "I don't have the brave.",
+    "I don't have a courage.",
+    "I don't have the courageous."
+   ]
   },
   {
    "id": "r1125-01",
@@ -2086,7 +2396,12 @@
    "answer": "I didn't enjoy the meeting with my Japanese coworkers.",
    "accept": [],
    "ko": "일본 동료들과의 회의가 즐겁지 않았어요.",
-   "tip": "enjoy는 목적어를 바로 받음 (during X)"
+   "tip": "enjoy는 목적어를 바로 받음 (during X)",
+   "distractors": [
+    "I didn't enjoy at the meeting with my Japanese coworkers.",
+    "I didn't enjoyed the meeting with my Japanese coworkers.",
+    "I didn't enjoy in the meeting with my Japanese coworkers."
+   ]
   },
   {
    "id": "r1125-02",
@@ -2099,7 +2414,12 @@
     "I was frustrated during the meeting."
    ],
    "ko": "회의 내내 답답했어요.",
-   "tip": "내 감정은 felt/was frustrated"
+   "tip": "내 감정은 felt/was frustrated",
+   "distractors": [
+    "I felt frustrating during the meeting.",
+    "I was frustrating during the meeting.",
+    "I felt frustrated while the meeting."
+   ]
   },
   {
    "id": "r1125-03",
@@ -2110,7 +2430,12 @@
    "answer": "We understood what they were saying.",
    "accept": [],
    "ko": "우리는 그들이 하는 말을 이해했어요.",
-   "tip": "지난 일은 과거형 · what이 목적어라 it 삭제"
+   "tip": "지난 일은 과거형 · what이 목적어라 it 삭제",
+   "distractors": [
+    "We understood what they were saying it.",
+    "We understood what were they saying.",
+    "We understood what they were say."
+   ]
   },
   {
    "id": "r1125-04",
@@ -2123,7 +2448,12 @@
     "We didn't get why they wanted to do it."
    ],
    "ko": "그들이 왜 그걸 하려고 했는지 이해가 안 됐어요.",
-   "tip": "과거 이야기는 will 대신 wanted to"
+   "tip": "과거 이야기는 will 대신 wanted to",
+   "distractors": [
+    "We didn't understand why did they want to do it.",
+    "We didn't understood why they wanted to do it.",
+    "We didn't understand why they wanted to doing it."
+   ]
   },
   {
    "id": "r1125-05",
@@ -2134,7 +2464,12 @@
    "answer": "They made requests without thinking them through.",
    "accept": [],
    "ko": "그들은 깊이 생각하지 않고 요구만 했어요.",
-   "tip": "think ~ through = 끝까지 꼼꼼히 생각하다"
+   "tip": "think ~ through = 끝까지 꼼꼼히 생각하다",
+   "distractors": [
+    "They made requests without think them through.",
+    "They made requests without thinking them thorough.",
+    "They did requests without thinking them through."
+   ]
   },
   {
    "id": "r1125-06",
@@ -2147,7 +2482,12 @@
     "I have no idea what they did."
    ],
    "ko": "그들이 뭘 했는지 모르겠어요.",
-   "tip": "what이 목적어 역할 → something 삭제"
+   "tip": "what이 목적어 역할 → something 삭제",
+   "distractors": [
+    "I don't know what did they do.",
+    "I don't know what they did it.",
+    "I don't know what they done."
+   ]
   },
   {
    "id": "r1125-07",
@@ -2160,7 +2500,12 @@
     "It's been 10 days since I last went to the gym."
    ],
    "ko": "헬스장에 마지막으로 간 지 열흘 됐어요.",
-   "tip": "since 뒤에 부정문 X → since I last + 과거형"
+   "tip": "since 뒤에 부정문 X → since I last + 과거형",
+   "distractors": [
+    "It's been ten days since I didn't last go to the gym.",
+    "It's been ten days since I last go to the gym.",
+    "It's been ten days since I last went the gym."
+   ]
   },
   {
    "id": "r1125-08",
@@ -2171,7 +2516,12 @@
    "answer": "I don't want him to come to the party.",
    "accept": [],
    "ko": "형이 파티에 안 왔으면 좋겠어요.",
-   "tip": "다른 사람이 하길 원하면 want + 사람 + to 동사"
+   "tip": "다른 사람이 하길 원하면 want + 사람 + to 동사",
+   "distractors": [
+    "I don't want him come to the party.",
+    "I don't want he to come to the party.",
+    "I don't want that he come to the party."
+   ]
   },
   {
    "id": "r1125-09",
@@ -2252,7 +2602,12 @@
    "answer": "Years ago, we celebrated our wedding at that restaurant.",
    "accept": [],
    "ko": "몇 년 전 그 식당에서 결혼을 축하했어요.",
-   "tip": "지난 일은 celebrated · 결혼식은 wedding · 장소는 at"
+   "tip": "지난 일은 celebrated · 결혼식은 wedding · 장소는 at",
+   "distractors": [
+    "Years ago, we celebrate our wedding at that restaurant.",
+    "Years ago, we celebrated our wedding to that restaurant.",
+    "Years ago, we were celebrated our wedding at that restaurant."
+   ]
   },
   {
    "id": "r1126-02",
@@ -2263,7 +2618,12 @@
    "answer": "My friend lives in Cheongju.",
    "accept": [],
    "ko": "제 친구는 청주에 살아요.",
-   "tip": "3인칭 단수 주어 → lives"
+   "tip": "3인칭 단수 주어 → lives",
+   "distractors": [
+    "My friend is live in Cheongju.",
+    "My friend living in Cheongju.",
+    "My friend lives at Cheongju."
+   ]
   },
   {
    "id": "r1126-03",
@@ -2274,7 +2634,12 @@
    "answer": "After they changed the actor, I stopped watching.",
    "accept": [],
    "ko": "배우가 바뀐 뒤로 안 보게 됐어요.",
-   "tip": "after + 주어 + 과거동사 · 그만두다 = stop -ing"
+   "tip": "after + 주어 + 과거동사 · 그만두다 = stop -ing",
+   "distractors": [
+    "After they changed the actor, I stopped to watch.",
+    "After changed the actor, I stopped watching.",
+    "After they change the actor, I stopped watching."
+   ]
   },
   {
    "id": "r1126-04",
@@ -2287,7 +2652,12 @@
     "My friend lives in Busan and he has two kids."
    ],
    "ko": "제 친구는 부산에 살고 아이가 둘이에요.",
-   "tip": "3인칭 단수 → lives, has"
+   "tip": "3인칭 단수 → lives, has",
+   "distractors": [
+    "My friend lives in Busan, and he have two kids.",
+    "My friend live in Busan, and he has two kids.",
+    "My friend is lives in Busan, and he has two kids."
+   ]
   },
   {
    "id": "r1126-05",
@@ -2552,7 +2922,12 @@
     "I hope the movie is as close as possible to the original story."
    ],
    "ko": "영화가 원작과 최대한 비슷했으면 좋겠어요.",
-   "tip": "'최대한 비슷하게'는 as similar as possible (same은 비교 표현에 못 써요)."
+   "tip": "'최대한 비슷하게'는 as similar as possible (same은 비교 표현에 못 써요).",
+   "distractors": [
+    "I hope the movie is as same as possible to the original story.",
+    "I hope the movie is similar as possible to the original story.",
+    "I hope the movie is as similar as possibly to the original story."
+   ]
   },
   {
    "id": "m1127-02",
@@ -2567,7 +2942,12 @@
     "I don't have time, so I need to make up my mind."
    ],
    "ko": "시간이 별로 없어서 결정을 내려야 해요.",
-   "tip": "make up my mind 자체가 '결정하다'라 decided to와 겹쳐요."
+   "tip": "make up my mind 자체가 '결정하다'라 decided to와 겹쳐요.",
+   "distractors": [
+    "I don't have time, so I have to make my mind.",
+    "I don't have time, so I have to make up mind.",
+    "I don't have time, so I have to decide to make up my mind."
+   ]
   },
   {
    "id": "m1127-03",
@@ -2580,7 +2960,12 @@
     "He was the first to think of providing movies for free."
    ],
    "ko": "그는 영화를 무료로 제공하는 걸 생각해 냈어요.",
-   "tip": "was + thought를 겹치면 수동태가 돼요. 그가 생각한 거라 He thought of -ing. (TOP7 #1)"
+   "tip": "was + thought를 겹치면 수동태가 돼요. 그가 생각한 거라 He thought of -ing. (TOP7 #1)",
+   "distractors": [
+    "He was think of providing movies for free.",
+    "He thought of provide movies for free.",
+    "He thought to providing movies for free."
+   ]
   },
   {
    "id": "m1127-05",
@@ -2595,7 +2980,12 @@
     "There isn't much food in the fridge."
    ],
    "ko": "냉장고에 먹을 게 없어요.",
-   "tip": "not 바로 뒤에 명사를 못 붙여요: no food / isn't any food."
+   "tip": "not 바로 뒤에 명사를 못 붙여요: no food / isn't any food.",
+   "distractors": [
+    "There is no any food in the fridge.",
+    "There are no food in the fridge.",
+    "There isn't no food in the fridge."
+   ]
   },
   {
    "id": "m1127-08",
@@ -2611,7 +3001,12 @@
     "I have been very stressed out lately."
    ],
    "ko": "요즘 스트레스를 많이 받았어요.",
-   "tip": "receive stress는 안 써요 → be stressed (out). 현재완료와는 nowadays보다 lately."
+   "tip": "receive stress는 안 써요 → be stressed (out). 현재완료와는 nowadays보다 lately.",
+   "distractors": [
+    "I have been really stress out lately.",
+    "I have really stressed out lately.",
+    "I have been really stressful out lately."
+   ]
   },
   {
    "id": "m1127-10",
@@ -2625,7 +3020,12 @@
     "Drinking is making my brain slow."
    ],
    "ko": "술 때문에 머리가 멍해져요.",
-   "tip": "'~를 …하게 만들다'는 make + 목적어 + 형용사 (동사 is를 또 넣지 않아요). 멍한 머리는 foggy."
+   "tip": "'~를 …하게 만들다'는 make + 목적어 + 형용사 (동사 is를 또 넣지 않아요). 멍한 머리는 foggy.",
+   "distractors": [
+    "Drinking is making my brain is foggy.",
+    "Drinking is making my brain to foggy.",
+    "Drinking is making my brain foggily."
+   ]
   },
   {
    "id": "m1127-12",
@@ -2638,7 +3038,12 @@
     "We listen to music."
    ],
    "ko": "우리는 음악을 들어요.",
-   "tip": "listen 뒤에는 to가 꼭 필요해요. (TOP7 #2)"
+   "tip": "listen 뒤에는 to가 꼭 필요해요. (TOP7 #2)",
+   "distractors": [
+    "We listen at the music.",
+    "We listen with the music.",
+    "We're listen to the music."
+   ]
   },
   {
    "id": "r1127-01",
@@ -2649,7 +3054,12 @@
    "answer": "I watched the WTGL on YouTube last night.",
    "accept": [],
    "ko": "어젯밤 유튜브로 WTGL을 봤어요.",
-   "tip": "YouTube·TV·Netflix 같은 플랫폼은 on"
+   "tip": "YouTube·TV·Netflix 같은 플랫폼은 on",
+   "distractors": [
+    "I watched the WTGL in YouTube last night.",
+    "I watched the WTGL at YouTube last night.",
+    "I watch the WTGL on YouTube last night."
+   ]
   },
   {
    "id": "r1127-02",
@@ -2660,7 +3070,12 @@
    "answer": "A Korean player named Ina Yoon joined the league.",
    "accept": [],
    "ko": "윤이나라는 한국 선수가 리그에 합류했어요.",
-   "tip": "이름 소개는 named ~ · 단수 명사 앞 a"
+   "tip": "이름 소개는 named ~ · 단수 명사 앞 a",
+   "distractors": [
+    "A Korean player name Ina Yoon joined the league.",
+    "A Korean player naming Ina Yoon joined the league.",
+    "A Korean player was named Ina Yoon joined the league."
+   ]
   },
   {
    "id": "r1127-03",
@@ -2671,7 +3086,12 @@
    "answer": "Only famous players can join the league.",
    "accept": [],
    "ko": "유명한 선수들만 리그에 참가할 수 있어요.",
-   "tip": "철자: famous"
+   "tip": "철자: famous",
+   "distractors": [
+    "Only famouse players can join the league.",
+    "Only fame players can join the league.",
+    "Only famous players can joined the league."
+   ]
   },
   {
    "id": "r1127-04",
@@ -2682,7 +3102,12 @@
    "answer": "She played really well and won the match.",
    "accept": [],
    "ko": "그녀는 정말 잘해서 경기에서 이겼어요.",
-   "tip": "'잘했다' = play well"
+   "tip": "'잘했다' = play well",
+   "distractors": [
+    "She played really good and won the match.",
+    "She played a really good and won the match.",
+    "She played really well and win the match."
+   ]
   },
   {
    "id": "r1127-05",
@@ -2695,7 +3120,12 @@
     "I decided to keep watching the WTGL and write a Brunch post about it."
    ],
    "ko": "앞으로도 WTGL을 계속 보고 브런치에 글을 쓸 거예요.",
-   "tip": "계속 ~하다 = keep -ing · 브런치 글 = a Brunch post"
+   "tip": "계속 ~하다 = keep -ing · 브런치 글 = a Brunch post",
+   "distractors": [
+    "I'll keep watch the WTGL and write a Brunch post about it.",
+    "I'll keep to watching the WTGL and write a Brunch post about it.",
+    "I'll keep watching the WTGL and write a Brunch about it."
+   ]
   },
   {
    "id": "r1127-06",
@@ -2706,7 +3136,12 @@
    "answer": "I celebrated my university graduation at that restaurant.",
    "accept": [],
    "ko": "그 식당에서 대학 졸업을 축하했어요.",
-   "tip": "of 구조 대신 my university graduation"
+   "tip": "of 구조 대신 my university graduation",
+   "distractors": [
+    "I celebrated graduation of my university at that restaurant.",
+    "I celebrated my university graduate at that restaurant.",
+    "I celebrated my graduation of university at that restaurant."
+   ]
   },
   {
    "id": "r1127-07",
@@ -2717,7 +3152,12 @@
    "answer": "He has to take his students to a basketball match tomorrow.",
    "accept": [],
    "ko": "그는 내일 학생들을 데리고 농구 시합에 가야 해요.",
-   "tip": "3인칭 has · take 사람 to 장소 · match"
+   "tip": "3인칭 has · take 사람 to 장소 · match",
+   "distractors": [
+    "He have to take his students to a basketball match tomorrow.",
+    "He has to take his students a basketball match tomorrow.",
+    "He has to taking his students to a basketball match tomorrow."
+   ]
   },
   {
    "id": "r1127-08",
@@ -2728,7 +3168,12 @@
    "answer": "He usually talks with an English accent on talk shows.",
    "accept": [],
    "ko": "그는 토크쇼에서 보통 영국 억양으로 말해요.",
-   "tip": "tell은 사람·내용이 필요, 그냥 말하다는 talk"
+   "tip": "tell은 사람·내용이 필요, 그냥 말하다는 talk",
+   "distractors": [
+    "He usually says with an English accent on talk shows.",
+    "He usually talk with an English accent on talk shows.",
+    "He usually tells an English accent on talk shows."
+   ]
   },
   {
    "id": "r1127-09",
@@ -2819,7 +3264,12 @@
    "answer": "I got a fine for smoking.",
    "accept": [],
    "ko": "흡연으로 벌금을 냈어요.",
-   "tip": "get a fine + for + 이유"
+   "tip": "get a fine + for + 이유",
+   "distractors": [
+    "I got a fine about smoking.",
+    "I got a fine of smoking.",
+    "I got a fine for smoke."
+   ]
   },
   {
    "id": "r1130-02",
@@ -2830,7 +3280,12 @@
    "answer": "When I entered the meeting room, everyone was waiting.",
    "accept": [],
    "ko": "회의실에 들어갔을 때 모두 기다리고 있었어요.",
-   "tip": "entered만으로 과거: was 삭제"
+   "tip": "entered만으로 과거: was 삭제",
+   "distractors": [
+    "When I was enter the meeting room, everyone was waiting.",
+    "When I entered to the meeting room, everyone was waiting.",
+    "When I am entered the meeting room, everyone was waiting."
+   ]
   },
   {
    "id": "r1130-03",
@@ -2843,7 +3298,12 @@
     "There is an IMAX theater near my house."
    ],
    "ko": "우리 집 근처에 IMAX 영화관이 있어요.",
-   "tip": "'~이 있다'는 There is + 명사 + 장소"
+   "tip": "'~이 있다'는 There is + 명사 + 장소",
+   "distractors": [
+    "There is a IMAX theater near my place.",
+    "It is an IMAX theater near my place.",
+    "There are an IMAX theater near my place."
+   ]
   },
   {
    "id": "r1130-04",
@@ -2954,7 +3414,12 @@
    "answer": "I want the movie to be as similar as possible to the original story.",
    "accept": [],
    "ko": "영화가 원작과 최대한 비슷했으면 좋겠어요.",
-   "tip": "가능한 한 비슷하게 = as similar as possible to"
+   "tip": "가능한 한 비슷하게 = as similar as possible to",
+   "distractors": [
+    "I want the movie to be as same as possible to the original story.",
+    "I want the movie to be similar as possible to the original story.",
+    "I want the movie be as similar as possible to the original story."
+   ]
   },
   {
    "id": "r1201-02",
@@ -2965,7 +3430,12 @@
    "answer": "Because I don't have much time, I have to make up my mind.",
    "accept": [],
    "ko": "시간이 별로 없어서 마음을 정해야 해요.",
-   "tip": "make up my mind 자체가 '결정하다' (decided to 중복)"
+   "tip": "make up my mind 자체가 '결정하다' (decided to 중복)",
+   "distractors": [
+    "Because I don't have much time, I have to make my mind.",
+    "Because I don't have much time, I have to make up mind.",
+    "Because of I don't have much time, I have to make up my mind."
+   ]
   },
   {
    "id": "r1201-03",
@@ -2978,7 +3448,12 @@
     "There is no food in the fridge."
    ],
    "ko": "냉장고에 음식이 별로 없어요.",
-   "tip": "not + 명사 X → no / isn't much"
+   "tip": "not + 명사 X → no / isn't much",
+   "distractors": [
+    "There isn't many food in the fridge.",
+    "There aren't much food in the fridge.",
+    "There isn't much foods in the fridge."
+   ]
   },
   {
    "id": "r1201-04",
@@ -2989,7 +3464,12 @@
    "answer": "There was an important presentation yesterday.",
    "accept": [],
    "ko": "어제 중요한 발표가 있었어요.",
-   "tip": "yesterday → was"
+   "tip": "yesterday → was",
+   "distractors": [
+    "There were an important presentation yesterday.",
+    "There has an important presentation yesterday.",
+    "There had an important presentation yesterday."
+   ]
   },
   {
    "id": "r1201-05",
@@ -3000,7 +3480,12 @@
    "answer": "Usually, there are no buses after midnight.",
    "accept": [],
    "ko": "보통 자정 이후에는 버스가 없어요.",
-   "tip": "습관·일반 사실은 현재 · buses"
+   "tip": "습관·일반 사실은 현재 · buses",
+   "distractors": [
+    "Usually, there is no buses after midnight.",
+    "Usually, there are no bus after midnight.",
+    "Usually, it has no buses after midnight."
+   ]
   },
   {
    "id": "r1201-06",
@@ -3011,7 +3496,12 @@
    "answer": "I want to cut down on drinking.",
    "accept": [],
    "ko": "술을 줄이고 싶어요.",
-   "tip": "줄이다 = cut down on"
+   "tip": "줄이다 = cut down on",
+   "distractors": [
+    "I want to cut down in drinking.",
+    "I want to cut up on drinking.",
+    "I want to cut down on to drink."
+   ]
   },
   {
    "id": "r1201-07",
@@ -3024,7 +3514,12 @@
     "On Saturday mornings, we listen to the music and have brunch."
    ],
    "ko": "토요일 아침마다 음악을 들으며 브런치를 먹어요.",
-   "tip": "listen은 to가 꼭 필요"
+   "tip": "listen은 to가 꼭 필요",
+   "distractors": [
+    "On Saturday mornings, we listen at music and have brunch.",
+    "On Saturday mornings, we listen with music and have brunch.",
+    "On Saturday mornings, we're listen to music and have brunch."
+   ]
   },
   {
    "id": "r1201-08",
@@ -3035,7 +3530,12 @@
    "answer": "I pushed myself to study English today.",
    "accept": [],
    "ko": "오늘 스스로를 밀어붙여 영어 공부를 했어요.",
-   "tip": "오늘 이미 한 일 → 과거형"
+   "tip": "오늘 이미 한 일 → 과거형",
+   "distractors": [
+    "I pushed me to study English today.",
+    "I pushed myself study English today.",
+    "I was pushed myself to study English today."
+   ]
   },
   {
    "id": "r1201-09",
@@ -3049,7 +3549,12 @@
     "I built my own English learning system using AI."
    ],
    "ko": "AI를 이용해서 나만의 영어 학습 시스템을 만들었어요.",
-   "tip": "도구는 using / with (by X)"
+   "tip": "도구는 using / with (by X)",
+   "distractors": [
+    "I made my own English learning system used AI.",
+    "I made my own English learning system use AI.",
+    "I made my own English learning system for using AI."
+   ]
   },
   {
    "id": "r1201-10",
@@ -3062,7 +3567,12 @@
     "The AI offers me English study materials."
    ],
    "ko": "AI가 영어 학습 자료를 줘요.",
-   "tip": "3인칭 -s · provide A with B"
+   "tip": "3인칭 -s · provide A with B",
+   "distractors": [
+    "The AI provide me with English study materials.",
+    "The AI provides me for English study materials.",
+    "The AI provides with me English study materials."
+   ]
   },
   {
    "id": "r1201-11",
@@ -3363,7 +3873,12 @@
     "That depends on how important the project is."
    ],
    "ko": "그 프로젝트가 얼마나 중요한지에 달려 있어요.",
-   "tip": "주어 It이 필요해요. how important 뒤에도 주어 + 동사(the project is)."
+   "tip": "주어 It이 필요해요. how important 뒤에도 주어 + 동사(the project is).",
+   "distractors": [
+    "It depends on how important is the project.",
+    "It depends on how the project is important.",
+    "It depend on how important the project is."
+   ]
   },
   {
    "id": "m1202-04",
@@ -3376,7 +3891,12 @@
     "We needed to leave early."
    ],
    "ko": "우리는 일찍 나와야 했어요.",
-   "tip": "had to = have to의 과거. 둘을 겹쳐 쓰지 않아요."
+   "tip": "had to = have to의 과거. 둘을 겹쳐 쓰지 않아요.",
+   "distractors": [
+    "We had to left early.",
+    "We had to leaving early.",
+    "We had have to leave early."
+   ]
   },
   {
    "id": "m1202-05",
@@ -3389,7 +3909,12 @@
     "We are getting old, so we couldn't drink a lot."
    ],
    "ko": "우리도 나이가 들어서 술을 많이 못 마셨어요.",
-   "tip": "We 뒤에는 was가 아니라 are/were. '나이가 들어간다'는 We're getting old."
+   "tip": "We 뒤에는 was가 아니라 are/were. '나이가 들어간다'는 We're getting old.",
+   "distractors": [
+    "We was getting old, so we couldn't drink a lot.",
+    "We're get old, so we couldn't drink a lot.",
+    "We're getting the old, so we couldn't drink a lot."
+   ]
   },
   {
    "id": "m1202-06",
@@ -3404,7 +3929,12 @@
     "My wife can't take vacation in the off-season."
    ],
    "ko": "아내는 비수기에 휴가를 못 내요.",
-   "tip": "휴가는 take a vacation / take time off. 시기는 in the off-season."
+   "tip": "휴가는 take a vacation / take time off. 시기는 in the off-season.",
+   "distractors": [
+    "My wife can't take a vacation on the off-season.",
+    "My wife can't take a vacation at the off-season.",
+    "My wife can't takes a vacation in the off-season."
+   ]
   },
   {
    "id": "m1202-07",
@@ -3419,7 +3949,12 @@
     "I always try to fit around her schedule."
    ],
    "ko": "저는 항상 아내 일정에 맞추려고 해요.",
-   "tip": "fit her schedule은 어색해요. '~ 일정에 맞추다'는 work around / fit in with her schedule (결국 it's up to her)."
+   "tip": "fit her schedule은 어색해요. '~ 일정에 맞추다'는 work around / fit in with her schedule (결국 it's up to her).",
+   "distractors": [
+    "I always try to work around with her schedule.",
+    "I always try to working around her schedule.",
+    "I always try to work on her schedule."
+   ]
   },
   {
    "id": "m1202-08",
@@ -3432,7 +3967,12 @@
     "My wife wants to go to a Sung Si Kyung concert."
    ],
    "ko": "아내는 성시경 콘서트에 가고 싶어 해요.",
-   "tip": "주어 My wife(3인칭 단수) → wants. (TOP7 #4)"
+   "tip": "주어 My wife(3인칭 단수) → wants. (TOP7 #4)",
+   "distractors": [
+    "My wife is want to go to a Sung Si-kyung concert.",
+    "My wife wants go to a Sung Si-kyung concert.",
+    "My wife wants to going to a Sung Si-kyung concert."
+   ]
   },
   {
    "id": "m1202-09",
@@ -3446,7 +3986,12 @@
     "The concert overlaps with our trip."
    ],
    "ko": "그 일정이 우리 여행이랑 겹쳐요.",
-   "tip": "overlap은 동사라 is를 빼고 overlaps. (TOP7 #1)"
+   "tip": "overlap은 동사라 is를 빼고 overlaps. (TOP7 #1)",
+   "distractors": [
+    "The schedule overlap with our trip.",
+    "The schedule is overlapped with our trip.",
+    "The schedule overlaps to our trip."
+   ]
   },
   {
    "id": "m1202-11",
@@ -3460,7 +4005,12 @@
     "It's a masculine design."
    ],
    "ko": "디자인이 남성적이에요.",
-   "tip": "'남성적인'은 형용사 masculine (man's design X)."
+   "tip": "'남성적인'은 형용사 masculine (man's design X).",
+   "distractors": [
+    "The design is masculinity.",
+    "The design is a masculine.",
+    "The design is male's."
+   ]
   },
   {
    "id": "m1202-12",
@@ -3475,7 +4025,12 @@
     "I have always been dreaming of owning a Land Rover."
    ],
    "ko": "저는 늘 랜드로버를 갖는 걸 꿈꿔 왔어요.",
-   "tip": "always는 have 바로 뒤에: I've always dreamed of -ing."
+   "tip": "always는 have 바로 뒤에: I've always dreamed of -ing.",
+   "distractors": [
+    "I have always dreamed of own a Land Rover.",
+    "I have always dreamed to owning a Land Rover.",
+    "I have been always dreamed of owning a Land Rover."
+   ]
   },
   {
    "id": "m1202-13",
@@ -3489,7 +4044,12 @@
     "I wanted to have a Land Rover Discovery."
    ],
    "ko": "랜드로버 디스커버리를 갖고 싶었어요.",
-   "tip": "discover는 '발견하다'예요. 차 이름은 a Land Rover Discovery, '갖다'는 own."
+   "tip": "discover는 '발견하다'예요. 차 이름은 a Land Rover Discovery, '갖다'는 own.",
+   "distractors": [
+    "I wanted to owned a Land Rover Discovery.",
+    "I wanted owning a Land Rover Discovery.",
+    "I wanted to discover a Land Rover Discovery."
+   ]
   },
   {
    "id": "m1202-15",
@@ -3502,7 +4062,12 @@
     "I spoke Korean, and Nick translated it into English."
    ],
    "ko": "제가 한국어로 말하고 닉이 영어로 통역해 줬어요.",
-   "tip": "지난 일이라 둘 다 과거형: spoke, translated. (TOP7 #3)"
+   "tip": "지난 일이라 둘 다 과거형: spoke, translated. (TOP7 #3)",
+   "distractors": [
+    "I speak in Korean, and Nick translated it into English.",
+    "I spoke in Korean, and Nick translate it into English.",
+    "I spoken in Korean, and Nick translated it into English."
+   ]
   },
   {
    "id": "m1202-16",
@@ -3516,7 +4081,12 @@
    ],
    "ko": "어제 일본 파트너사에 연락했어요.",
    "tip": "contact는 바로 목적어를 받아요 (contact to X). (TOP7 #2)",
-   "source": "TOP7"
+   "source": "TOP7",
+   "distractors": [
+    "I contacted with our partner in Japan yesterday.",
+    "I contacted at our partner in Japan yesterday.",
+    "I contact our partner in Japan yesterday."
+   ]
   },
   {
    "id": "m1202-17",
@@ -3530,7 +4100,12 @@
    ],
    "ko": "우리는 아직 고객사 답장을 기다리고 있어요.",
    "tip": "wait 뒤에 기다리는 대상이 오면 for가 필요해요. (TOP7 #2)",
-   "source": "TOP7"
+   "source": "TOP7",
+   "distractors": [
+    "We are still waiting to the client's reply.",
+    "We are still wait for the client's reply.",
+    "We are still waiting at the client's reply."
+   ]
   },
   {
    "id": "m1202-18",
@@ -3545,7 +4120,12 @@
    ],
    "ko": "고객사가 주문을 취소했을 때 정말 충격받았어요.",
    "tip": "내가 충격을 '받은' 거면 shocked, shocking은 '충격을 주는'. (TOP7 #5)",
-   "source": "TOP7"
+   "source": "TOP7",
+   "distractors": [
+    "I was very shock when the client canceled the order.",
+    "I very shocked when the client canceled the order.",
+    "I was very shocked when the client cancels the order."
+   ]
   },
   {
    "id": "r1202-01",
@@ -3556,7 +4136,12 @@
    "answer": "There is no parking lot nearby.",
    "accept": [],
    "ko": "근처에 주차장이 없어요.",
-   "tip": "not + 명사 X → no + 명사"
+   "tip": "not + 명사 X → no + 명사",
+   "distractors": [
+    "There is no any parking lot nearby.",
+    "There are no parking lot nearby.",
+    "There isn't no parking lot nearby."
+   ]
   },
   {
    "id": "r1202-02",
@@ -3570,7 +4155,12 @@
     "I have been really stressed out lately."
    ],
    "ko": "요즘 스트레스를 정말 많이 받고 있어요.",
-   "tip": "receive stress X → have been stressed out"
+   "tip": "receive stress X → have been stressed out",
+   "distractors": [
+    "I've been really stress out lately.",
+    "I've really stressed out lately.",
+    "I've been really stressful out lately."
+   ]
   },
   {
    "id": "r1202-03",
@@ -3581,7 +4171,12 @@
    "answer": "She goes to an English academy.",
    "accept": [],
    "ko": "딸은 영어 학원에 다녀요.",
-   "tip": "3인칭 단수 → goes · an English academy"
+   "tip": "3인칭 단수 → goes · an English academy",
+   "distractors": [
+    "She is goes to an English academy.",
+    "She goes to a English academy.",
+    "She going to an English academy."
+   ]
   },
   {
    "id": "r1202-04",
@@ -3702,7 +4297,12 @@
    "answer": "I took a nap during lunch.",
    "accept": [],
    "ko": "점심시간에 낮잠을 잤어요.",
-   "tip": "'~동안'은 during + 명사"
+   "tip": "'~동안'은 during + 명사",
+   "distractors": [
+    "I took a nap while lunch.",
+    "I took a nap during eating lunch.",
+    "I was took a nap during lunch."
+   ]
   },
   {
    "id": "r1203-02",
@@ -3713,7 +4313,12 @@
    "answer": "We were tired, so we had to leave early.",
    "accept": [],
    "ko": "피곤해서 일찍 나와야 했어요.",
-   "tip": "had to 한 번만"
+   "tip": "had to 한 번만",
+   "distractors": [
+    "We were tired, so we had to left early.",
+    "We were tired, so we had to leaving early.",
+    "We were tired, so we had have to leave early."
+   ]
   },
   {
    "id": "r1203-03",
@@ -3724,7 +4329,12 @@
    "answer": "My wife can't take time off in the off-season.",
    "accept": [],
    "ko": "아내는 비수기에 휴가를 낼 수 없어요.",
-   "tip": "휴가 내다 = take time off · 시즌은 in the"
+   "tip": "휴가 내다 = take time off · 시즌은 in the",
+   "distractors": [
+    "My wife can't take time off on the off-season.",
+    "My wife can't take time off at the off-season.",
+    "My wife can't take a time off in the off-season."
+   ]
   },
   {
    "id": "r1203-04",
@@ -3735,7 +4345,12 @@
    "answer": "I don't like electric cars.",
    "accept": [],
    "ko": "전기차를 안 좋아해요.",
-   "tip": "전기의 = electric, 전자의 = electronic"
+   "tip": "전기의 = electric, 전자의 = electronic",
+   "distractors": [
+    "I don't like electricity cars.",
+    "I don't like electrical cars.",
+    "I don't likes electric cars."
+   ]
   },
   {
    "id": "r1203-05",
@@ -3746,7 +4361,12 @@
    "answer": "In the meeting, I spoke in Korean, and Nick translated it into English.",
    "accept": [],
    "ko": "회의에서 제가 한국어로 말하고 닉이 영어로 통역했어요.",
-   "tip": "지난 일은 spoke"
+   "tip": "지난 일은 spoke",
+   "distractors": [
+    "In the meeting, I spoken in Korean, and Nick translated it into English.",
+    "In the meeting, I spoke in Korean, and Nick translate it into English.",
+    "In the meeting, I was speak in Korean, and Nick translated it into English."
+   ]
   },
   {
    "id": "r1203-06",
@@ -3839,7 +4459,12 @@
     "I was not busy yesterday."
    ],
    "ko": "어제는 바쁘지 않았어요.",
-   "tip": "busy는 형용사 → wasn't (didn't X)"
+   "tip": "busy는 형용사 → wasn't (didn't X)",
+   "distractors": [
+    "I wasn't busied yesterday.",
+    "I don't busy yesterday.",
+    "I weren't busy yesterday."
+   ]
   },
   {
    "id": "r1204-02",
@@ -3850,7 +4475,12 @@
    "answer": "The design is very masculine.",
    "accept": [],
    "ko": "디자인이 아주 남성적이에요.",
-   "tip": "남성적인 = masculine"
+   "tip": "남성적인 = masculine",
+   "distractors": [
+    "The design is very masculinity.",
+    "The design is a very masculine.",
+    "The design is very male's."
+   ]
   },
   {
    "id": "r1204-03",
@@ -4013,7 +4643,12 @@
     "I like small IMAX theaters more than big ones."
    ],
    "ko": "큰 IMAX 관보다 작은 IMAX 관이 더 좋아요.",
-   "tip": "prefer A to B (than X) / like A more than B"
+   "tip": "prefer A to B (than X) / like A more than B",
+   "distractors": [
+    "I prefer small IMAX theaters than big ones.",
+    "I prefer small IMAX theaters from big ones.",
+    "I prefer small IMAX theaters to big one."
+   ]
   },
   {
    "id": "r1207-02",
@@ -4024,7 +4659,12 @@
    "answer": "The franchise went bankrupt.",
    "accept": [],
    "ko": "그 프랜차이즈는 망했어요.",
-   "tip": "파산하다 = go bankrupt (is failed X)"
+   "tip": "파산하다 = go bankrupt (is failed X)",
+   "distractors": [
+    "The franchise went bankruptcy.",
+    "The franchise was went bankrupt.",
+    "The franchise went to bankrupt."
+   ]
   },
   {
    "id": "r1207-03",
@@ -4039,7 +4679,12 @@
     "When I'm stressed, I drink with my friends."
    ],
    "ko": "스트레스 받으면 친구들이랑 한잔해요.",
-   "tip": "receive stress X → be stressed (out)"
+   "tip": "receive stress X → be stressed (out)",
+   "distractors": [
+    "When I'm stress out, I have a drink with my friends.",
+    "When I'm stressful, I have a drink with my friends.",
+    "When I get stress, I have a drink with my friends."
+   ]
   },
   {
    "id": "r1207-04",
@@ -4052,7 +4697,12 @@
     "I don't have the courage to finish that thick book."
    ],
    "ko": "그 두꺼운 책을 끝낼 용기가 없었어요.",
-   "tip": "brave는 형용사 → the courage (명사)"
+   "tip": "brave는 형용사 → the courage (명사)",
+   "distractors": [
+    "I didn't have the brave to finish that thick book.",
+    "I didn't have the courageous to finish that thick book.",
+    "I didn't have the courage finishing that thick book."
+   ]
   },
   {
    "id": "r1207-05",
@@ -4065,7 +4715,12 @@
     "Full Swing is not famous in Korea."
    ],
    "ko": "풀스윙은 한국에서 유명하지 않아요.",
-   "tip": "famous는 형용사 → isn't (didn't X)"
+   "tip": "famous는 형용사 → isn't (didn't X)",
+   "distractors": [
+    "Full Swing doesn't famous in Korea.",
+    "Full Swing isn't fame in Korea.",
+    "Full Swing isn't famous at Korea."
+   ]
   },
   {
    "id": "r1207-06",
@@ -4076,7 +4731,12 @@
    "answer": "It depends on how important it is.",
    "accept": [],
    "ko": "얼마나 중요한지에 달려 있어요.",
-   "tip": "주어 It + how + 형용사 + it is까지 끝내기"
+   "tip": "주어 It + how + 형용사 + it is까지 끝내기",
+   "distractors": [
+    "It depends on how important is it.",
+    "It depends on how it is important.",
+    "It depend on how important it is."
+   ]
   },
   {
    "id": "r1207-07",
@@ -4087,7 +4747,12 @@
    "answer": "My wife wants to go to a concert.",
    "accept": [],
    "ko": "아내는 콘서트에 가고 싶어 해요.",
-   "tip": "3인칭 단수 → wants"
+   "tip": "3인칭 단수 → wants",
+   "distractors": [
+    "My wife is want to go to a concert.",
+    "My wife wants go to a concert.",
+    "My wife wants to going to a concert."
+   ]
   },
   {
    "id": "r1207-08",
@@ -4098,7 +4763,12 @@
    "answer": "The concert overlaps with our trip.",
    "accept": [],
    "ko": "콘서트가 우리 여행이랑 겹쳐요.",
-   "tip": "overlap은 동사 → overlaps (is X)"
+   "tip": "overlap은 동사 → overlaps (is X)",
+   "distractors": [
+    "The concert overlap with our trip.",
+    "The concert is overlapped with our trip.",
+    "The concert overlaps to our trip."
+   ]
   },
   {
    "id": "r1207-09",
@@ -4109,7 +4779,12 @@
    "answer": "I tried hard this year, but it didn't pay off.",
    "accept": [],
    "ko": "올해 열심히 했지만 결과가 안 나왔어요.",
-   "tip": "노력이 결실을 맺다 = pay off"
+   "tip": "노력이 결실을 맺다 = pay off",
+   "distractors": [
+    "I tried hard this year, but it didn't pay out.",
+    "I tried hard this year, but it didn't paid off.",
+    "I tried hard this year, but it wasn't pay off."
+   ]
   },
   {
    "id": "r1207-10",
@@ -4122,7 +4797,12 @@
     "I have always dreamed of owning a Land Rover."
    ],
    "ko": "항상 랜드로버를 갖는 꿈을 꿔 왔어요.",
-   "tip": "have always + p.p. · dream of + -ing"
+   "tip": "have always + p.p. · dream of + -ing",
+   "distractors": [
+    "I've always dreamed of own a Land Rover.",
+    "I've always dreamed to owning a Land Rover.",
+    "I've been always dreamed of owning a Land Rover."
+   ]
   },
   {
    "id": "r1207-11",
@@ -4255,7 +4935,12 @@
     "Last year I succeeded in achieving my goal."
    ],
    "ko": "작년에 목표 달성에 성공했어요.",
-   "tip": "succeed in + -ing"
+   "tip": "succeed in + -ing",
+   "distractors": [
+    "Last year I succeeded to reaching my goal.",
+    "Last year I succeeded in reach my goal.",
+    "Last year I succeeded on reaching my goal."
+   ]
   },
   {
    "id": "r1208-02",
@@ -4266,7 +4951,12 @@
    "answer": "I'll contact you tomorrow.",
    "accept": [],
    "ko": "내일 연락드릴게요.",
-   "tip": "contact는 바로 목적어: contact to (X)"
+   "tip": "contact는 바로 목적어: contact to (X)",
+   "distractors": [
+    "I'll contact with you tomorrow.",
+    "I'll contact at you tomorrow.",
+    "I'll contacted you tomorrow."
+   ]
   },
   {
    "id": "r1208-03",
@@ -4277,7 +4967,12 @@
    "answer": "I reached the office at eight.",
    "accept": [],
    "ko": "8시에 사무실에 도착했어요.",
-   "tip": "reach는 바로 목적어: reach to (X)"
+   "tip": "reach는 바로 목적어: reach to (X)",
+   "distractors": [
+    "I reached at the office at eight.",
+    "I reached in the office at eight.",
+    "I was reached the office at eight."
+   ]
   },
   {
    "id": "r1208-04",
@@ -4288,7 +4983,12 @@
    "answer": "I'm going home now.",
    "accept": [],
    "ko": "지금 집에 가는 중이에요.",
-   "tip": "home은 부사 → to 없이"
+   "tip": "home은 부사 → to 없이",
+   "distractors": [
+    "I'm going to the home now.",
+    "I'm going at home now.",
+    "I'm go home now."
+   ]
   },
   {
    "id": "r1208-05",
@@ -4299,7 +4999,12 @@
    "answer": "We celebrated my daughter's birthday at home.",
    "accept": [],
    "ko": "집에서 딸 생일을 축하했어요.",
-   "tip": "celebrate + 목적어 (to X)"
+   "tip": "celebrate + 목적어 (to X)",
+   "distractors": [
+    "We celebrated for my daughter's birthday at home.",
+    "We celebrated with my daughter's birthday at home.",
+    "We were celebrated my daughter's birthday at home."
+   ]
   },
   {
    "id": "r1208-06",
@@ -4310,7 +5015,12 @@
    "answer": "I listen to music every morning.",
    "accept": [],
    "ko": "매일 아침 음악을 들어요.",
-   "tip": "listen은 to가 꼭 필요"
+   "tip": "listen은 to가 꼭 필요",
+   "distractors": [
+    "I listen at music every morning.",
+    "I listen with music every morning.",
+    "I'm listen to music every morning."
+   ]
   },
   {
    "id": "r1208-07",
@@ -4325,7 +5035,12 @@
     "I hate waiting for an elevator."
    ],
    "ko": "엘리베이터 기다리는 게 싫어요.",
-   "tip": "wait for + 대상 (for를 빠뜨리지 않기)"
+   "tip": "wait for + 대상 (for를 빠뜨리지 않기)",
+   "distractors": [
+    "I don't like waiting to the elevator.",
+    "I don't like waiting for a elevator.",
+    "I don't like waiting with the elevator."
+   ]
   },
   {
    "id": "r1208-08",
@@ -4336,7 +5051,12 @@
    "answer": "I can't focus on reading.",
    "accept": [],
    "ko": "독서에 집중이 안 돼요.",
-   "tip": "focus on + 명사/동명사"
+   "tip": "focus on + 명사/동명사",
+   "distractors": [
+    "I can't focus at reading.",
+    "I can't focus in reading.",
+    "I can't focus on read."
+   ]
   },
   {
    "id": "r1208-09",
@@ -4347,7 +5067,12 @@
    "answer": "I was impressed by the content.",
    "accept": [],
    "ko": "그 내용에 감명받았어요.",
-   "tip": "사람이 느끼면 -ed: impressed by"
+   "tip": "사람이 느끼면 -ed: impressed by",
+   "distractors": [
+    "I was impressive by the content.",
+    "I was impressed of the content.",
+    "I impressed by the content."
+   ]
   },
   {
    "id": "r1208-10",
@@ -4360,7 +5085,12 @@
     "I listen to a podcast on my way to work."
    ],
    "ko": "출근길에 팟캐스트를 들어요.",
-   "tip": "listen to + 대상"
+   "tip": "listen to + 대상",
+   "distractors": [
+    "I listen at the podcast on my way to work.",
+    "I listen with the podcast on my way to work.",
+    "I'm listen to the podcast on my way to work."
+   ]
   },
   {
    "id": "r1208-11",
@@ -4551,7 +5281,12 @@
    "answer": "It rained this morning.",
    "accept": [],
    "ko": "오늘 아침에 비가 왔어.",
-   "tip": "날씨는 it을 주어로 말해요: It rained. (I happened about rain X)"
+   "tip": "날씨는 it을 주어로 말해요: It rained. (I happened about rain X)",
+   "distractors": [
+    "It was rained this morning.",
+    "It rain this morning.",
+    "There rained this morning."
+   ]
   },
   {
    "id": "r1209-02",
@@ -4564,7 +5299,12 @@
     "The elevator wasn't working this morning."
    ],
    "ko": "오늘 아침 엘리베이터가 고장 났어.",
-   "tip": "기계가 고장 난 상태는 be out of order (couldn't work X)"
+   "tip": "기계가 고장 난 상태는 be out of order (couldn't work X)",
+   "distractors": [
+    "The elevator was out order this morning.",
+    "The elevator was out of the order this morning.",
+    "The elevator was out of ordered this morning."
+   ]
   },
   {
    "id": "r1209-03",
@@ -4575,7 +5315,12 @@
    "answer": "My daughter and I decided to take the stairs down.",
    "accept": [],
    "ko": "딸과 나는 계단으로 내려가기로 했어.",
-   "tip": "decide는 능동으로: decided (were decided X) · 계단으로 가다 = take the stairs"
+   "tip": "decide는 능동으로: decided (were decided X) · 계단으로 가다 = take the stairs",
+   "distractors": [
+    "My daughter and I were decide to take the stairs down.",
+    "My daughter and I decided taking the stairs down.",
+    "My daughter and I decided to took the stairs down."
+   ]
   },
   {
    "id": "r1209-04",
@@ -4588,7 +5333,12 @@
     "She slipped because she had rain boots on."
    ],
    "ko": "장화를 신고 있어서 미끄러졌어.",
-   "tip": "because of + 명사 / because + 주어 + 동사"
+   "tip": "because of + 명사 / because + 주어 + 동사",
+   "distractors": [
+    "She slipped because of wore rain boots.",
+    "She slipped because she wear rain boots.",
+    "She slipped because her wore rain boots."
+   ]
   },
   {
    "id": "r1209-05",
@@ -4602,7 +5352,12 @@
     "I regret not checking the weather."
    ],
    "ko": "날씨를 확인하지 않은 걸 후회했어.",
-   "tip": "regret은 동사: I regretted (was regret X) · regret not -ing도 좋아요"
+   "tip": "regret은 동사: I regretted (was regret X) · regret not -ing도 좋아요",
+   "distractors": [
+    "I was regretted that I didn't check the weather.",
+    "I regretted that I don't check the weather.",
+    "I regretful that I didn't check the weather."
+   ]
   },
   {
    "id": "r1209-06",
@@ -4613,7 +5368,12 @@
    "answer": "I heard about the broken elevator last night.",
    "accept": [],
    "ko": "어젯밤에 엘리베이터 고장 소식을 들었어.",
-   "tip": "어젯밤은 항상 last night (yesterday night X)"
+   "tip": "어젯밤은 항상 last night (yesterday night X)",
+   "distractors": [
+    "I heard about the broken elevator at last night.",
+    "I heard about the broken elevator in last night.",
+    "I heard about the broken elevator yesterday's night."
+   ]
   },
   {
    "id": "r1209-07",
@@ -4624,7 +5384,12 @@
    "answer": "She hurt her knees on the stairs.",
    "accept": [],
    "ko": "딸이 계단에서 무릎을 다쳤어.",
-   "tip": "다쳐서 아플 땐 hurt (sick은 병이 났을 때)"
+   "tip": "다쳐서 아플 땐 hurt (sick은 병이 났을 때)",
+   "distractors": [
+    "She hurted her knees on the stairs.",
+    "She was hurt her knees on the stairs.",
+    "She sicked her knees on the stairs."
+   ]
   },
   {
    "id": "r1209-08",
@@ -4638,7 +5403,12 @@
     "Our simulator isn't well known in Japan."
    ],
    "ko": "우리 시뮬레이터는 일본에서 유명하지 않아요.",
-   "tip": "famous는 형용사라 be동사로 부정해요: isn't famous (didn't famous X)"
+   "tip": "famous는 형용사라 be동사로 부정해요: isn't famous (didn't famous X)",
+   "distractors": [
+    "Our simulator doesn't famous in Japan.",
+    "Our simulator isn't fame in Japan.",
+    "Our simulator isn't famous at Japan."
+   ]
   },
   {
    "id": "r1209-09",
@@ -4999,7 +5769,12 @@
     "My father-in-law does not like whiskey, but he likes Jinro."
    ],
    "ko": "장인어른은 위스키는 안 좋아하시고 진로를 좋아하셔.",
-   "tip": "he/she 주어 → doesn't, likes (TOP7 #4)"
+   "tip": "he/she 주어 → doesn't, likes (TOP7 #4)",
+   "distractors": [
+    "My father-in-law doesn't likes whiskey, but he likes Jinro.",
+    "My father-in-law doesn't like whiskey, but he like Jinro.",
+    "My father-in-law don't like whiskey, but he likes Jinro."
+   ]
   },
   {
    "id": "m1209-02",
@@ -5013,7 +5788,12 @@
     "They were drunk."
    ],
    "ko": "다들 취했어.",
-   "tip": "hangover는 다음 날 숙취 · 그날 취한 건 be drunk"
+   "tip": "hangover는 다음 날 숙취 · 그날 취한 건 be drunk",
+   "distractors": [
+    "They were all drank.",
+    "They were all hangover.",
+    "They all were drink."
+   ]
   },
   {
    "id": "m1209-03",
@@ -5027,7 +5807,12 @@
     "Last weekend, they kept trying to drink more."
    ],
    "ko": "지난 주말에 그분들은 계속 술을 드셨어.",
-   "tip": "keep + -ing(계속 ~하다), 지난 일이니 kept"
+   "tip": "keep + -ing(계속 ~하다), 지난 일이니 kept",
+   "distractors": [
+    "Last weekend, they kept drink.",
+    "Last weekend, they kept to drink.",
+    "Last weekend, they keep drinking."
+   ]
   },
   {
    "id": "m1209-04",
@@ -5040,7 +5825,12 @@
     "I was not drunk because I drank slowly."
    ],
    "ko": "나는 천천히 마셔서 안 취했어.",
-   "tip": "지난 일은 drank (TOP7 #3) · 동사 꾸밀 땐 부사 slowly"
+   "tip": "지난 일은 drank (TOP7 #3) · 동사 꾸밀 땐 부사 slowly",
+   "distractors": [
+    "I wasn't drunk because I drank slow.",
+    "I wasn't drunk because I drunk slowly.",
+    "I wasn't drank because I drank slowly."
+   ]
   },
   {
    "id": "m1209-05",
@@ -5054,7 +5844,12 @@
     "She went home on her own."
    ],
    "ko": "그녀는 혼자 집에 갔어.",
-   "tip": "go home은 전치사 X (TOP7 #2) · 혼자 = by herself"
+   "tip": "go home은 전치사 X (TOP7 #2) · 혼자 = by herself",
+   "distractors": [
+    "She went to home by herself.",
+    "She went home by her.",
+    "She went home by herselves."
+   ]
   },
   {
    "id": "m1209-06",
@@ -5065,7 +5860,12 @@
    "answer": "I can't get used to it.",
    "accept": [],
    "ko": "도저히 익숙해지지 않아.",
-   "tip": "익숙해지다 = get used to (be used to는 이미 익숙한 상태)"
+   "tip": "익숙해지다 = get used to (be used to는 이미 익숙한 상태)",
+   "distractors": [
+    "I can't get use to it.",
+    "I can't get used it.",
+    "I can't getting used to it."
+   ]
   },
   {
    "id": "m1209-07",
@@ -5079,7 +5879,12 @@
     "Small yellowtail does not taste as good."
    ],
    "ko": "소방어는 (대방어만큼) 맛있지 않아.",
-   "tip": "taste 뒤에 good 같은 형용사 · 일반적인 사실은 현재시제"
+   "tip": "taste 뒤에 good 같은 형용사 · 일반적인 사실은 현재시제",
+   "distractors": [
+    "Small yellowtail doesn't taste as well.",
+    "Small yellowtail doesn't tastes as good.",
+    "Small yellowtail isn't taste as good."
+   ]
   },
   {
    "id": "m1209-08",
@@ -5093,7 +5898,12 @@
     "When I saw my daughter and her friend having fun, it made me happy too."
    ],
    "ko": "딸이 친구랑 즐겁게 노는 걸 보니 나도 행복했어.",
-   "tip": "see + 사람 + -ing(~하는 걸 보다) · 즐겁게 놀다 = have fun"
+   "tip": "see + 사람 + -ing(~하는 걸 보다) · 즐겁게 놀다 = have fun",
+   "distractors": [
+    "When I saw my daughter and her friend to have fun, it made me happy.",
+    "When I saw my daughter and her friend having a fun, it made me happy.",
+    "When I saw my daughter and her friend having fun, it made me happily."
+   ]
   },
   {
    "id": "m1209-09",
@@ -5106,7 +5916,12 @@
     "After the military, I went back to school."
    ],
    "ko": "군대 다녀와서 대학에 복학했어.",
-   "tip": "go back to + 장소 (to 빠뜨리지 않기, TOP7 #2)"
+   "tip": "go back to + 장소 (to 빠뜨리지 않기, TOP7 #2)",
+   "distractors": [
+    "After the military, I went back at university.",
+    "After the military, I went back the university.",
+    "After the military, I go back to university."
+   ]
   },
   {
    "id": "m1209-10",
@@ -5117,7 +5932,12 @@
    "answer": "My senior founded a golf camp in New Zealand.",
    "accept": [],
    "ko": "선배가 뉴질랜드에 골프 캠프를 세웠어.",
-   "tip": "find–found(찾았다) / found–founded(설립했다)"
+   "tip": "find–found(찾았다) / found–founded(설립했다)",
+   "distractors": [
+    "My senior finded a golf camp in New Zealand.",
+    "My senior was founded a golf camp in New Zealand.",
+    "My senior founded a golf camp at New Zealand."
+   ]
   },
   {
    "id": "r1210-01",
@@ -5131,7 +5951,12 @@
     "I started taekwondo at the age of ten."
    ],
    "ko": "열 살 때 태권도를 시작했어.",
-   "tip": "시작한 시점은 when I was ten (since ten years X, TOP7 #6)"
+   "tip": "시작한 시점은 when I was ten (since ten years X, TOP7 #6)",
+   "distractors": [
+    "I started taekwondo since I was ten.",
+    "I started taekwondo when I am ten.",
+    "I started taekwondo when I was at ten."
+   ]
   },
   {
    "id": "r1210-02",
@@ -5142,7 +5967,12 @@
    "answer": "It was a very hard job.",
    "accept": [],
    "ko": "그건 정말 힘든 일이었어.",
-   "tip": "일이 힘들었다 → 주어는 it (내가 일이 아님!)"
+   "tip": "일이 힘들었다 → 주어는 it (내가 일이 아님!)",
+   "distractors": [
+    "I was a very hard job.",
+    "It was very hard job.",
+    "It was a very hardly job."
+   ]
   },
   {
    "id": "r1210-03",
@@ -5156,7 +5986,12 @@
     "There is nobody in the office yet."
    ],
    "ko": "아직 사무실에 아무도 없어.",
-   "tip": "people은 복수 → There are no people"
+   "tip": "people은 복수 → There are no people",
+   "distractors": [
+    "There are not people in the office yet.",
+    "There are no peoples in the office yet.",
+    "There are no any people in the office yet."
+   ]
   },
   {
    "id": "r1210-04",
@@ -5167,7 +6002,12 @@
    "answer": "There must be happiness.",
    "accept": [],
    "ko": "분명 행복이 있을 거야.",
-   "tip": "There must be 뒤에는 명사 (사람이 주어면 He must be happy)"
+   "tip": "There must be 뒤에는 명사 (사람이 주어면 He must be happy)",
+   "distractors": [
+    "There must be a happiness.",
+    "There must is happiness.",
+    "There must be happily."
+   ]
   },
   {
    "id": "r1210-05",

@@ -10,7 +10,7 @@ import * as store from "./engine/store.js";
 
 const app = document.getElementById("app");
 const today = todayKey(); // 학습일: 오전 8시에 바뀐다
-const SET_VERSION = 5; // 문항 구성을 바꿀 때 올린다
+const SET_VERSION = 6; // 문항 구성을 바꿀 때 올린다
 let day; // {date, questions, answers: [{correct, your}], done}
 let study = null; // docs/data/study.json (새 세트를 만들 때만 불러온다)
 

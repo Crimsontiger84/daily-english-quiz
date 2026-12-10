@@ -22,7 +22,7 @@ export function resultPayload(day, device) {
 
 export const prompt = (q) =>
   q.type === "write" ? q.ko
-  : q.type === "fix" ? `고치기: ${q.wrong} (${q.ko})`
+  : q.part === "fix" ? `고치기: ${q.wrong ?? q.text} (${q.ko})`
   : [q.ask, q.text, q.ko && `(${q.ko})`].filter(Boolean).join(" ");
 const answer = (q) => q.model ?? q.full;
 

@@ -141,8 +141,9 @@ ul { padding: 0; list-style: none; }
 .card__wrong { text-decoration: line-through; text-decoration-color: var(--no); text-decoration-thickness: 2px; color: var(--ink-soft); }
 .tag--review { color: var(--no); background: var(--no-bg); }
 .card__ask { color: var(--ink-soft); font-size: 0.9rem; }
-.choices--stack { grid-template-columns: 1fr; }
-.choices--stack .choice { font-size: 1rem; padding: 8px 14px; text-align: left; }
+.choices.choices--stack { grid-template-columns: 1fr; } /* .choices(2열)보다 뒤에 와도 이기도록 */
+.choices--stack .choice, .choices--sentences .choice { font-size: 1rem; padding: 8px 14px; text-align: left; }
+.choices--sentences .choice { font-weight: 500; line-height: 1.45; padding: 12px 14px; min-height: 52px; }
 .linkbtn { background: none; border: 0; padding: 10px 4px; color: var(--ink-soft); font: inherit; font-size: 0.88rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; text-align: center; }
 .view__lead { color: var(--ink-soft); font-size: 0.9rem; }
 .card__sentence { font-size: 1.3rem; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }

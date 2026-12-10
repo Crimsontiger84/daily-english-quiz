@@ -1,6 +1,6 @@
 // 하루 10문항 세트 생성기. 같은 "학습일"에는 항상 같은 세트가 나온다(날짜 시드). 학습일은 오전 8시에 바뀐다.
 // 자료: docs/data/study.json — Aartie 수업 PDF + AI 복습 학습지에서 뽑은 문항(최근 한 달)
-// 구성(쉬운 것 → 어려운 것): 수업 표현 빈칸 3 · 문법 패턴 빈칸 3 · 내 실수 고치기 4
+// 구성(쉬운 것 → 어려운 것): 수업 표현 빈칸 3 · 문법 패턴 빈칸 3 · 내 실수 고치기 4(객관식: 바르게 고친 문장 고르기)
 // 기준 자료: "전날 학습지" — 오늘 날짜보다 앞선 가장 최근 AI 복습 학습지. 오늘 아침 새로 생긴 자료는 다음 날 퀴즈에 쓴다.
 // 출제 순서: ① 복습할 때가 된 문항(하루 최대 3개) ② 전날 학습지 문항(유형별 절반, 무작위)
 //           ③ 나머지는 최근 한 달 자료 중 안 본 문항을 무작위로 ④ 그래도 모자라면 본 문항·전날 학습지 문항으로 채운다
@@ -64,12 +64,21 @@ function parseCloze(sentence) {
   };
 }
 
-export function toQuestion(item, lesson, review = false) {
+export function toQuestion(item, lesson, review = false, rnd = Math.random) {
   const base = {
     id: `q-${item.id}`, src: item.id, srs: `item:${item.id}`, part: item.type, label: LABEL[item.type],
     review, ko: item.ko, explain: item.tip, topic: item.topic, from: lesson?.title ?? "",
   };
   if (item.type === "fix") {
+    // 내 실수 고치기(2026-12-10~): 내가 쓴 틀린 문장을 보여 주고, 바르게 고친 문장을 4개 중에서 고른다.
+    if (item.distractors?.length >= 3) {
+      return {
+        ...base, type: "choice", strike: true, wrong: item.wrong,
+        ask: "내가 쓴 문장이에요. 바르게 고친 문장을 고르세요.", text: item.wrong,
+        choices: shuffle([item.answer, ...item.distractors.slice(0, 3)], rnd), answer: item.answer, full: item.answer,
+      };
+    }
+    // 오답 보기가 아직 없는 문항만 예전처럼 직접 고쳐 쓴다.
     return { ...base, type: "fix", wrong: item.wrong, model: item.answer, accept: item.accept ?? [], hint: item.tip };
   }
   const c = parseCloze(item.sentence);
@@ -140,7 +149,7 @@ export function buildDailySet(date, study, { recentIds = [], seenIds = [], dueKe
   const total = () => ORDER.reduce((n, t) => n + picked[t].length, 0);
   for (const type of ORDER) if (total() < 10) fill(type, picked[type].length + (10 - total()));
 
-  const questions = ORDER.flatMap((type) => picked[type].map(({ item, review }) => toQuestion(item, lessons.get(item.lesson), review)));
+  const questions = ORDER.flatMap((type) => picked[type].map(({ item, review }) => toQuestion(item, lessons.get(item.lesson), review, rnd)));
   return { date, questions, focus: focus?.title ?? null };
 }
 
