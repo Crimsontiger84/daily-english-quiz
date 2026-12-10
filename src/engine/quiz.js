@@ -2,6 +2,7 @@
 // 자료: docs/data/study.json — Aartie 수업 PDF + AI 복습 학습지에서 뽑은 문항(최근 한 달)
 // 구성(쉬운 것 → 어려운 것): 수업 표현 빈칸 3 · 문법 패턴 빈칸 3 · 내 실수 고치기 4(객관식: 바르게 고친 문장 고르기)
 // 기준 자료: "전날 학습지" — 오늘 날짜보다 앞선 가장 최근 AI 복습 학습지. 오늘 아침 새로 생긴 자료는 다음 날 퀴즈에 쓴다.
+// 수업 자료는 지난주 수업까지만(이번 주 수업은 다음 주부터).
 // 출제 순서: ① 복습할 때가 된 문항(하루 최대 3개) ② 전날 학습지 문항(유형별 절반, 무작위)
 //           ③ 나머지는 최근 한 달 자료 중 안 본 문항을 무작위로 ④ 그래도 모자라면 본 문항·전날 학습지 문항으로 채운다
 // "한 세트 더"(round 2~)는 같은 규칙으로 다른 문항을 낸다(오늘 이미 낸 문항은 exclude로 뺀다).
@@ -53,6 +54,19 @@ function shiftDate(dateKey, days) {
 
 // "review-2026-12-08" / "2026-12-02" → "2026-12-08" / "2026-12-02"
 export const lessonDate = (lessonId) => lessonId.slice(-10);
+
+// 그 주 월요일(YYYY-MM-DD)
+export function weekStart(dateKey) {
+  const d = new Date(`${dateKey}T12:00:00`);
+  return shiftDate(dateKey, -((d.getDay() + 6) % 7));
+}
+
+// 수업 자료(수업 PDF·수업 분석 노트)는 지난주 수업까지만 쓴다. 이번 주 수업은 아직 복습 학습지로 다루기 전이다(2026-12-10 사용자 요청).
+// 복습 학습지는 기존대로 오늘 이전 것까지.
+export function usableLesson(lesson, date) {
+  if (!lesson) return false;
+  return lesson.kind === "class" ? lessonDate(lesson.id) < weekStart(date) : lessonDate(lesson.id) < date;
+}
 
 function parseCloze(sentence) {
   const m = sentence.match(/\{\{(.+?)\}\}/);
@@ -106,7 +120,7 @@ export function buildDailySet(date, study, { recentIds = [], seenIds = [], dueKe
   const seen = new Set(seenIds);
   const since = shiftDate(date, -WINDOW_DAYS);
   // 오늘 날짜의 자료는 아직 공부 전이므로 제외한다(전날까지의 자료만).
-  const inWindow = (it) => lessonDate(it.lesson) >= since && lessonDate(it.lesson) < date;
+  const inWindow = (it) => lessonDate(it.lesson) >= since && usableLesson(lessons.get(it.lesson), date);
   const focus = focusLesson(study, date);
 
   const picked = { cloze: [], pattern: [], fix: [] };
@@ -125,7 +139,7 @@ export function buildDailySet(date, study, { recentIds = [], seenIds = [], dueKe
   const focused = shuffle(fresh.filter(isFocus), rnd);
   const unseen = shuffle(fresh.filter((it) => !isFocus(it) && !seen.has(it.id)), rnd); // 최근 한 달 중 무작위
   const again = shuffle(fresh.filter((it) => !isFocus(it) && seen.has(it.id)), rnd);
-  const fallback = shuffle(study.items.filter((it) => !reviewIds.has(it.id) && !excluded.has(it.id)), rnd); // 자료가 너무 적을 때만
+  const fallback = shuffle(study.items.filter((it) => !reviewIds.has(it.id) && !excluded.has(it.id) && usableLesson(lessons.get(it.lesson), date)), rnd); // 자료가 너무 적을 때만
 
   // ② 전날 학습지: 유형별 정원의 절반(올림)까지
   const share = (type) => Math.ceil(QUOTA[type] * FOCUS_SHARE);

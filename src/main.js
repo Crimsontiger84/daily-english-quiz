@@ -4,13 +4,13 @@ import { QuizCard } from "./components/QuizCard.js";
 import { ResultModal, resultPayload } from "./components/ResultModal.js";
 import * as logsync from "./engine/logsync.js";
 import { ReviewNote } from "./components/ReviewNote.js";
-import { buildDailySet, todayKey, lessonDate, QUOTA } from "./engine/quiz.js";
+import { buildDailySet, todayKey, lessonDate, usableLesson, QUOTA } from "./engine/quiz.js";
 import { prompt as promptOf } from "./components/ResultModal.js";
 import * as store from "./engine/store.js";
 
 const app = document.getElementById("app");
 const today = todayKey(); // 학습일: 오전 8시에 바뀐다
-const SET_VERSION = 6; // 문항 구성을 바꿀 때 올린다
+const SET_VERSION = 7; // 문항 구성을 바꿀 때 올린다
 let day; // {date, questions, answers: [{correct, your}], done}
 let study = null; // docs/data/study.json (새 세트를 만들 때만 불러온다)
 
@@ -85,7 +85,7 @@ function makeSet(round = 1, exclude = []) {
   });
   // 홈 화면에 "어떤 자료로 만든 퀴즈인지" 보여 준다: 기준 학습지 + 그 전에 있었던 가장 최근 수업
   const lastClass = study.lessons
-    .filter((l) => l.kind === "class" && lessonDate(l.id) < today)
+    .filter((l) => l.kind === "class" && usableLesson(l, today)) // 지난주까지의 수업
     .sort((a, b) => lessonDate(b.id).localeCompare(lessonDate(a.id)))[0];
   const materials = [set.focus, lastClass?.title].filter(Boolean);
   const date = round > 1 ? `${today}#${round}` : today;
