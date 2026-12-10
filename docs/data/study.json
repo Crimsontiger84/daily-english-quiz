@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-10",
+ "syncedAt": "2026-12-11",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -288,6 +288,19 @@
     "Looking back vs You never know",
     "since 오용 (TOP7 #6)",
     "for good · express concerns · by chance"
+   ]
+  },
+  {
+   "id": "review-2026-12-11",
+   "title": "AI 복습 학습지 12/11",
+   "kind": "review",
+   "fileId": "1U6miDCi6Fsms5ZuE5HZSJOyARK31at0S",
+   "topics": [
+    "12/9 수업 심화: be into · lose contact / keep in touch · stiff / flexible · by chance / by accident",
+    "kept -ing · see + 사람 + -ing · get used to / be used to",
+    "There must / might / used to be 업무 문장",
+    "기사 단어 (signature · overhaul · pose a risk)",
+    "I wish I had p.p."
    ]
   }
  ],
@@ -5204,13 +5217,13 @@
   },
   {
    "id": "r1208-22",
-   "lesson": "review-2026-12-08",
+   "lesson": "review-2026-12-11",
    "type": "cloze",
    "topic": "by accident",
    "sentence": "I deleted the file {{by accident}}.",
    "accept": [],
    "ko": "실수로 파일을 지웠어요.",
-   "tip": "by accident = 실수로"
+   "tip": "by accident = 실수로 (by chance는 '우연히')"
   },
   {
    "id": "r1208-23",
@@ -6123,6 +6136,212 @@
    "accept": [],
    "ko": "낡아 가는 자물쇠가 방문객에게 위험할 수 있어.",
    "tip": "pose risks to ~: ~에 위험을 초래하다 · deteriorating: 낡아 가는"
+  },
+  {
+   "id": "r1211-01",
+   "lesson": "review-2026-12-11",
+   "type": "fix",
+   "topic": "kept + -ing (과거)",
+   "wrong": "My phone keep ring during the meeting yesterday.",
+   "answer": "My phone kept ringing during the meeting yesterday.",
+   "accept": [],
+   "distractors": [
+    "My phone kept ring during the meeting yesterday.",
+    "My phone kept to ring during the meeting yesterday.",
+    "My phone was kept ringing during the meeting yesterday."
+   ],
+   "ko": "어제 회의 중에 내 휴대폰이 계속 울렸어.",
+   "tip": "지난 일이니 kept, keep 뒤엔 -ing: kept ringing"
+  },
+  {
+   "id": "r1211-02",
+   "lesson": "review-2026-12-11",
+   "type": "fix",
+   "topic": "see + 사람 + -ing",
+   "wrong": "I saw my daughter and her friend play happy.",
+   "answer": "I saw my daughter and her friend playing happily.",
+   "accept": [
+    "I saw my daughter and her friend having fun."
+   ],
+   "distractors": [
+    "I saw my daughter and her friend to play happily.",
+    "I saw my daughter and her friend were playing happily.",
+    "I saw my daughter and her friend played happily."
+   ],
+   "ko": "딸과 친구가 즐겁게 노는 걸 봤어.",
+   "tip": "see + 사람 + -ing: ~하고 있는 모습을 보다 · 동사를 꾸밀 땐 happily"
+  },
+  {
+   "id": "r1211-03",
+   "lesson": "review-2026-12-11",
+   "type": "pattern",
+   "topic": "kept + -ing — 계속 ~했다",
+   "sentence": "The client {{kept changing}} the schedule.",
+   "accept": [],
+   "ko": "고객이 일정을 계속 바꿨어.",
+   "tip": "과거에 계속 ~했다 → kept + -ing"
+  },
+  {
+   "id": "r1211-04",
+   "lesson": "review-2026-12-11",
+   "type": "pattern",
+   "topic": "see + 사람 + -ing",
+   "sentence": "I saw my wife {{laughing}} with her sister.",
+   "accept": [],
+   "ko": "아내가 처형이랑 웃고 있는 걸 봤어.",
+   "tip": "see + 사람 + -ing: ~하고 있는 모습을 보다"
+  },
+  {
+   "id": "r1211-05",
+   "lesson": "review-2026-12-11",
+   "type": "pattern",
+   "topic": "get used to — 익숙해지다",
+   "sentence": "I'm {{getting used to}} waking up at five.",
+   "accept": [],
+   "ko": "5시에 일어나는 데 익숙해지는 중이야.",
+   "tip": "get used to + -ing: 익숙해지다(변화) · 진행형으로 '익숙해지는 중'"
+  },
+  {
+   "id": "r1211-06",
+   "lesson": "review-2026-12-11",
+   "type": "pattern",
+   "topic": "be used to — 이미 익숙하다",
+   "sentence": "I'm {{used to}} speaking English in meetings now.",
+   "accept": [],
+   "ko": "이제 회의에서 영어로 말하는 게 익숙해.",
+   "tip": "be used to + -ing: 이미 익숙한 상태"
+  },
+  {
+   "id": "r1211-07",
+   "lesson": "review-2026-12-11",
+   "type": "pattern",
+   "topic": "There must be — 분명 ~가 있을 거야",
+   "sentence": "{{There must be}} a mistake in the report.",
+   "accept": [],
+   "ko": "보고서에 분명 실수가 있을 거야.",
+   "tip": "강한 추측 → There must be + 명사"
+  },
+  {
+   "id": "r1211-08",
+   "lesson": "review-2026-12-11",
+   "type": "pattern",
+   "topic": "There might be — ~가 있을지도 몰라",
+   "sentence": "{{There might be}} a chance in the Middle East.",
+   "accept": [],
+   "ko": "중동에 기회가 있을지도 몰라.",
+   "tip": "확실하진 않은 가능성 → There might be + 명사"
+  },
+  {
+   "id": "r1211-09",
+   "lesson": "review-2026-12-11",
+   "type": "pattern",
+   "topic": "There used to be — 예전에는 ~가 있었다",
+   "sentence": "{{There used to be}} a taekwondo school in front of my house.",
+   "accept": [],
+   "ko": "예전엔 우리 집 앞에 태권도장이 있었어.",
+   "tip": "예전엔 있었고 지금은 없음 → There used to be"
+  },
+  {
+   "id": "r1211-10",
+   "lesson": "review-2026-12-11",
+   "type": "pattern",
+   "topic": "I wish I had p.p. — ~했더라면 좋았을 텐데",
+   "sentence": "I wish I {{had started}} golf earlier.",
+   "accept": [
+    "'d started"
+   ],
+   "ko": "골프를 더 일찍 시작했더라면 좋았을 텐데.",
+   "tip": "지난 일 아쉬움 → I wish I had + 과거분사"
+  },
+  {
+   "id": "r1211-11",
+   "lesson": "review-2026-12-11",
+   "type": "cloze",
+   "topic": "be into — ~에 푹 빠져 있다",
+   "sentence": "I was really {{into}} taekwondo when I was a teenager.",
+   "accept": [],
+   "ko": "10대 때 태권도에 푹 빠져 있었어.",
+   "tip": "be into + 명사: ~에 푹 빠져 있다"
+  },
+  {
+   "id": "r1211-12",
+   "lesson": "review-2026-12-11",
+   "type": "cloze",
+   "topic": "lose contact — 연락이 끊기다",
+   "sentence": "I {{lost contact}} with my taekwondo friends after university.",
+   "accept": [],
+   "ko": "대학 졸업 후 태권도 친구들과 연락이 끊겼어.",
+   "tip": "lose contact with + 사람: 연락이 끊기다"
+  },
+  {
+   "id": "r1211-13",
+   "lesson": "review-2026-12-11",
+   "type": "cloze",
+   "topic": "keep in touch — 연락하고 지내다",
+   "sentence": "I still {{keep in touch}} with the pro from Daegu.",
+   "accept": [],
+   "ko": "대구에서 만난 프로와는 아직 연락하고 지내.",
+   "tip": "keep in touch with + 사람: 연락하고 지내다"
+  },
+  {
+   "id": "r1211-14",
+   "lesson": "review-2026-12-11",
+   "type": "cloze",
+   "topic": "stiff — 뻣뻣한",
+   "sentence": "My shoulders get {{stiff}} after a long meeting.",
+   "accept": [],
+   "ko": "긴 회의가 끝나면 어깨가 뻣뻣해져.",
+   "tip": "stiff ↔ flexible"
+  },
+  {
+   "id": "r1211-15",
+   "lesson": "review-2026-12-11",
+   "type": "cloze",
+   "topic": "flexible — 유연한",
+   "sentence": "I need to stretch more to stay {{flexible}} for golf.",
+   "accept": [],
+   "ko": "골프를 위해 유연함을 유지하려면 스트레칭을 더 해야 해.",
+   "tip": "flexible ↔ stiff"
+  },
+  {
+   "id": "r1211-16",
+   "lesson": "review-2026-12-11",
+   "type": "cloze",
+   "topic": "by chance — 우연히",
+   "sentence": "I met my best friend {{by chance}} in the Air Force.",
+   "accept": [],
+   "ko": "공군에서 우연히 가장 친한 친구를 만났어.",
+   "tip": "by chance: 운 좋게, 우연히 (by accident는 '실수로')"
+  },
+  {
+   "id": "r1211-17",
+   "lesson": "review-2026-12-11",
+   "type": "cloze",
+   "topic": "signature — 대표적인",
+   "sentence": "Our {{signature}} product is the golf simulator.",
+   "accept": [],
+   "ko": "우리 대표 제품은 골프 시뮬레이터예요.",
+   "tip": "signature + 명사: 대표적인, 상징적인"
+  },
+  {
+   "id": "r1211-18",
+   "lesson": "review-2026-12-11",
+   "type": "cloze",
+   "topic": "overhaul — 전면 개편하다",
+   "sentence": "We need to {{overhaul}} our sales process next year.",
+   "accept": [],
+   "ko": "내년에 영업 프로세스를 전면 개편해야 해요.",
+   "tip": "overhaul: 전면 개편(하다)"
+  },
+  {
+   "id": "r1211-19",
+   "lesson": "review-2026-12-11",
+   "type": "cloze",
+   "topic": "pose a risk — 위험을 초래하다",
+   "sentence": "Old cables can {{pose a risk}} to the equipment.",
+   "accept": [],
+   "ko": "낡은 케이블은 장비에 위험할 수 있어요.",
+   "tip": "pose a risk to ~: ~에 위험을 초래하다"
   }
  ]
 }
