@@ -14,8 +14,9 @@ const SET_VERSION = 5; // 문항 구성을 바꿀 때 올린다
 let day; // {date, questions, answers: [{correct, your}], done}
 let study = null; // docs/data/study.json (새 세트를 만들 때만 불러온다)
 
+// 휴대폰 브라우저가 예전에 받아 둔 파일을 다시 쓰지 않도록 매번 새 주소로 받는다(12/10 옛 데이터로 출제된 문제).
 async function loadJson(path) {
-  const res = await fetch(path, { cache: "no-cache" });
+  const res = await fetch(`${path}?v=${Date.now()}`, { cache: "no-store" });
   if (!res.ok) throw new Error(`${path} ${res.status}`);
   return res.json();
 }
@@ -75,28 +76,58 @@ function readSetupLink() {
   history.replaceState(null, "", location.pathname + location.search);
 }
 
+// round 1 = 오늘의 퀴즈, 2~ = "한 세트 더". 저장 키는 day.<학습일> / day.<학습일>#<round>
+function makeSet(round = 1, exclude = []) {
+  store.migrateSrs(today);
+  const set = buildDailySet(today, study, {
+    recentIds: store.recentSrcIds(), seenIds: store.seenSrcIds(),
+    dueKeys: store.dueKeys(today), scheduled: store.scheduledKeys(), exclude, round,
+  });
+  // 홈 화면에 "어떤 자료로 만든 퀴즈인지" 보여 준다: 기준 학습지 + 그 전에 있었던 가장 최근 수업
+  const lastClass = study.lessons
+    .filter((l) => l.kind === "class" && lessonDate(l.id) < today)
+    .sort((a, b) => lessonDate(b.id).localeCompare(lessonDate(a.id)))[0];
+  const materials = [set.focus, lastClass?.title].filter(Boolean);
+  const date = round > 1 ? `${today}#${round}` : today;
+  const made = { ...set, date, round, materials, synced: study.syncedAt, v: SET_VERSION, answers: [], done: false };
+  store.saveDay(made);
+  return made;
+}
+
 async function init() {
   readSetupLink();
   flushOutbox();
   day = store.loadDay(today);
-  // 문항 구성이 바뀌었으면, 아직 풀기 시작하지 않은 세트는 새 구성으로 다시 만든다.
-  if (day && day.v !== SET_VERSION && day.answers.length === 0) day = null;
-  if (!day) {
+  // 아직 풀기 시작하지 않은 세트는, 문항 구성이나 데이터가 바뀌었으면 새로 만든다(아침 갱신 전에 열어 둔 경우 등).
+  if (day && day.answers.length === 0) {
     study = await loadJson("docs/data/study.json");
-    store.migrateSrs(today);
-    const set = buildDailySet(today, study, {
-      recentIds: store.recentSrcIds(), seenIds: store.seenSrcIds(),
-      dueKeys: store.dueKeys(today), scheduled: store.scheduledKeys(),
-    });
-    // 홈 화면에 "어떤 자료로 만든 퀴즈인지" 보여 준다: 기준 학습지 + 그 전에 있었던 가장 최근 수업
-    const lastClass = study.lessons
-      .filter((l) => l.kind === "class" && lessonDate(l.id) < today)
-      .sort((a, b) => lessonDate(b.id).localeCompare(lessonDate(a.id)))[0];
-    const materials = [set.focus, lastClass?.title].filter(Boolean);
-    day = { ...set, materials, v: SET_VERSION, answers: [], done: false };
-    store.saveDay(day); // 하루 1세트 캐싱
+    if (day.v !== SET_VERSION || day.synced !== study.syncedAt) day = null;
+  }
+  if (!day) {
+    study ??= await loadJson("docs/data/study.json");
+    day = makeSet(1);
   }
   showHome();
+}
+
+// 오늘 이미 푼(또는 푸는 중인) 모든 세트
+function todaysSets() {
+  const sets = [store.loadDay(today)].filter(Boolean);
+  for (let n = 2; ; n++) {
+    const d = store.loadDay(`${today}#${n}`);
+    if (!d) return sets;
+    sets.push(d);
+  }
+}
+
+// 한 세트 더: 오늘 낸 문항을 빼고 같은 규칙으로 10문항을 새로 만든다.
+async function startExtra() {
+  const sets = todaysSets();
+  const open = sets.find((d) => d.round > 1 && !d.done);
+  if (open) { day = open; return showQuiz(); }
+  study ??= await loadJson("docs/data/study.json");
+  day = makeSet(sets.length + 1, sets.flatMap((d) => d.questions.map((q) => q.src)));
+  showQuiz();
 }
 
 function show(...nodes) {
@@ -105,6 +136,10 @@ function show(...nodes) {
 }
 
 function showHome() {
+  day = store.loadDay(today) ?? day; // 추가 세트를 풀다가 돌아와도 홈은 오늘의 퀴즈 기준
+  const extras = todaysSets().filter((d) => d.round > 1);
+  const extraOpen = extras.find((d) => !d.done);
+  const extraDone = extras.filter((d) => d.done);
   const answered = day.answers.length;
   const total = day.questions.length;
   const score = day.answers.filter((a) => a.correct).length;
@@ -112,7 +147,7 @@ function showHome() {
   const reviewToday = day.questions.filter((q) => q.review).length;
 
   const cta = day.done
-    ? h("button", { class: "btn btn--primary btn--big", type: "button", onclick: showResult }, "오늘 결과 다시 보기")
+    ? h("button", { class: "btn btn--primary btn--big", type: "button", onclick: () => showResult() }, "오늘 결과 다시 보기")
     : h("button", { class: "btn btn--primary btn--big", type: "button", onclick: showQuiz }, answered ? `이어서 풀기 (${answered}/${total})` : "오늘의 퀴즈 시작");
 
   const lead = day.done
@@ -129,6 +164,9 @@ function showHome() {
       h("div", { class: "stat" }, h("strong", {}, `${reviewCount}`), h("span", {}, "복습 노트"))
     ),
     cta,
+    day.done && h("button", { class: "btn btn--ghost btn--big", type: "button", onclick: startExtra },
+      extraOpen ? `추가 세트 이어서 풀기 (${extraOpen.answers.length}/${extraOpen.questions.length})`
+        : `한 세트 더 풀기 (다른 10문항${extraDone.length ? ` · 오늘 ${extraDone.length}세트 더 풀었어요` : ""})`),
     h("button", { class: "btn btn--ghost btn--big", type: "button", onclick: showReview }, "복습 노트"),
     h("button", { class: "linkbtn", type: "button", id: "log-status", onclick: showLogSettings }, logStatusText())
   ));
@@ -234,15 +272,16 @@ function finish() {
   if (!day.done) {
     day.done = true;
     store.saveDay(day);
-    store.recordResult(today, day.answers.filter((a) => a.correct).length, day.questions.length, day.questions.map((q) => q.src));
+    store.recordResult(day.date, day.answers.filter((a) => a.correct).length, day.questions.length, day.questions.map((q) => q.src));
     queueLog(); // 연결돼 있으면 바로 전송, 아니면 연결될 때까지 보관
   }
+  const finished = day;
   showHome();
-  showResult();
+  showResult(finished);
 }
 
-function showResult() {
-  const modal = ResultModal({ day, streak: store.streak(today), onClose: () => {}, onReview: showReview });
+function showResult(d = day) {
+  const modal = ResultModal({ day: d, streak: store.streak(today), onClose: () => {}, onReview: showReview });
   document.body.append(modal);
   modal.showModal();
 }
@@ -279,6 +318,11 @@ function showRetry(items, i, results) {
     })
   );
 }
+
+// 휴대폰에서 탭을 열어 둔 채 다음 날 다시 보면 학습일이 바뀌었을 수 있다. 그때는 새로 불러온다.
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && todayKey() !== today) location.reload();
+});
 
 init().catch((err) => {
   console.error(err);

@@ -2,10 +2,13 @@
 // 자료: docs/data/study.json — Aartie 수업 PDF + AI 복습 학습지에서 뽑은 문항(최근 한 달)
 // 구성(쉬운 것 → 어려운 것): 수업 표현 빈칸 3 · 문법 패턴 빈칸 3 · 내 실수 고치기 4
 // 기준 자료: "전날 학습지" — 오늘 날짜보다 앞선 가장 최근 AI 복습 학습지. 오늘 아침 새로 생긴 자료는 다음 날 퀴즈에 쓴다.
-// 출제 순서: ① 복습할 때가 된 문항(하루 최대 3개) ② 전날 학습지 문항 ③ 아직 안 본 문항, 최신 자료부터 ④ 이미 본 문항(최근 5일 제외)
+// 출제 순서: ① 복습할 때가 된 문항(하루 최대 3개) ② 전날 학습지 문항(유형별 절반, 무작위)
+//           ③ 나머지는 최근 한 달 자료 중 안 본 문항을 무작위로 ④ 그래도 모자라면 본 문항·전날 학습지 문항으로 채운다
+// "한 세트 더"(round 2~)는 같은 규칙으로 다른 문항을 낸다(오늘 이미 낸 문항은 exclude로 뺀다).
 
 const RESET_HOUR = 8;
 const MAX_REVIEW = 3;
+const FOCUS_SHARE = 0.5; // 전날 학습지에서 내는 비율(유형별, 올림)
 const WINDOW_DAYS = 31; // 이보다 오래된 자료는 새 문항으로 내지 않는다(복습은 예외)
 export const QUOTA = { cloze: 3, pattern: 3, fix: 4 };
 export const ORDER = ["cloze", "pattern", "fix"];
@@ -80,16 +83,17 @@ export function toQuestion(item, lesson, review = false) {
 }
 
 // study: {lessons, items}. opts: recentIds(최근 5일), seenIds(지금까지 본 것), dueKeys(오래된 순), scheduled(복습 예약 전부)
-export function buildDailySet(date, study, { recentIds = [], seenIds = [], dueKeys = [], scheduled = [] } = {}) {
-  const rnd = seededRandom(date);
+export function buildDailySet(date, study, { recentIds = [], seenIds = [], dueKeys = [], scheduled = [], exclude = [], round = 1 } = {}) {
+  const rnd = seededRandom(round > 1 ? `${date}#${round}` : date);
   const lessons = new Map(study.lessons.map((l) => [l.id, l]));
   const byId = new Map(study.items.map((it) => [it.id, it]));
   const idOf = (k) => k.slice(k.indexOf(":") + 1);
 
   // ① 복습: 오래 기다린 것부터, 지금 데이터에 남아 있는 것만, 하루 최대 3개
-  const chosen = dueKeys.filter((k) => k.startsWith("item:") && byId.has(idOf(k))).slice(0, MAX_REVIEW);
+  const excluded = new Set(exclude);
+  const chosen = dueKeys.filter((k) => k.startsWith("item:") && byId.has(idOf(k)) && !excluded.has(idOf(k))).slice(0, MAX_REVIEW);
   const reviewIds = new Set(chosen.map(idOf));
-  const blocked = new Set([...recentIds, ...scheduled.map(idOf)]); // 최근에 냈거나 복습 대기 중인 것은 새 문항으로 안 낸다
+  const blocked = new Set([...recentIds, ...scheduled.map(idOf), ...exclude]); // 최근에 냈거나 복습 대기 중인 것은 새 문항으로 안 낸다
   const seen = new Set(seenIds);
   const since = shiftDate(date, -WINDOW_DAYS);
   // 오늘 날짜의 자료는 아직 공부 전이므로 제외한다(전날까지의 자료만).
@@ -107,16 +111,24 @@ export function buildDailySet(date, study, { recentIds = [], seenIds = [], dueKe
   };
   for (const id of reviewIds) take(byId.get(id), true);
 
-  // ② 안 본 문항: 최신 자료부터(같은 자료 안에서는 섞어서) ③ 이미 본 문항: 섞어서
   const fresh = study.items.filter((it) => inWindow(it) && !blocked.has(it.id) && !reviewIds.has(it.id));
-  const focused = shuffle(fresh.filter((it) => focus && it.lesson === focus.id), rnd);
-  const unseen = shuffle(fresh.filter((it) => !seen.has(it.id)), rnd)
-    .sort((a, b) => lessonDate(b.lesson).localeCompare(lessonDate(a.lesson)));
-  const again = shuffle(fresh.filter((it) => seen.has(it.id)), rnd);
-  const fallback = shuffle(study.items.filter((it) => !reviewIds.has(it.id)), rnd); // 자료가 너무 적을 때만
+  const isFocus = (it) => focus && it.lesson === focus.id;
+  const focused = shuffle(fresh.filter(isFocus), rnd);
+  const unseen = shuffle(fresh.filter((it) => !isFocus(it) && !seen.has(it.id)), rnd); // 최근 한 달 중 무작위
+  const again = shuffle(fresh.filter((it) => !isFocus(it) && seen.has(it.id)), rnd);
+  const fallback = shuffle(study.items.filter((it) => !reviewIds.has(it.id) && !excluded.has(it.id)), rnd); // 자료가 너무 적을 때만
 
+  // ② 전날 학습지: 유형별 정원의 절반(올림)까지
+  const share = (type) => Math.ceil(QUOTA[type] * FOCUS_SHARE);
+  for (const type of ORDER) {
+    for (const it of focused) {
+      if (picked[type].length >= share(type)) break;
+      if (it.type === type) take(it, false);
+    }
+  }
+  // ③ 나머지: 안 본 최근 자료 무작위 → 본 자료 → 전날 학습지 → 그 밖의 자료
   const fill = (type, quota) => {
-    for (const list of [focused, unseen, again, fallback]) {
+    for (const list of [unseen, again, focused, fallback]) {
       for (const it of list) {
         if (picked[type].length >= quota) return;
         if (it.type === type) take(it, false);
