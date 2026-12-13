@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-11",
+ "syncedAt": "2026-12-14",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -301,6 +301,18 @@
     "There must / might / used to be 업무 문장",
     "기사 단어 (signature · overhaul · pose a risk)",
     "I wish I had p.p."
+   ]
+  },
+  {
+   "id": "review-2026-12-14",
+   "title": "AI 복습 학습지 12/14",
+   "kind": "review",
+   "fileId": "1QUdXYLnoamELhsURDQIl7M1SX7uT87HL",
+   "topics": [
+    "2주 전 복습: 11/27 (there is no · usually + 현재 · stressed out · make up my mind · as ~ as possible)",
+    "2주 전 복습: 12/02 (famous 부정 · it depends on how ~ · pay off · take time off · overlap)",
+    "12/9 패턴 새 문장: looking back · you never know · there must / used to be",
+    "3인칭 -s (TOP7 #4)"
    ]
   }
  ],
@@ -3420,7 +3432,7 @@
   },
   {
    "id": "r1201-01",
-   "lesson": "review-2026-12-01",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "as similar as possible",
    "wrong": "I hope the movie and original story same as possible.",
@@ -3436,7 +3448,7 @@
   },
   {
    "id": "r1201-02",
-   "lesson": "review-2026-12-01",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "make up my mind",
    "wrong": "I don't have time so I decided to make up my mind.",
@@ -3452,7 +3464,7 @@
   },
   {
    "id": "r1201-03",
-   "lesson": "review-2026-12-01",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "There isn't much",
    "wrong": "There is not food in the fridge.",
@@ -3486,7 +3498,7 @@
   },
   {
    "id": "r1201-05",
-   "lesson": "review-2026-12-01",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "There are (습관)",
    "wrong": "Usually, there will be no bus after midnight.",
@@ -4142,7 +4154,7 @@
   },
   {
    "id": "r1202-01",
-   "lesson": "review-2026-12-02",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "There is no",
    "wrong": "There is not parking lot nearby.",
@@ -4158,7 +4170,7 @@
   },
   {
    "id": "r1202-02",
-   "lesson": "review-2026-12-02",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "be stressed out",
    "wrong": "I have received a lot of stress nowadays.",
@@ -4335,7 +4347,7 @@
   },
   {
    "id": "r1203-03",
-   "lesson": "review-2026-12-03",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "take time off / in the off-season",
    "wrong": "My wife can't have a vacation on off-season.",
@@ -4719,7 +4731,7 @@
   },
   {
    "id": "r1207-05",
-   "lesson": "review-2026-12-07",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "형용사 부정 (isn't)",
    "wrong": "Full Swing didn't famous in Korea.",
@@ -4737,7 +4749,7 @@
   },
   {
    "id": "r1207-06",
-   "lesson": "review-2026-12-07",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "It depends on how ~ it is",
    "wrong": "Depends on how important.",
@@ -4769,7 +4781,7 @@
   },
   {
    "id": "r1207-08",
-   "lesson": "review-2026-12-07",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "overlap (동사)",
    "wrong": "The concert is overlap with our trip.",
@@ -4785,7 +4797,7 @@
   },
   {
    "id": "r1207-09",
-   "lesson": "review-2026-12-07",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "pay off",
    "wrong": "I tried hard this year, but I can't show the big performance.",
@@ -4801,7 +4813,7 @@
   },
   {
    "id": "r1207-10",
-   "lesson": "review-2026-12-07",
+   "lesson": "review-2026-12-14",
    "type": "fix",
    "topic": "always 위치 / dream of -ing",
    "wrong": "I have been always dreaming of Land Rover.",
@@ -6342,6 +6354,126 @@
    "accept": [],
    "ko": "낡은 케이블은 장비에 위험할 수 있어요.",
    "tip": "pose a risk to ~: ~에 위험을 초래하다"
+  },
+  {
+   "id": "r1214-01",
+   "lesson": "review-2026-12-14",
+   "type": "fix",
+   "topic": "it depends on how + 형용사 + 주어 + 동사",
+   "wrong": "It depends on how expensive.",
+   "answer": "It depends on how expensive it is.",
+   "accept": [],
+   "distractors": [
+    "It depends on how expensive is it.",
+    "It depends on how it is expensive.",
+    "It depends of how expensive it is."
+   ],
+   "ko": "얼마나 비싼지에 달려 있어.",
+   "tip": "how + 형용사 뒤에 주어 + 동사(it is)를 붙여 문장을 끝낸다"
+  },
+  {
+   "id": "r1214-02",
+   "lesson": "review-2026-12-14",
+   "type": "pattern",
+   "topic": "3인칭 단수 부정 doesn't",
+   "sentence": "My father-in-law {{doesn't}} like whiskey.",
+   "accept": [
+    "does not"
+   ],
+   "ko": "장인어른은 위스키를 안 좋아하셔.",
+   "tip": "주어가 3인칭 단수면 don't가 아니라 doesn't (TOP7 #4)"
+  },
+  {
+   "id": "r1214-03",
+   "lesson": "review-2026-12-14",
+   "type": "pattern",
+   "topic": "3인칭 단수 -s",
+   "sentence": "My boss doesn't drink coffee. He {{drinks}} green tea.",
+   "accept": [],
+   "ko": "우리 상사는 커피를 안 마셔. 녹차를 마셔.",
+   "tip": "He 뒤 현재시제 동사에는 -s (TOP7 #4)"
+  },
+  {
+   "id": "r1214-04",
+   "lesson": "review-2026-12-14",
+   "type": "pattern",
+   "topic": "There must be + 명사",
+   "sentence": "{{There must be}} a bug in the new update.",
+   "accept": [],
+   "ko": "새 업데이트에 분명 버그가 있을 거야.",
+   "tip": "There must be = 분명 ~가 있을 거야 (강한 추측)"
+  },
+  {
+   "id": "r1214-05",
+   "lesson": "review-2026-12-14",
+   "type": "pattern",
+   "topic": "There used to be + 명사",
+   "sentence": "{{There used to be}} a big bakery in front of my daughter's school.",
+   "accept": [],
+   "ko": "예전엔 딸 학교 앞에 큰 빵집이 있었어.",
+   "tip": "There used to be = 예전엔 ~가 있었다(지금은 없음)"
+  },
+  {
+   "id": "r1214-06",
+   "lesson": "review-2026-12-14",
+   "type": "pattern",
+   "topic": "There have been + 복수 명사",
+   "sentence": "{{There have been}} a lot of year-end dinners lately, so I'm trying to cut down on drinking.",
+   "accept": [],
+   "ko": "요즘 송년회가 많아서 술을 줄이려고 하고 있어.",
+   "tip": "lately와 함께 '요즘 계속 ~가 있었다' → There have been + 복수 명사"
+  },
+  {
+   "id": "r1214-07",
+   "lesson": "review-2026-12-14",
+   "type": "pattern",
+   "topic": "try + -ing",
+   "sentence": "One day, I want to try {{traveling}} overseas alone.",
+   "accept": [],
+   "ko": "언젠가 혼자 해외여행을 해 보고 싶어.",
+   "tip": "try + -ing = (시험 삼아) ~해 보다"
+  },
+  {
+   "id": "r1214-09",
+   "lesson": "review-2026-12-14",
+   "type": "cloze",
+   "topic": "Looking back — 돌이켜 보면",
+   "sentence": "{{Looking back}}, joining this company was a good decision.",
+   "accept": [],
+   "ko": "돌이켜 보면 이 회사에 들어온 건 좋은 결정이었어.",
+   "tip": "Looking back, + 과거를 돌아보는 문장 (12/9 수업)"
+  },
+  {
+   "id": "r1214-10",
+   "lesson": "review-2026-12-14",
+   "type": "cloze",
+   "topic": "You never know — 어떻게 될지 몰라",
+   "sentence": "The client said no, but {{you never know}}. Let's try again next month.",
+   "accept": [],
+   "ko": "고객이 거절했지만 어떻게 될지 몰라. 다음 달에 다시 해 보자.",
+   "tip": "You never know = 앞일은 모른다(희망을 버리지 않을 때, 12/9 수업)"
+  },
+  {
+   "id": "r1214-11",
+   "lesson": "review-2026-12-14",
+   "type": "cloze",
+   "topic": "pay off — 결실을 맺다",
+   "sentence": "I tried hard this year, and next year it will {{pay off}}.",
+   "accept": [],
+   "ko": "올해 열심히 했으니 내년엔 결실을 맺을 거야.",
+   "tip": "pay off = 노력이 결실을 맺다 (12/2 수업)"
+  },
+  {
+   "id": "r1214-12",
+   "lesson": "review-2026-12-14",
+   "type": "cloze",
+   "topic": "can't wait — 무척 기다리다",
+   "sentence": "We leave for Phuket on December thirty-first, and my daughter {{can't wait}}.",
+   "accept": [
+    "cannot wait"
+   ],
+   "ko": "우리는 12월 31일에 푸껫으로 떠나는데 딸이 무척 기다리고 있어.",
+   "tip": "can't wait = 너무 기대돼서 못 기다릴 정도"
   }
  ]
 }
