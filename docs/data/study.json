@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-14",
+ "syncedAt": "2026-12-15",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -313,6 +313,17 @@
     "2주 전 복습: 12/02 (famous 부정 · it depends on how ~ · pay off · take time off · overlap)",
     "12/9 패턴 새 문장: looking back · you never know · there must / used to be",
     "3인칭 -s (TOP7 #4)"
+   ]
+  },
+  {
+   "id": "review-2026-12-15",
+   "title": "AI 복습 학습지 12/15",
+   "kind": "review",
+   "fileId": "1mc_ebyuwFg7Yxj2Ffc72jRnzeIo49yP-",
+   "topics": [
+    "과거시제 · 불규칙 동사 (TOP7 #3)",
+    "4주 전 복습: 11/11 (twice a year · during/while · consist of · milestone · quick fix)",
+    "4주 전 복습: 11/18 (It's been ~ since · want + 사람 + to · hasn't been solved)"
    ]
   }
  ],
@@ -1288,7 +1299,7 @@
   },
   {
    "id": "r1119-01",
-   "lesson": "review-2026-11-19",
+   "lesson": "review-2026-12-15",
    "type": "fix",
    "topic": "It's been ~ since (started)",
    "wrong": "It's been fifteen years since I worked at this company.",
@@ -1340,7 +1351,7 @@
   },
   {
    "id": "r1119-04",
-   "lesson": "review-2026-11-19",
+   "lesson": "review-2026-12-15",
    "type": "fix",
    "topic": "수동태 현재완료",
    "wrong": "The problem is don't solve yet.",
@@ -1692,7 +1703,7 @@
   },
   {
    "id": "r1123-01",
-   "lesson": "review-2026-11-23",
+   "lesson": "review-2026-12-15",
    "type": "fix",
    "topic": "during vs while",
    "wrong": "I was happy during drinking with my friends.",
@@ -1710,7 +1721,7 @@
   },
   {
    "id": "r1123-02",
-   "lesson": "review-2026-11-23",
+   "lesson": "review-2026-12-15",
    "type": "fix",
    "topic": "be동사 + 일반동사",
    "wrong": "I am always follow traffic rules.",
@@ -1742,7 +1753,7 @@
   },
   {
    "id": "r1123-04",
-   "lesson": "review-2026-11-23",
+   "lesson": "review-2026-12-15",
    "type": "fix",
    "topic": "twice a year",
    "wrong": "This event takes place twice on a year.",
@@ -1758,7 +1769,7 @@
   },
   {
    "id": "r1123-05",
-   "lesson": "review-2026-11-23",
+   "lesson": "review-2026-12-15",
    "type": "fix",
    "topic": "consist of",
    "wrong": "My family is consisted of three people.",
@@ -2516,7 +2527,7 @@
   },
   {
    "id": "r1125-07",
-   "lesson": "review-2026-11-25",
+   "lesson": "review-2026-12-15",
    "type": "fix",
    "topic": "It's been ~ since (last)",
    "wrong": "It's been ten days since I didn't go to the gym.",
@@ -6474,6 +6485,178 @@
    ],
    "ko": "우리는 12월 31일에 푸껫으로 떠나는데 딸이 무척 기다리고 있어.",
    "tip": "can't wait = 너무 기대돼서 못 기다릴 정도"
+  },
+  {
+   "id": "r1215-01",
+   "lesson": "review-2026-12-15",
+   "type": "fix",
+   "topic": "과거시제 met",
+   "wrong": "Yesterday, I meet my old friend.",
+   "answer": "Yesterday, I met my old friend.",
+   "accept": [
+    "Yesterday, I met my old friend for lunch."
+   ],
+   "distractors": [
+    "Yesterday, I meeted my old friend.",
+    "Yesterday, I was meet my old friend.",
+    "Yesterday, I meet with my old friend."
+   ],
+   "ko": "어제 옛 친구를 만났어.",
+   "tip": "yesterday가 있으면 과거: meet → met (TOP7 #3)"
+  },
+  {
+   "id": "r1215-02",
+   "lesson": "review-2026-12-15",
+   "type": "fix",
+   "topic": "과거시제 went",
+   "wrong": "Last weekend, we go to a ski resort.",
+   "answer": "Last weekend, we went to a ski resort.",
+   "accept": [],
+   "distractors": [
+    "Last weekend, we goed to a ski resort.",
+    "Last weekend, we were go to a ski resort.",
+    "Last weekend, we went at a ski resort."
+   ],
+   "ko": "지난 주말에 우리는 스키장에 갔어.",
+   "tip": "last weekend → 과거: go → went (TOP7 #3)"
+  },
+  {
+   "id": "r1215-03",
+   "lesson": "review-2026-12-15",
+   "type": "fix",
+   "topic": "It's been ~ since I last",
+   "wrong": "It's been two weeks since I didn't drink.",
+   "answer": "It's been two weeks since I last had a drink.",
+   "accept": [],
+   "distractors": [
+    "It's been two weeks since I last have a drink.",
+    "It's been two weeks since I didn't have a drink.",
+    "It's been two weeks for I last had a drink."
+   ],
+   "ko": "술을 마지막으로 마신 지 2주 됐어.",
+   "tip": "since 뒤 부정문 X → since I last + 과거"
+  },
+  {
+   "id": "r1215-04",
+   "lesson": "review-2026-12-15",
+   "type": "pattern",
+   "topic": "과거시제 bought",
+   "sentence": "I {{bought}} a Christmas present for my daughter yesterday.",
+   "accept": [],
+   "ko": "어제 딸에게 줄 크리스마스 선물을 샀어.",
+   "tip": "buy → bought (TOP7 #3)"
+  },
+  {
+   "id": "r1215-05",
+   "lesson": "review-2026-12-15",
+   "type": "pattern",
+   "topic": "과거시제 met",
+   "sentence": "I {{met}} a client from Japan last Thursday.",
+   "accept": [],
+   "ko": "지난 목요일에 일본에서 온 고객을 만났어.",
+   "tip": "meet → met (TOP7 #3)"
+  },
+  {
+   "id": "r1215-06",
+   "lesson": "review-2026-12-15",
+   "type": "pattern",
+   "topic": "while + 주어 + 동사",
+   "sentence": "I fell asleep {{while}} I was watching TV.",
+   "accept": [],
+   "ko": "TV를 보다가 잠들었어.",
+   "tip": "뒤에 주어 + 동사 → while"
+  },
+  {
+   "id": "r1215-07",
+   "lesson": "review-2026-12-15",
+   "type": "pattern",
+   "topic": "during + 명사",
+   "sentence": "I checked my phone {{during}} the meeting.",
+   "accept": [],
+   "ko": "회의 중에 휴대폰을 확인했어.",
+   "tip": "meeting은 명사 → during"
+  },
+  {
+   "id": "r1215-08",
+   "lesson": "review-2026-12-15",
+   "type": "pattern",
+   "topic": "It's been ~ since I last",
+   "sentence": "It's been a week since I {{last}} played golf.",
+   "accept": [],
+   "ko": "골프 친 지 일주일 됐어.",
+   "tip": "마지막으로 ~한 지 → since I last + 과거"
+  },
+  {
+   "id": "r1215-09",
+   "lesson": "review-2026-12-15",
+   "type": "pattern",
+   "topic": "It's been ~ since I started",
+   "sentence": "It's been ten years since I {{started}} working in the golf industry.",
+   "accept": [],
+   "ko": "골프 업계에서 일한 지 10년 됐어.",
+   "tip": "worked는 그만뒀다는 뜻 → since I started working"
+  },
+  {
+   "id": "r1215-10",
+   "lesson": "review-2026-12-15",
+   "type": "pattern",
+   "topic": "want + 사람 + to",
+   "sentence": "My wife wants {{me to}} come home early tonight.",
+   "accept": [],
+   "ko": "아내는 내가 오늘 밤 일찍 들어오길 바라.",
+   "tip": "want + 사람 + to + 동사원형"
+  },
+  {
+   "id": "r1215-11",
+   "lesson": "review-2026-12-15",
+   "type": "pattern",
+   "topic": "수동 현재완료 hasn't been p.p.",
+   "sentence": "The server problem {{hasn't been solved}} yet.",
+   "accept": [
+    "has not been solved"
+   ],
+   "ko": "서버 문제가 아직 해결되지 않았어.",
+   "tip": "문제가 해결되다 → 수동: hasn't been solved"
+  },
+  {
+   "id": "r1215-12",
+   "lesson": "review-2026-12-15",
+   "type": "cloze",
+   "topic": "milestone — 이정표",
+   "sentence": "Launching our first product in Japan was a big {{milestone}} for our team.",
+   "accept": [],
+   "ko": "일본에서 첫 제품을 출시한 건 우리 팀에 큰 이정표였어.",
+   "tip": "milestone = 중요한 단계, 이정표 (11/11 수업)"
+  },
+  {
+   "id": "r1215-13",
+   "lesson": "review-2026-12-15",
+   "type": "cloze",
+   "topic": "quick fix — 임시방편",
+   "sentence": "Working overtime is just a {{quick fix}}. We need more people.",
+   "accept": [],
+   "ko": "야근은 임시방편일 뿐이야. 사람이 더 필요해.",
+   "tip": "quick fix = 근본 해결이 아닌 임시방편 (11/11 수업)"
+  },
+  {
+   "id": "r1215-14",
+   "lesson": "review-2026-12-15",
+   "type": "cloze",
+   "topic": "not a big fan of — 별로 안 좋아하다",
+   "sentence": "I'm {{not a big fan of}} cold weather.",
+   "accept": [],
+   "ko": "나는 추운 날씨를 별로 안 좋아해.",
+   "tip": "not a big fan of = 별로 안 좋아하다 (11/18 수업)"
+  },
+  {
+   "id": "r1215-15",
+   "lesson": "review-2026-12-15",
+   "type": "cloze",
+   "topic": "get better — 나아지다",
+   "sentence": "I'm not good at small talk yet, but I'm {{getting better}}.",
+   "accept": [],
+   "ko": "스몰토크는 아직 서툴지만 나아지고 있어.",
+   "tip": "be getting better = 점점 나아지고 있다 (11/18 수업)"
   }
  ]
 }
