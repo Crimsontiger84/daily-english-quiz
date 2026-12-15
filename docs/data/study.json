@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-15",
+ "syncedAt": "2026-12-16",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -324,6 +324,17 @@
     "과거시제 · 불규칙 동사 (TOP7 #3)",
     "4주 전 복습: 11/11 (twice a year · during/while · consist of · milestone · quick fix)",
     "4주 전 복습: 11/18 (It's been ~ since · want + 사람 + to · hasn't been solved)"
+   ]
+  },
+  {
+   "id": "review-2026-12-16",
+   "title": "AI 복습 학습지 12/16",
+   "kind": "review",
+   "fileId": "1zz8yhZvnl7lvsumtlZXuc8PILHi7tn6K",
+   "topics": [
+    "수업 전 워밍업: 12/9 수업 패턴 (Looking back · You never know · There must / might be)",
+    "12/9 실수 → 새 문장 (kept -ing · get used to · by herself · hangover · founded · taste good)",
+    "오늘 수업 스몰토크 (celebrate · look forward to)"
    ]
   }
  ],
@@ -6657,6 +6668,271 @@
    "accept": [],
    "ko": "스몰토크는 아직 서툴지만 나아지고 있어.",
    "tip": "be getting better = 점점 나아지고 있다 (11/18 수업)"
+  },
+  {
+   "id": "r1216-01",
+   "lesson": "review-2026-12-16",
+   "type": "fix",
+   "topic": "keep -ing (과거)",
+   "wrong": "He keep calling me yesterday.",
+   "answer": "He kept calling me yesterday.",
+   "accept": [],
+   "distractors": [
+    "He kept call me yesterday.",
+    "He kept to call me yesterday.",
+    "He was keep calling me yesterday."
+   ],
+   "ko": "그는 어제 나한테 계속 전화했어.",
+   "tip": "과거 이야기는 kept + -ing (TOP7 #3)"
+  },
+  {
+   "id": "r1216-02",
+   "lesson": "review-2026-12-16",
+   "type": "fix",
+   "topic": "go home (to 없음)",
+   "wrong": "I went to home by myself.",
+   "answer": "I went home by myself.",
+   "accept": [
+    "I went home alone.",
+    "I went home on my own."
+   ],
+   "distractors": [
+    "I went at home by myself.",
+    "I went my home by myself.",
+    "I went home by me."
+   ],
+   "ko": "나는 혼자 집에 갔어.",
+   "tip": "go home에는 to 없음 (TOP7 #2) · by myself = 혼자서"
+  },
+  {
+   "id": "r1216-03",
+   "lesson": "review-2026-12-16",
+   "type": "fix",
+   "topic": "get used to",
+   "wrong": "I can't be used to this cold weather.",
+   "answer": "I can't get used to this cold weather.",
+   "accept": [
+    "I cannot get used to this cold weather."
+   ],
+   "distractors": [
+    "I can't get used this cold weather.",
+    "I can't get use to this cold weather.",
+    "I can't getting used to this cold weather."
+   ],
+   "ko": "이 추운 날씨에 도저히 익숙해지지 않아.",
+   "tip": "be used to = 이미 익숙함 / get used to = 익숙해지는 과정"
+  },
+  {
+   "id": "r1216-04",
+   "lesson": "review-2026-12-16",
+   "type": "fix",
+   "topic": "have a hangover",
+   "wrong": "I drank too much last night, so I turned to hangover today.",
+   "answer": "I drank too much last night, so I have a hangover today.",
+   "accept": [
+    "I drank too much last night, so I'm hungover today."
+   ],
+   "distractors": [
+    "I drank too much last night, so I have hangover today.",
+    "I drank too much last night, so I am a hangover today.",
+    "I drink too much last night, so I have a hangover today."
+   ],
+   "ko": "어젯밤에 너무 많이 마셔서 오늘 숙취가 있어.",
+   "tip": "drunk = 그날 밤 취한 상태 / have a hangover = 다음 날 숙취"
+  },
+  {
+   "id": "r1216-05",
+   "lesson": "review-2026-12-16",
+   "type": "fix",
+   "topic": "found–founded (설립하다)",
+   "wrong": "My friend found a small company last year.",
+   "answer": "My friend founded a small company last year.",
+   "accept": [],
+   "distractors": [
+    "My friend finded a small company last year.",
+    "My friend was founded a small company last year.",
+    "My friend has founded a small company last year."
+   ],
+   "ko": "내 친구가 작년에 작은 회사를 세웠어.",
+   "tip": "find–found(찾다) / found–founded(설립하다)"
+  },
+  {
+   "id": "r1216-06",
+   "lesson": "review-2026-12-16",
+   "type": "fix",
+   "topic": "taste + good",
+   "wrong": "This coffee doesn't taste as the last one.",
+   "answer": "This coffee doesn't taste as good as the last one.",
+   "accept": [
+    "This coffee does not taste as good as the last one."
+   ],
+   "distractors": [
+    "This coffee doesn't taste as well as the last one.",
+    "This coffee doesn't tastes as good as the last one.",
+    "This coffee isn't taste as good as the last one."
+   ],
+   "ko": "이 커피는 지난번 것만큼 맛있지 않아.",
+   "tip": "taste 뒤에 good이 필요: not taste as good as ~"
+  },
+  {
+   "id": "r1216-07",
+   "lesson": "review-2026-12-16",
+   "type": "fix",
+   "topic": "see + 사람 + -ing",
+   "wrong": "When I saw that my daughter help her friend, it made me proud.",
+   "answer": "When I saw my daughter helping her friend, it made me proud.",
+   "accept": [
+    "When I saw my daughter help her friend, it made me proud."
+   ],
+   "distractors": [
+    "When I saw my daughter to help her friend, it made me proud.",
+    "When I saw my daughter helped her friend, it made me proud.",
+    "When I saw my daughter helping her friend, it made me proudly."
+   ],
+   "ko": "딸이 친구를 도와주는 걸 보니 뿌듯했어.",
+   "tip": "see + 사람 + -ing · it made me + 감정 형용사"
+  },
+  {
+   "id": "r1216-08",
+   "lesson": "review-2026-12-16",
+   "type": "pattern",
+   "topic": "There must be — 분명 ~가 있을 거야",
+   "sentence": "{{There must be}} someone who knows the answer.",
+   "accept": [],
+   "ko": "분명 답을 아는 사람이 있을 거야.",
+   "tip": "There must be: 거의 확신하는 강한 추측"
+  },
+  {
+   "id": "r1216-09",
+   "lesson": "review-2026-12-16",
+   "type": "pattern",
+   "topic": "There might be — ~가 있을지도 몰라",
+   "sentence": "{{There might be}} a delay because of the snow.",
+   "accept": [
+    "There may be",
+    "There could be"
+   ],
+   "ko": "눈 때문에 지연될 수도 있어.",
+   "tip": "There might be: 가능성 (must보다 확신이 낮음)"
+  },
+  {
+   "id": "r1216-10",
+   "lesson": "review-2026-12-16",
+   "type": "pattern",
+   "topic": "there are no + 복수명사",
+   "sentence": "{{There are no}} meetings on my calendar this afternoon.",
+   "accept": [
+    "There aren't any"
+   ],
+   "ko": "오늘 오후엔 회의가 없어.",
+   "tip": "meetings가 복수 → There are no"
+  },
+  {
+   "id": "r1216-11",
+   "lesson": "review-2026-12-16",
+   "type": "pattern",
+   "topic": "kept + -ing — 계속 ~했다",
+   "sentence": "My daughter {{kept asking}} me about the trip.",
+   "accept": [],
+   "ko": "딸이 여행에 대해 계속 물어봤어.",
+   "tip": "과거 이야기는 kept + -ing (ask → asking)"
+  },
+  {
+   "id": "r1216-12",
+   "lesson": "review-2026-12-16",
+   "type": "pattern",
+   "topic": "by herself — 혼자서",
+   "sentence": "My daughter finished her homework {{by herself}}.",
+   "accept": [
+    "on her own",
+    "alone"
+   ],
+   "ko": "딸이 혼자서 숙제를 끝냈어.",
+   "tip": "by herself = 혼자서, 혼자 힘으로"
+  },
+  {
+   "id": "r1216-13",
+   "lesson": "review-2026-12-16",
+   "type": "pattern",
+   "topic": "be getting used to — 익숙해지는 중이다",
+   "sentence": "I bought a new phone, and I'm slowly {{getting used to}} it.",
+   "accept": [],
+   "ko": "새 휴대폰을 샀는데 조금씩 익숙해지는 중이야.",
+   "tip": "익숙해지는 과정 = be getting used to (used to는 이미 익숙함)"
+  },
+  {
+   "id": "r1216-14",
+   "lesson": "review-2026-12-16",
+   "type": "pattern",
+   "topic": "celebrate + 목적어 (전치사 없음)",
+   "sentence": "We're going to {{celebrate}} my mother's seventieth birthday there.",
+   "accept": [],
+   "ko": "거기서 어머니 칠순을 축하할 거예요.",
+   "tip": "celebrate 뒤에 to 없이 바로 목적어 (TOP7 #2)"
+  },
+  {
+   "id": "r1216-15",
+   "lesson": "review-2026-12-16",
+   "type": "cloze",
+   "topic": "Looking back — 돌이켜 보면",
+   "sentence": "{{Looking back}}, this year went by so fast.",
+   "accept": [],
+   "ko": "돌이켜 보면, 올해가 정말 빨리 지나갔어.",
+   "tip": "Looking back: 과거를 돌아보며 말할 때 (12/9 수업)"
+  },
+  {
+   "id": "r1216-16",
+   "lesson": "review-2026-12-16",
+   "type": "cloze",
+   "topic": "You never know — 혹시 모르잖아",
+   "sentence": "Take an umbrella with you. {{You never know}}.",
+   "accept": [],
+   "ko": "우산 챙겨 가. 혹시 모르잖아.",
+   "tip": "You never know: 앞일은 모르니 대비하라고 할 때 (12/9 수업)"
+  },
+  {
+   "id": "r1216-17",
+   "lesson": "review-2026-12-16",
+   "type": "cloze",
+   "topic": "looking back on — ~을 돌아보면",
+   "sentence": "{{Looking back on}} our classes this year, I feel more confident speaking English.",
+   "accept": [],
+   "ko": "올해 수업을 돌아보면, 영어로 말하는 데 더 자신감이 생겼어요.",
+   "tip": "돌아보는 대상이 있으면 looking back on + 명사"
+  },
+  {
+   "id": "r1216-18",
+   "lesson": "review-2026-12-16",
+   "type": "cloze",
+   "topic": "look forward to — ~을 기대하다",
+   "sentence": "What are you {{looking forward to}} this Christmas?",
+   "accept": [],
+   "ko": "이번 크리스마스에 뭘 기대하고 있어요?",
+   "tip": "look forward to ~: ~을 기대하다, 고대하다"
+  },
+  {
+   "id": "r1216-19",
+   "lesson": "review-2026-12-16",
+   "type": "cloze",
+   "topic": "almost over — 거의 끝난",
+   "sentence": "The year is {{almost over}}, and I still have a lot to finish.",
+   "accept": [
+    "nearly over"
+   ],
+   "ko": "올해가 거의 끝나 가는데 마무리할 일이 아직 많아요.",
+   "tip": "be almost over = 거의 끝나 가다"
+  },
+  {
+   "id": "r1216-20",
+   "lesson": "review-2026-12-16",
+   "type": "cloze",
+   "topic": "that's what matters — 그게 중요한 거야",
+   "sentence": "I still make mistakes, but I keep trying, and {{that's what matters}}.",
+   "accept": [
+    "that is what matters"
+   ],
+   "ko": "아직 실수하지만 계속 시도하고 있고, 그게 중요한 거예요.",
+   "tip": "matter = 중요하다 · that's what matters = 그게 중요한 거야"
   }
  ]
 }
