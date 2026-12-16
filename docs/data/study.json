@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-16",
+ "syncedAt": "2026-12-17",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -335,6 +335,31 @@
     "수업 전 워밍업: 12/9 수업 패턴 (Looking back · You never know · There must / might be)",
     "12/9 실수 → 새 문장 (kept -ing · get used to · by herself · hangover · founded · taste good)",
     "오늘 수업 스몰토크 (celebrate · look forward to)"
+   ]
+  },
+  {
+   "id": "2026-12-16",
+   "title": "Aartie 수업 12/16 (#18)",
+   "kind": "class",
+   "fileId": "1jZ7mZgBsmBefMV7ZZND_Tq9Wx-PE-Iv5",
+   "topics": [
+    "long story vs long story short",
+    "(walk a) fine line",
+    "whether to + 동사원형",
+    "N Seoul Tower · 항우울제 딜레마 기사 어휘"
+   ]
+  },
+  {
+   "id": "review-2026-12-17",
+   "title": "AI 복습 학습지 12/17",
+   "kind": "review",
+   "fileId": "1tTGQmULeOKx3Diz8m0bkANpNCNFw0by-",
+   "topics": [
+    "12/16 수업 복습: long story short · fine line",
+    "whether to + 동사원형",
+    "comfortable vs convenient",
+    "be about to · should have p.p.",
+    "can't think straight · for good"
    ]
   }
  ],
@@ -6933,6 +6958,610 @@
    ],
    "ko": "아직 실수하지만 계속 시도하고 있고, 그게 중요한 거예요.",
    "tip": "matter = 중요하다 · that's what matters = 그게 중요한 거야"
+  },
+  {
+   "id": "c1216-01",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "long story — 긴 사연",
+   "sentence": "It's a {{long story}}. I'll tell you over lunch tomorrow.",
+   "accept": [],
+   "ko": "얘기하자면 길어. 내일 점심 먹으면서 말해 줄게.",
+   "tip": "It's a long story: 얘기하자면 길다 · over lunch: 점심 먹으면서"
+  },
+  {
+   "id": "c1216-02",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "long story — 긴 사연",
+   "sentence": "Buying our first house wasn't easy — there's a whole {{long story}} behind how we finally got it.",
+   "accept": [],
+   "ko": "첫 집을 사는 건 쉽지 않았어. 마침내 사게 되기까지 긴 사연이 있어.",
+   "tip": "long story: 긴 사연, 복잡한 이야기 (명사)"
+  },
+  {
+   "id": "c1216-03",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "long story short — 결론부터 말하자면",
+   "sentence": "We missed our train, took a taxi, got stuck in traffic, and {{long story short}}, we arrived two hours late.",
+   "accept": [],
+   "ko": "기차를 놓치고 택시를 탔는데 길이 막혔고, 결론부터 말하자면 두 시간 늦게 도착했어.",
+   "tip": "long story short: 간단히 말하면 (앞에 the 없음)"
+  },
+  {
+   "id": "c1216-04",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "long story short — 결론부터 말하자면",
+   "sentence": "Sure. {{Long story short}}, we're launching the new schedule next month.",
+   "accept": [],
+   "ko": "네. 간단히 말하면, 다음 달에 새 일정을 시작해요.",
+   "tip": "긴 이야기를 요약할 때 문장 맨 앞에 Long story short"
+  },
+  {
+   "id": "c1216-05",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "walk a fine line — 아슬아슬한 줄타기를 하다",
+   "sentence": "When giving feedback to a coworker, you have to {{walk a fine line}} between being honest and being rude.",
+   "accept": [],
+   "ko": "동료에게 피드백할 때는 솔직함과 무례함 사이에서 아슬아슬한 줄타기를 해야 해.",
+   "tip": "walk a fine line between A and B: A와 B의 미묘한 경계를 유지하다"
+  },
+  {
+   "id": "c1216-06",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "fine line — 종이 한 장 차이",
+   "sentence": "There's a {{fine line}} between helping someone and interfering in their life.",
+   "accept": [],
+   "ko": "누군가를 돕는 것과 그 사람 인생에 간섭하는 것은 종이 한 장 차이야.",
+   "tip": "a fine line between A and B · interfere: 간섭하다"
+  },
+  {
+   "id": "c1216-07",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "fine line — 종이 한 장 차이",
+   "sentence": "There's a {{fine line}} between joking and hurting someone's feelings.",
+   "accept": [],
+   "ko": "농담과 남의 기분을 상하게 하는 것은 종이 한 장 차이야.",
+   "tip": "a fine line between A and B: A와 B는 종이 한 장 차이"
+  },
+  {
+   "id": "c1216-08",
+   "lesson": "2026-12-16",
+   "type": "pattern",
+   "topic": "dilemma is about whether to — ~할지 말지가 고민이다",
+   "sentence": "Our dilemma is about {{whether to sell}} our house.",
+   "accept": [
+    "whether or not to sell"
+   ],
+   "ko": "우리 집을 팔지 말지가 고민이야.",
+   "tip": "whether to + 동사원형 (sell): ~할지 말지"
+  },
+  {
+   "id": "c1216-09",
+   "lesson": "2026-12-16",
+   "type": "pattern",
+   "topic": "dilemma is about whether to — ~할지 말지가 고민이다",
+   "sentence": "My dilemma is about {{whether to tell}} the truth.",
+   "accept": [
+    "whether or not to tell"
+   ],
+   "ko": "사실을 말할지 말지가 고민이야.",
+   "tip": "whether to + 동사원형 (tell)"
+  },
+  {
+   "id": "c1216-10",
+   "lesson": "2026-12-16",
+   "type": "pattern",
+   "topic": "dilemma is about whether to — ~할지 말지가 고민이다",
+   "sentence": "Our dilemma is about {{whether to cancel}} the trip.",
+   "accept": [
+    "whether or not to cancel"
+   ],
+   "ko": "여행을 취소할지 말지가 고민이야.",
+   "tip": "whether to + 동사원형 (cancel)"
+  },
+  {
+   "id": "c1216-11",
+   "lesson": "2026-12-16",
+   "type": "pattern",
+   "topic": "dilemma is about whether to — ~할지 말지가 고민이다",
+   "sentence": "My dilemma is about {{whether to invest}} more money.",
+   "accept": [
+    "whether or not to invest"
+   ],
+   "ko": "돈을 더 투자할지 말지가 고민이야.",
+   "tip": "whether to + 동사원형 (invest)"
+  },
+  {
+   "id": "c1216-12",
+   "lesson": "2026-12-16",
+   "type": "pattern",
+   "topic": "I'm not sure whether to — ~할지 잘 모르겠어",
+   "sentence": "I'm not sure {{whether to tell}} him.",
+   "accept": [
+    "whether or not to tell"
+   ],
+   "ko": "그에게 말해야 할지 모르겠어.",
+   "tip": "I'm not sure whether to + 동사원형: ~해야 할지 확신이 없어"
+  },
+  {
+   "id": "c1216-13",
+   "lesson": "2026-12-16",
+   "type": "pattern",
+   "topic": "I'm not sure whether to — ~할지 잘 모르겠어",
+   "sentence": "I'm not sure {{whether to buy}} it.",
+   "accept": [
+    "whether or not to buy"
+   ],
+   "ko": "그걸 살지 말지 모르겠어.",
+   "tip": "I'm not sure whether to + 동사원형 (buy)"
+  },
+  {
+   "id": "c1216-14",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "for good — 영원히, 완전히",
+   "sentence": "I want to put an end to this problem {{for good}}.",
+   "accept": [],
+   "ko": "이 문제를 이번에 완전히 끝내고 싶어.",
+   "tip": "for good: 완전히, 영원히 (끝내는 일에) · put an end to: ~을 끝내다"
+  },
+  {
+   "id": "c1216-15",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "accumulated weight — 누적된 무게",
+   "sentence": "The {{accumulated}} weight of the love locks could damage structures.",
+   "accept": [],
+   "ko": "사랑의 자물쇠의 누적된 무게가 구조물을 손상시킬 수 있다.",
+   "tip": "accumulated: 누적된, 쌓인"
+  },
+  {
+   "id": "c1216-16",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "acquire — 인수하다",
+   "sentence": "YTN {{acquired}} the tower in 1999.",
+   "accept": [],
+   "ko": "YTN은 1999년에 그 타워를 인수했다.",
+   "tip": "acquire: 인수하다, 취득하다 (과거형 acquired)"
+  },
+  {
+   "id": "c1216-17",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "for as long as I can remember — 내가 기억하는 한 줄곧",
+   "sentence": "My mother has refused all medical care {{for as long as I can remember}}.",
+   "accept": [
+    "as long as I can remember"
+   ],
+   "ko": "어머니는 내가 기억하는 한 줄곧 모든 치료를 거부해 오셨다.",
+   "tip": "for as long as I can remember: 현재완료와 잘 어울림"
+  },
+  {
+   "id": "c1216-18",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "manipulate — 조종하다",
+   "sentence": "She believes that doctors {{manipulate}} people to take medicine just to make money.",
+   "accept": [],
+   "ko": "그녀는 의사들이 그저 돈을 벌려고 사람들을 조종해 약을 먹게 한다고 믿는다.",
+   "tip": "manipulate: (사람을) 조종하다"
+  },
+  {
+   "id": "c1216-19",
+   "lesson": "2026-12-16",
+   "type": "cloze",
+   "topic": "irrational — 비합리적인",
+   "sentence": "Even if their beliefs seem {{irrational}}, we should respect their personal choices.",
+   "accept": [],
+   "ko": "그들의 믿음이 비합리적으로 보여도 개인의 선택은 존중해야 한다.",
+   "tip": "irrational: 비이성적인, 비합리적인 (↔ rational)"
+  },
+  {
+   "id": "m1216-01",
+   "lesson": "2026-12-16",
+   "type": "fix",
+   "topic": "과거시제",
+   "wrong": "I go to the theater alone last Sunday.",
+   "answer": "I went to the theater alone last Sunday.",
+   "accept": [
+    "I went to the theater by myself last Sunday."
+   ],
+   "distractors": [
+    "I was go to the theater alone last Sunday.",
+    "I have gone to the theater alone last Sunday.",
+    "I was went to the theater alone last Sunday."
+   ],
+   "ko": "지난 일요일에 혼자 극장에 갔어.",
+   "tip": "last Sunday → 과거형 went (TOP7 #3)"
+  },
+  {
+   "id": "m1216-02",
+   "lesson": "2026-12-16",
+   "type": "fix",
+   "topic": "make me dizzy",
+   "wrong": "3D is a little bit dizzy.",
+   "answer": "3D movies make me a little dizzy.",
+   "accept": [
+    "3D movies make me a little bit dizzy."
+   ],
+   "distractors": [
+    "3D movies are a little dizzy for me.",
+    "3D movies make me a little dizzily.",
+    "3D movies make me to feel a little dizzy."
+   ],
+   "ko": "3D 영화를 보면 조금 어지러워.",
+   "tip": "dizzy는 사람이 느끼는 것 → make me dizzy"
+  },
+  {
+   "id": "m1216-03",
+   "lesson": "2026-12-16",
+   "type": "fix",
+   "topic": "make a decision",
+   "wrong": "They died because Odysseus's wrong decided.",
+   "answer": "They died because Odysseus made a wrong decision.",
+   "accept": [
+    "They died because he made a wrong decision.",
+    "They died because Odysseus made the wrong decision."
+   ],
+   "distractors": [
+    "They died because Odysseus made a wrong decide.",
+    "They died because Odysseus did a wrong decision.",
+    "They died because of Odysseus made a wrong decision."
+   ],
+   "ko": "오디세우스가 잘못된 결정을 해서 그들이 죽었어.",
+   "tip": "decide(동사) → make a decision(결정을 하다)"
+  },
+  {
+   "id": "m1216-04",
+   "lesson": "2026-12-16",
+   "type": "fix",
+   "topic": "on my way to work · this morning",
+   "wrong": "On my way work in this morning, I saw a lot of children.",
+   "answer": "On my way to work this morning, I saw a lot of children.",
+   "accept": [],
+   "distractors": [
+    "On my way work this morning, I saw a lot of children.",
+    "On my way to work in this morning, I saw a lot of children.",
+    "On my way to working this morning, I saw a lot of children."
+   ],
+   "ko": "오늘 아침 출근길에 아이들을 많이 봤어.",
+   "tip": "on my way to work · this morning 앞에 in 없음 (TOP7 #2)"
+  },
+  {
+   "id": "m1216-05",
+   "lesson": "2026-12-16",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "My father-in-law have a running every day.",
+   "answer": "My father-in-law runs every day.",
+   "accept": [
+    "My father-in-law goes running every day."
+   ],
+   "distractors": [
+    "My father-in-law run every day.",
+    "My father-in-law is run every day.",
+    "My father-in-law running every day."
+   ],
+   "ko": "장인어른은 매일 달리기를 하셔.",
+   "tip": "he/she 주어 → runs (TOP7 #4)"
+  },
+  {
+   "id": "m1216-06",
+   "lesson": "2026-12-16",
+   "type": "fix",
+   "topic": "can't think straight",
+   "wrong": "She cannot think.",
+   "answer": "She can't think straight.",
+   "accept": [
+    "She cannot think straight."
+   ],
+   "distractors": [
+    "She can't think straightly.",
+    "She can't thinking straight.",
+    "She can't thinks straight."
+   ],
+   "ko": "그녀는 제대로 생각(판단)을 못 해.",
+   "tip": "can't think straight: 제대로 생각을 못 하다"
+  },
+  {
+   "id": "m1216-07",
+   "lesson": "2026-12-16",
+   "type": "fix",
+   "topic": "comfortable vs convenient",
+   "wrong": "It's comfortable to ask about work.",
+   "answer": "It's more convenient to ask about work.",
+   "accept": [
+    "It's convenient to ask about work."
+   ],
+   "distractors": [
+    "It's more comfortable to ask about work.",
+    "It's more convenience to ask about work.",
+    "It's more convenient ask about work."
+   ],
+   "ko": "(Claude에게) 업무에 대해 물어보는 게 더 편리해.",
+   "tip": "comfortable(몸·마음이 편한) ↔ convenient(편리한)"
+  },
+  {
+   "id": "m1216-08",
+   "lesson": "2026-12-16",
+   "type": "fix",
+   "topic": "take a long time · make a decision",
+   "wrong": "I don't use long time to decision.",
+   "answer": "I don't take a long time to make a decision.",
+   "accept": [
+    "I don't take long to make a decision.",
+    "I do not take a long time to make a decision."
+   ],
+   "distractors": [
+    "I don't take a long time to decision.",
+    "I don't use a long time to make a decision.",
+    "I don't take long time to make a decision."
+   ],
+   "ko": "나는 결정하는 데 오래 걸리지 않아.",
+   "tip": "시간이 걸리다 = take a long time · 결정하다 = make a decision"
+  },
+  {
+   "id": "m1216-09",
+   "lesson": "2026-12-16",
+   "type": "fix",
+   "topic": "경험은 현재완료",
+   "wrong": "I didn't think about this for now.",
+   "answer": "I've never thought about this.",
+   "accept": [
+    "I have never thought about this.",
+    "I've never thought about this before."
+   ],
+   "distractors": [
+    "I've never think about this.",
+    "I'm never thought about this.",
+    "I've never thinking about this."
+   ],
+   "ko": "이건 한 번도 생각해 본 적이 없어.",
+   "tip": "경험은 have never + p.p. (think → thought)"
+  },
+  {
+   "id": "r1217-01",
+   "lesson": "review-2026-12-17",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "My mother-in-law swim every day.",
+   "answer": "My mother-in-law swims every day.",
+   "accept": [],
+   "distractors": [
+    "My mother-in-law is swim every day.",
+    "My mother-in-law swimming every day.",
+    "My mother-in-law does swims every day."
+   ],
+   "ko": "장모님은 매일 수영하셔.",
+   "tip": "he/she 주어 → swims (TOP7 #4)"
+  },
+  {
+   "id": "r1217-02",
+   "lesson": "review-2026-12-17",
+   "type": "fix",
+   "topic": "comfortable vs convenient",
+   "wrong": "This app is very comfortable. I can pay in one second.",
+   "answer": "This app is very convenient. I can pay in one second.",
+   "accept": [],
+   "distractors": [
+    "This app is very convenience. I can pay in one second.",
+    "This app is very conveniently. I can pay in one second.",
+    "This app is very convenient. I can paying in one second."
+   ],
+   "ko": "이 앱은 정말 편리해. 1초 만에 결제할 수 있어.",
+   "tip": "comfortable(몸·마음이 편한) ↔ convenient(편리한)"
+  },
+  {
+   "id": "r1217-03",
+   "lesson": "review-2026-12-17",
+   "type": "fix",
+   "topic": "Long story short (the 없음)",
+   "wrong": "The long story short, the project was approved.",
+   "answer": "Long story short, the project was approved.",
+   "accept": [],
+   "distractors": [
+    "A long story short, the project was approved.",
+    "Long story shortly, the project was approved.",
+    "Long short story, the project was approved."
+   ],
+   "ko": "결론부터 말하자면, 프로젝트가 승인됐어.",
+   "tip": "Long story short 앞에는 the를 붙이지 않음"
+  },
+  {
+   "id": "r1217-04",
+   "lesson": "review-2026-12-17",
+   "type": "fix",
+   "topic": "강조의 do + 동사원형",
+   "wrong": "You did got better.",
+   "answer": "You did get better.",
+   "accept": [
+    "You got better."
+   ],
+   "distractors": [
+    "You did gotten better.",
+    "You did getting better.",
+    "You do got better."
+   ],
+   "ko": "너 정말 좋아졌어.",
+   "tip": "강조의 do/did 뒤에는 동사원형 (get)"
+  },
+  {
+   "id": "r1217-05",
+   "lesson": "review-2026-12-17",
+   "type": "fix",
+   "topic": "for good vs forever",
+   "wrong": "I love you for good.",
+   "answer": "I love you forever.",
+   "accept": [],
+   "distractors": [
+    "I love you in forever.",
+    "I love you at forever.",
+    "I love to you forever."
+   ],
+   "ko": "너를 영원히 사랑해.",
+   "tip": "for good은 끝내는 일에 사용 · 영원한 사랑은 forever"
+  },
+  {
+   "id": "r1217-06",
+   "lesson": "review-2026-12-17",
+   "type": "pattern",
+   "topic": "dilemma is about whether to — ~할지 말지가 고민이다",
+   "sentence": "My dilemma is about {{whether to change}} the schedule.",
+   "accept": [
+    "whether or not to change"
+   ],
+   "ko": "일정을 바꿀지 말지가 고민이야.",
+   "tip": "whether to + 동사원형 (change)"
+  },
+  {
+   "id": "r1217-07",
+   "lesson": "review-2026-12-17",
+   "type": "pattern",
+   "topic": "I'm not sure whether to — ~할지 잘 모르겠어",
+   "sentence": "I'm not sure {{whether to watch}} it again in the theater.",
+   "accept": [
+    "whether or not to watch"
+   ],
+   "ko": "극장에서 그걸 다시 볼지 잘 모르겠어.",
+   "tip": "I'm not sure whether to + 동사원형 (watch)"
+  },
+  {
+   "id": "r1217-08",
+   "lesson": "review-2026-12-17",
+   "type": "pattern",
+   "topic": "I'm not sure whether to — ~할지 잘 모르겠어",
+   "sentence": "I'm not sure {{whether to tell}} my boss or not.",
+   "accept": [],
+   "ko": "상사에게 말할지 말지 잘 모르겠어.",
+   "tip": "whether to ~ or not: or not은 붙여도, 빼도 OK"
+  },
+  {
+   "id": "r1217-09",
+   "lesson": "review-2026-12-17",
+   "type": "pattern",
+   "topic": "I'm not sure whether to — ~할지 잘 모르겠어",
+   "sentence": "I'm not sure {{whether to go}}.",
+   "accept": [
+    "whether or not to go"
+   ],
+   "ko": "갈지 말지 잘 모르겠어.",
+   "tip": "I'm not sure whether to + 동사원형 (go)"
+  },
+  {
+   "id": "r1217-10",
+   "lesson": "review-2026-12-17",
+   "type": "pattern",
+   "topic": "be about to — 막 ~하려는 참이다",
+   "sentence": "The meeting {{is about to}} start.",
+   "accept": [],
+   "ko": "회의가 막 시작하려는 참이야.",
+   "tip": "be about to + 동사원형: 막 ~하려는 참이다"
+  },
+  {
+   "id": "r1217-11",
+   "lesson": "review-2026-12-17",
+   "type": "pattern",
+   "topic": "should have + p.p. — 진작 ~했어야 했다",
+   "sentence": "They {{should have removed}} the locks earlier.",
+   "accept": [
+    "should've removed"
+   ],
+   "ko": "그들은 자물쇠를 진작 철거했어야 했어.",
+   "tip": "should have + p.p.: 했어야 했는데 안 했다 (remove → removed)"
+  },
+  {
+   "id": "r1217-12",
+   "lesson": "review-2026-12-17",
+   "type": "cloze",
+   "topic": "long story short — 결론부터 말하자면",
+   "sentence": "{{Long story short}}, I watched the movie alone, and I loved it.",
+   "accept": [],
+   "ko": "결론부터 말하자면, 혼자 영화를 봤는데 정말 좋았어.",
+   "tip": "Long story short: 긴 이야기를 요약할 때 (앞에 the 없음)"
+  },
+  {
+   "id": "r1217-13",
+   "lesson": "review-2026-12-17",
+   "type": "cloze",
+   "topic": "fine line — 종이 한 장 차이",
+   "sentence": "There's a {{fine line}} between being confident and being arrogant.",
+   "accept": [],
+   "ko": "자신감 있는 것과 거만한 것은 종이 한 장 차이야.",
+   "tip": "a fine line between A and B · arrogant: 거만한"
+  },
+  {
+   "id": "r1217-14",
+   "lesson": "review-2026-12-17",
+   "type": "cloze",
+   "topic": "fine line — 종이 한 장 차이",
+   "sentence": "There's a {{fine line}} between giving advice and interfering.",
+   "accept": [],
+   "ko": "조언과 간섭은 종이 한 장 차이야.",
+   "tip": "이번 주 한 문장 · interfere: 간섭하다"
+  },
+  {
+   "id": "r1217-15",
+   "lesson": "review-2026-12-17",
+   "type": "cloze",
+   "topic": "a quick recap — 짧은 요약",
+   "sentence": "Can you give me a {{quick recap}}?",
+   "accept": [],
+   "ko": "짧게 요약해 줄 수 있어요?",
+   "tip": "a quick recap: 짧은 요약 (비즈니스에서 자주)"
+  },
+  {
+   "id": "r1217-16",
+   "lesson": "review-2026-12-17",
+   "type": "cloze",
+   "topic": "for good — 영원히, 완전히",
+   "sentence": "My friend quit smoking {{for good}}.",
+   "accept": [],
+   "ko": "내 친구는 담배를 완전히 끊었어.",
+   "tip": "for good: 완전히, 영원히 (끝내는 일에 사용)"
+  },
+  {
+   "id": "r1217-17",
+   "lesson": "review-2026-12-17",
+   "type": "cloze",
+   "topic": "can't think straight — 제대로 생각을 못 하다",
+   "sentence": "I {{can't think straight}} when I'm tired.",
+   "accept": [
+    "cannot think straight"
+   ],
+   "ko": "나는 피곤하면 제대로 생각을 못 해.",
+   "tip": "think straight: 제대로(논리적으로) 생각하다"
+  },
+  {
+   "id": "r1217-18",
+   "lesson": "review-2026-12-17",
+   "type": "cloze",
+   "topic": "without her knowledge — 그녀 모르게",
+   "sentence": "They gave her medicine {{without her knowledge}}.",
+   "accept": [
+    "without her knowing"
+   ],
+   "ko": "그들은 그녀 모르게 약을 줬어.",
+   "tip": "without + 소유격 + knowledge: ~ 모르게"
+  },
+  {
+   "id": "r1217-19",
+   "lesson": "review-2026-12-17",
+   "type": "cloze",
+   "topic": "genuinely — 진심으로",
+   "sentence": "Only family members who {{genuinely}} care should decide.",
+   "accept": [
+    "truly",
+    "sincerely"
+   ],
+   "ko": "진심으로 아끼는 가족만 결정해야 해.",
+   "tip": "genuinely: 진심으로 (부사)"
   }
  ]
 }
