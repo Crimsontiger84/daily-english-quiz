@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-17",
+ "syncedAt": "2026-12-18",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -360,6 +360,19 @@
     "comfortable vs convenient",
     "be about to · should have p.p.",
     "can't think straight · for good"
+   ]
+  },
+  {
+   "id": "review-2026-12-18",
+   "title": "AI 복습 학습지 12/18",
+   "kind": "review",
+   "fileId": "11nYWFg2c8PE_UhQlbaGHjn468U_z0XMN",
+   "topics": [
+    "12/16 수업 심화: over lunch · quick recap · walk a fine line",
+    "강조 did + 동사원형",
+    "should have p.p. vs be supposed to",
+    "기사 어휘: express concerns · acquire · honor",
+    "ethics · morale · perspective"
    ]
   }
  ],
@@ -7562,6 +7575,242 @@
    ],
    "ko": "진심으로 아끼는 가족만 결정해야 해.",
    "tip": "genuinely: 진심으로 (부사)"
+  },
+  {
+   "id": "r1218-01",
+   "lesson": "review-2026-12-18",
+   "type": "fix",
+   "topic": "강조의 did + 동사원형",
+   "wrong": "I did finished the report.",
+   "answer": "I did finish the report.",
+   "accept": [
+    "I finished the report."
+   ],
+   "distractors": [
+    "I did finishing the report.",
+    "I did finishes the report.",
+    "I do finished the report."
+   ],
+   "ko": "나 정말 보고서 끝냈어.",
+   "tip": "강조의 do/did 뒤에는 동사원형 (finish)"
+  },
+  {
+   "id": "r1218-02",
+   "lesson": "review-2026-12-18",
+   "type": "fix",
+   "topic": "강조의 did + 동사원형",
+   "wrong": "Your English did got better this year.",
+   "answer": "Your English did get better this year.",
+   "accept": [
+    "Your English got better this year."
+   ],
+   "distractors": [
+    "Your English did gotten better this year.",
+    "Your English did getting better this year.",
+    "Your English did gets better this year."
+   ],
+   "ko": "올해 네 영어 정말 좋아졌어.",
+   "tip": "강조의 did 뒤에는 동사원형 (get)"
+  },
+  {
+   "id": "r1218-03",
+   "lesson": "review-2026-12-18",
+   "type": "fix",
+   "topic": "강조의 did + 동사원형",
+   "wrong": "I did called the client.",
+   "answer": "I did call the client.",
+   "accept": [
+    "I called the client."
+   ],
+   "distractors": [
+    "I did calling the client.",
+    "I did calls the client.",
+    "I did call to the client."
+   ],
+   "ko": "나 고객한테 정말 전화했어.",
+   "tip": "강조의 did 뒤에는 동사원형 (call) · call은 전치사 없이"
+  },
+  {
+   "id": "r1218-04",
+   "lesson": "review-2026-12-18",
+   "type": "pattern",
+   "topic": "should have + p.p. — 진작 ~했어야 했다",
+   "sentence": "I {{should have booked}} the hotel earlier. Now it's so expensive.",
+   "accept": [
+    "should've booked"
+   ],
+   "ko": "호텔을 진작 예약했어야 했는데. 지금은 너무 비싸.",
+   "tip": "should have + p.p.: 후회 (book → booked)"
+  },
+  {
+   "id": "r1218-05",
+   "lesson": "review-2026-12-18",
+   "type": "pattern",
+   "topic": "was supposed to — ~하기로 되어 있었다",
+   "sentence": "The vendor {{was supposed to}} send the file yesterday.",
+   "accept": [],
+   "ko": "업체가 어제 파일을 보내기로 되어 있었어.",
+   "tip": "was supposed to: 하기로 했지만 보통 안 일어남"
+  },
+  {
+   "id": "r1218-06",
+   "lesson": "review-2026-12-18",
+   "type": "pattern",
+   "topic": "over + 식사 — ~하면서",
+   "sentence": "Let's talk about it {{over}} coffee this afternoon.",
+   "accept": [],
+   "ko": "오늘 오후에 커피 마시면서 얘기해요.",
+   "tip": "over lunch/coffee: ~을 먹으면서(마시면서)"
+  },
+  {
+   "id": "r1218-07",
+   "lesson": "review-2026-12-18",
+   "type": "pattern",
+   "topic": "expectations for — ~에 대한 기대",
+   "sentence": "We have high expectations {{for}} the new simulator in Japan.",
+   "accept": [],
+   "ko": "일본에서 신형 시뮬레이터에 기대가 커.",
+   "tip": "expectations of + 사람 / for + 일"
+  },
+  {
+   "id": "r1218-08",
+   "lesson": "review-2026-12-18",
+   "type": "pattern",
+   "topic": "3인칭 doesn't + 동사원형",
+   "sentence": "My wife {{doesn't take}} a long time to choose a restaurant.",
+   "accept": [
+    "does not take"
+   ],
+   "ko": "아내는 식당 고르는 데 오래 안 걸려.",
+   "tip": "3인칭 주어 → doesn't + 동사원형 (TOP7 #4)"
+  },
+  {
+   "id": "r1218-09",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "interfere — 간섭하다",
+   "sentence": "I try not to {{interfere}} when my daughter does her homework.",
+   "accept": [],
+   "ko": "딸이 숙제할 때 간섭하지 않으려고 해.",
+   "tip": "interfere with/in: ~에 간섭하다"
+  },
+  {
+   "id": "r1218-10",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "a quick recap — 짧은 요약",
+   "sentence": "Let me give you a {{quick recap}} of last week's meeting.",
+   "accept": [],
+   "ko": "지난주 회의를 짧게 요약해 드릴게요.",
+   "tip": "a quick recap of ~: ~의 짧은 요약"
+  },
+  {
+   "id": "r1218-11",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "walk a fine line — 아슬아슬한 줄타기를 하다",
+   "sentence": "As a PM, I {{walk a fine line}} between the client and my team.",
+   "accept": [],
+   "ko": "PM으로서 고객과 팀 사이에서 아슬아슬한 줄타기를 해.",
+   "tip": "walk a fine line between A and B"
+  },
+  {
+   "id": "r1218-12",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "arrogant — 거만한",
+   "sentence": "He's very smart, but he's a little {{arrogant}}.",
+   "accept": [],
+   "ko": "그는 아주 똑똑하지만 좀 거만해.",
+   "tip": "arrogant(거만한) ↔ humble(겸손한)"
+  },
+  {
+   "id": "r1218-13",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "express concerns — 우려를 표하다",
+   "sentence": "Our Japanese partner {{expressed concerns}} about the delivery date.",
+   "accept": [],
+   "ko": "일본 파트너가 납기에 대해 우려를 표했어.",
+   "tip": "express concerns about ~"
+  },
+  {
+   "id": "r1218-14",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "acquire — 인수하다",
+   "sentence": "A big company {{acquired}} our competitor last year.",
+   "accept": [],
+   "ko": "대기업이 작년에 우리 경쟁사를 인수했어.",
+   "tip": "acquire: (회사를) 인수하다"
+  },
+  {
+   "id": "r1218-15",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "accumulate — 쌓이다",
+   "sentence": "Emails {{accumulated}} while I was on vacation.",
+   "accept": [
+    "piled up"
+   ],
+   "ko": "휴가 동안 이메일이 쌓였어.",
+   "tip": "accumulate: 쌓이다, 축적되다"
+  },
+  {
+   "id": "r1218-16",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "for as long as I can remember — 내가 기억하는 한",
+   "sentence": "{{For as long as I can remember}}, my father has played golf every Sunday.",
+   "accept": [
+    "As long as I can remember"
+   ],
+   "ko": "내가 기억하는 한 아버지는 매주 일요일 골프를 치셨어.",
+   "tip": "현재완료와 함께: 아주 오래전부터"
+  },
+  {
+   "id": "r1218-17",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "honor — 존중하다",
+   "sentence": "We decided to {{honor}} my mother's wishes.",
+   "accept": [
+    "respect"
+   ],
+   "ko": "어머니의 뜻을 존중하기로 했어.",
+   "tip": "honor someone's wishes: ~의 뜻을 존중하다"
+  },
+  {
+   "id": "r1218-18",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "ethics — 윤리",
+   "sentence": "AI {{ethics}} is a hot topic these days.",
+   "accept": [],
+   "ko": "요즘 AI 윤리가 화제야.",
+   "tip": "ethics(윤리) ↔ ethnic(민족의)"
+  },
+  {
+   "id": "r1218-19",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "morale — 사기",
+   "sentence": "Team {{morale}} is low because of the year-end deadline.",
+   "accept": [],
+   "ko": "연말 마감 때문에 팀 사기가 낮아.",
+   "tip": "moRALE(사기) ↔ MOral(도덕적)"
+  },
+  {
+   "id": "r1218-20",
+   "lesson": "review-2026-12-18",
+   "type": "cloze",
+   "topic": "from my perspective — 내 관점에서는",
+   "sentence": "{{From my perspective}}, the schedule is too tight.",
+   "accept": [
+    "In my opinion"
+   ],
+   "ko": "내 관점에서는 일정이 너무 빠듯해.",
+   "tip": "perspective: 관점, 시각"
   }
  ]
 }
