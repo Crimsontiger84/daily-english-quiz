@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-18",
+ "syncedAt": "2026-12-22",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -373,6 +373,29 @@
     "should have p.p. vs be supposed to",
     "기사 어휘: express concerns · acquire · honor",
     "ethics · morale · perspective"
+   ]
+  },
+  {
+   "id": "review-2026-12-21",
+   "title": "AI 복습 학습지 12/21",
+   "kind": "review",
+   "fileId": "19GqVpl8zsUWITM3UoUs9wHqMvluzu54g",
+   "topics": [
+    "2주 전 복습: 12/9 (kept -ing · get used to · used to be · looking back)",
+    "12/16 패턴 새 문장: long story (short) · fine line · whether to",
+    "take a long time · on my way to work · convenient",
+    "3인칭 -s (TOP7 #4)"
+   ]
+  },
+  {
+   "id": "review-2026-12-22",
+   "title": "AI 복습 학습지 12/22",
+   "kind": "review",
+   "fileId": "1ShqhTp4sHML8CRtGeqCXUIB2I35Q3L8-",
+   "topics": [
+    "3인칭 -s (TOP7 #4)",
+    "4주 전 복습: 11/25 (there is · prefer A to B · stressed out · go bankrupt · hesitant about)",
+    "4주 전 복습: 11/27 (there is no / isn't much / was · make up my mind · cut down on · by coincidence)"
    ]
   }
  ],
@@ -3652,7 +3675,7 @@
   },
   {
    "id": "r1130-07",
-   "lesson": "review-2026-11-30",
+   "lesson": "review-2026-12-22",
    "type": "pattern",
    "topic": "be stressed out",
    "sentence": "When I'm {{stressed out}}, I go for a walk.",
@@ -4539,7 +4562,7 @@
   },
   {
    "id": "r1202-03",
-   "lesson": "review-2026-12-02",
+   "lesson": "review-2026-12-22",
    "type": "fix",
    "topic": "3인칭 -s",
    "wrong": "She go to English academy.",
@@ -6578,7 +6601,7 @@
   },
   {
    "id": "r1210-09",
-   "lesson": "review-2026-12-10",
+   "lesson": "review-2026-12-21",
    "type": "cloze",
    "topic": "Looking back — 돌이켜 보면",
    "sentence": "{{Looking back}}, going to New Zealand was one of the best decisions I've ever made.",
@@ -7240,7 +7263,7 @@
   },
   {
    "id": "r1216-03",
-   "lesson": "review-2026-12-16",
+   "lesson": "review-2026-12-21",
    "type": "fix",
    "topic": "get used to",
    "wrong": "I can't be used to this cold weather.",
@@ -8391,6 +8414,515 @@
    ],
    "ko": "내 관점에서는 일정이 너무 빠듯해.",
    "tip": "perspective: 관점, 시각",
+   "level": 1
+  },
+  {
+   "id": "r1221-01",
+   "lesson": "review-2026-12-21",
+   "type": "fix",
+   "topic": "kept -ing · drunk vs hangover",
+   "wrong": "They keep drinking, and in the end, they were all hangover.",
+   "answer": "They kept drinking, and in the end, they were all drunk.",
+   "accept": [],
+   "distractors": [
+    "They kept to drink, and in the end, they were all drunk.",
+    "They kept drink, and in the end, they were all drunk.",
+    "They kept drinking, and in the end, they were all hangover."
+   ],
+   "ko": "그들은 계속 마셨고, 결국 모두 취했어.",
+   "tip": "keep + -ing, 지난 일은 kept (TOP7 #3) · hangover는 다음 날 숙취, 그날 밤은 drunk",
+   "level": 1
+  },
+  {
+   "id": "r1221-02",
+   "lesson": "review-2026-12-21",
+   "type": "fix",
+   "topic": "take a long time to",
+   "wrong": "My daughter uses long time to choose a snack.",
+   "answer": "My daughter takes a long time to choose a snack.",
+   "accept": [
+    "My daughter takes a long time choosing a snack."
+   ],
+   "distractors": [
+    "My daughter take a long time to choose a snack.",
+    "My daughter uses a long time to choose a snack.",
+    "My daughter takes a long time to choosing a snack."
+   ],
+   "ko": "딸은 간식 고르는 데 오래 걸려.",
+   "tip": "시간이 걸리다 = take a long time to + 동사원형 (use ✕)",
+   "level": 1
+  },
+  {
+   "id": "r1221-03",
+   "lesson": "review-2026-12-21",
+   "type": "fix",
+   "topic": "on my way to work · this morning",
+   "wrong": "On my way work in this morning, I listened to this review.",
+   "answer": "On my way to work this morning, I listened to this review.",
+   "accept": [],
+   "distractors": [
+    "On my way work this morning, I listened to this review.",
+    "On my way to work in this morning, I listened to this review.",
+    "On my way to work this morning, I listened this review."
+   ],
+   "ko": "오늘 아침 출근길에 이 복습을 들었어.",
+   "tip": "on my way to work · this morning 앞에 in 없음 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1221-04",
+   "lesson": "review-2026-12-21",
+   "type": "fix",
+   "topic": "comfortable vs convenient",
+   "wrong": "It's comfortable to book the hotel online.",
+   "answer": "It's convenient to book the hotel online.",
+   "accept": [],
+   "distractors": [
+    "It's convenience to book the hotel online.",
+    "It's conveniently to book the hotel online.",
+    "It's convenient book the hotel online."
+   ],
+   "ko": "호텔은 온라인으로 예약하는 게 편리해.",
+   "tip": "comfortable(몸·마음이 편한) ↔ convenient(편리한)",
+   "level": 1
+  },
+  {
+   "id": "r1221-05",
+   "lesson": "review-2026-12-21",
+   "type": "pattern",
+   "topic": "3인칭 -s",
+   "sentence": "My mother-in-law {{swims}} every morning.",
+   "accept": [],
+   "ko": "장모님은 매일 아침 수영하셔.",
+   "tip": "he/she 주어 → swims (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1221-06",
+   "lesson": "review-2026-12-21",
+   "type": "pattern",
+   "topic": "see + 사람 + -ing",
+   "sentence": "When I saw my daughter {{having}} fun with her friend, it made me happy as well.",
+   "accept": [
+    "have"
+   ],
+   "ko": "딸이 친구랑 신나게 노는 걸 보니 나도 행복했어.",
+   "tip": "see + 사람 + -ing: ~가 …하고 있는 걸 보다",
+   "level": 1
+  },
+  {
+   "id": "r1221-07",
+   "lesson": "review-2026-12-21",
+   "type": "pattern",
+   "topic": "There used to be — (예전엔) ~이 있었다",
+   "sentence": "{{There used to be}} a small mountain near my house when I was a kid.",
+   "accept": [],
+   "ko": "어릴 때 우리 집 근처에 작은 산이 있었어. (지금은 없음)",
+   "tip": "There used to be: 예전에는 있었지만 지금은 없음",
+   "level": 1
+  },
+  {
+   "id": "r1221-08",
+   "lesson": "review-2026-12-21",
+   "type": "pattern",
+   "topic": "I'm not sure whether to — ~할지 잘 모르겠어",
+   "sentence": "I'm not sure {{whether to buy}} a new driver this year.",
+   "accept": [
+    "whether or not to buy"
+   ],
+   "ko": "올해 새 드라이버를 살지 말지 모르겠어.",
+   "tip": "I'm not sure whether to + 동사원형 (buy)",
+   "level": 1
+  },
+  {
+   "id": "r1221-09",
+   "lesson": "review-2026-12-21",
+   "type": "pattern",
+   "topic": "I'm not sure whether to — ~할지 잘 모르겠어",
+   "sentence": "I'm not sure {{whether to call}} him.",
+   "accept": [
+    "whether or not to call"
+   ],
+   "ko": "그에게 전화할지 말지 모르겠어.",
+   "tip": "whether to + 동사원형 · call은 전치사 없이",
+   "level": 1
+  },
+  {
+   "id": "r1221-10",
+   "lesson": "review-2026-12-21",
+   "type": "pattern",
+   "topic": "dilemma is about whether to — ~할지 말지가 고민이다",
+   "sentence": "Our dilemma is about {{whether to fly}} in the morning or at night.",
+   "accept": [],
+   "ko": "아침 비행기를 탈지 밤 비행기를 탈지가 고민이야.",
+   "tip": "whether to + 동사원형 (fly) + A or B",
+   "level": 1
+  },
+  {
+   "id": "r1221-11",
+   "lesson": "review-2026-12-21",
+   "type": "cloze",
+   "topic": "It's a long story — 얘기가 길어",
+   "sentence": "Why did I start playing golf? It's {{a long story}}.",
+   "accept": [],
+   "ko": "내가 왜 골프를 시작했냐고? 얘기가 길어.",
+   "tip": "It's a long story: 지금 다 말하긴 어려울 때",
+   "level": 1
+  },
+  {
+   "id": "r1221-12",
+   "lesson": "review-2026-12-21",
+   "type": "cloze",
+   "topic": "long story short — 결론부터 말하자면",
+   "sentence": "{{Long story short}}, the client signed the contract.",
+   "accept": [
+    "To make a long story short"
+   ],
+   "ko": "결론부터 말하자면, 고객이 계약서에 서명했어.",
+   "tip": "Long story short: 결론만 말할 때 (앞에 the 없음)",
+   "level": 1
+  },
+  {
+   "id": "r1221-13",
+   "lesson": "review-2026-12-21",
+   "type": "cloze",
+   "topic": "fine line — 종이 한 장 차이",
+   "sentence": "There's a {{fine line}} between being careful and being too slow.",
+   "accept": [],
+   "ko": "신중한 것과 너무 느린 것은 종이 한 장 차이야.",
+   "tip": "a fine line between A and B",
+   "level": 1
+  },
+  {
+   "id": "r1221-14",
+   "lesson": "review-2026-12-21",
+   "type": "cloze",
+   "topic": "come a long way — 많이 발전하다",
+   "sentence": "Looking back, I've {{come a long way}} with my English this year.",
+   "accept": [],
+   "ko": "돌이켜 보면, 올해 내 영어가 많이 늘었어.",
+   "tip": "이번 주 한 문장 · come a long way: 크게 발전하다",
+   "level": 1
+  },
+  {
+   "id": "r1221-15",
+   "lesson": "review-2026-12-21",
+   "type": "cloze",
+   "topic": "in advance — 미리",
+   "sentence": "Merry Christmas {{in advance}}, Aartie!",
+   "accept": [],
+   "ko": "미리 메리 크리스마스, Aartie!",
+   "tip": "in advance: 미리, 앞서",
+   "level": 2
+  },
+  {
+   "id": "r1222-01",
+   "lesson": "review-2026-12-22",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "My coworker live in Incheon, so he take the subway for an hour.",
+   "answer": "My coworker lives in Incheon, so he takes the subway for an hour.",
+   "accept": [],
+   "distractors": [
+    "My coworker lives in Incheon, so he take the subway for an hour.",
+    "My coworker live in Incheon, so he takes the subway for an hour.",
+    "My coworker is live in Incheon, so he takes the subway for an hour."
+   ],
+   "ko": "동료가 인천에 살아서 지하철을 한 시간 타.",
+   "tip": "한 사람 주어 → lives, takes 둘 다 -s (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1222-02",
+   "lesson": "review-2026-12-22",
+   "type": "fix",
+   "topic": "3인칭 doesn't + 동사원형",
+   "wrong": "Our new simulator don't need much space.",
+   "answer": "Our new simulator doesn't need much space.",
+   "accept": [
+    "Our new simulator does not need much space."
+   ],
+   "distractors": [
+    "Our new simulator doesn't needs much space.",
+    "Our new simulator isn't need much space.",
+    "Our new simulator doesn't need many space."
+   ],
+   "ko": "우리 신형 시뮬레이터는 공간이 많이 필요하지 않아.",
+   "tip": "한 가지 주어 → doesn't + 동사원형 (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1222-03",
+   "lesson": "review-2026-12-22",
+   "type": "fix",
+   "topic": "be stressed out",
+   "wrong": "When I receive stress, I go to the driving range.",
+   "answer": "When I'm stressed out, I go to the driving range.",
+   "accept": [
+    "When I'm stressed, I go to the driving range.",
+    "When I get stressed out, I go to the driving range."
+   ],
+   "distractors": [
+    "When I'm stress out, I go to the driving range.",
+    "When I stressed out, I go to the driving range.",
+    "When I'm stressful, I go to the driving range."
+   ],
+   "ko": "스트레스받으면 나는 골프 연습장에 가.",
+   "tip": "receive stress ✕ → be stressed out",
+   "level": 1
+  },
+  {
+   "id": "r1222-04",
+   "lesson": "review-2026-12-22",
+   "type": "fix",
+   "topic": "There is no + 명사",
+   "wrong": "There is not meeting room available this afternoon.",
+   "answer": "There is no meeting room available this afternoon.",
+   "accept": [
+    "There isn't a meeting room available this afternoon.",
+    "There are no meeting rooms available this afternoon."
+   ],
+   "distractors": [
+    "There isn't meeting room available this afternoon.",
+    "There are no meeting room available this afternoon.",
+    "There is none meeting room available this afternoon."
+   ],
+   "ko": "오늘 오후에는 쓸 수 있는 회의실이 없어.",
+   "tip": "not + 명사 ✕ → There is no + 명사",
+   "level": 1
+  },
+  {
+   "id": "r1222-05",
+   "lesson": "review-2026-12-22",
+   "type": "fix",
+   "topic": "There was (과거)",
+   "wrong": "There is a big year-end party at the office last Friday.",
+   "answer": "There was a big year-end party at the office last Friday.",
+   "accept": [],
+   "distractors": [
+    "There were a big year-end party at the office last Friday.",
+    "There has been a big year-end party at the office last Friday.",
+    "There was a big year-end party at the office in last Friday."
+   ],
+   "ko": "지난 금요일에 사무실에서 큰 송년회가 있었어.",
+   "tip": "last Friday는 과거 → there was (TOP7 #3)",
+   "level": 1
+  },
+  {
+   "id": "r1222-06",
+   "lesson": "review-2026-12-22",
+   "type": "fix",
+   "topic": "There is — ~이 있다",
+   "wrong": "A good noodle shop is my around office.",
+   "answer": "There is a good noodle shop near my office.",
+   "accept": [
+    "There's a good noodle shop near my office.",
+    "There is a good noodle shop around my office."
+   ],
+   "distractors": [
+    "There are a good noodle shop near my office.",
+    "There has a good noodle shop near my office.",
+    "There is a good noodle shop near of my office."
+   ],
+   "ko": "회사 근처에 맛있는 국숫집이 있어.",
+   "tip": "\"~이 있다\" = there is · near my office",
+   "level": 1
+  },
+  {
+   "id": "r1222-07",
+   "lesson": "review-2026-12-22",
+   "type": "fix",
+   "topic": "prefer A to B",
+   "wrong": "I like short meetings than long reports.",
+   "answer": "I prefer short meetings to long reports.",
+   "accept": [
+    "I like short meetings more than long reports.",
+    "I like short meetings better than long reports."
+   ],
+   "distractors": [
+    "I prefer short meetings than long reports.",
+    "I'm prefer short meetings to long reports.",
+    "I prefer short meetings from long reports."
+   ],
+   "ko": "나는 긴 보고서보다 짧은 회의가 더 좋아.",
+   "tip": "prefer A to B (than ✕)",
+   "level": 1
+  },
+  {
+   "id": "r1222-08",
+   "lesson": "review-2026-12-22",
+   "type": "fix",
+   "topic": "make up my mind",
+   "wrong": "I still can't decide to make up my mind about which hotel to book.",
+   "answer": "I still can't make up my mind about which hotel to book.",
+   "accept": [
+    "I still can't decide which hotel to book."
+   ],
+   "distractors": [
+    "I still can't make up mind about which hotel to book.",
+    "I still can't making up my mind about which hotel to book.",
+    "I still can't make up my mind about which hotel to booking."
+   ],
+   "ko": "어느 호텔을 예약할지 아직도 결정을 못 하겠어.",
+   "tip": "make up my mind = decide (둘을 겹쳐 쓰지 않기)",
+   "level": 1
+  },
+  {
+   "id": "r1222-09",
+   "lesson": "review-2026-12-22",
+   "type": "fix",
+   "topic": "go bankrupt — 파산하다",
+   "wrong": "Our old supplier was failed during the pandemic.",
+   "answer": "Our old supplier went bankrupt during the pandemic.",
+   "accept": [
+    "Our old supplier failed during the pandemic.",
+    "Our old supplier went out of business during the pandemic."
+   ],
+   "distractors": [
+    "Our old supplier went to bankrupt during the pandemic.",
+    "Our old supplier went bankruptcy during the pandemic.",
+    "Our old supplier went bankrupt while the pandemic."
+   ],
+   "ko": "예전 공급업체가 팬데믹 때 파산했어.",
+   "tip": "go bankrupt: 파산하다 (go + 형용사) · during + 명사",
+   "level": 1
+  },
+  {
+   "id": "r1222-10",
+   "lesson": "review-2026-12-22",
+   "type": "fix",
+   "topic": "cut down on — ~을 줄이다",
+   "wrong": "During the trip, I'm going to change drinking a lot.",
+   "answer": "During the trip, I'm going to cut down on drinking.",
+   "accept": [
+    "During the trip, I'm going to cut back on drinking."
+   ],
+   "distractors": [
+    "During the trip, I'm going to cut down on to drink.",
+    "During the trip, I'm going to cut down at drinking.",
+    "While the trip, I'm going to cut down on drinking."
+   ],
+   "ko": "여행 동안 술을 줄일 거야.",
+   "tip": "cut down on + 명사/-ing: ~을 줄이다",
+   "level": 1
+  },
+  {
+   "id": "r1222-11",
+   "lesson": "review-2026-12-22",
+   "type": "pattern",
+   "topic": "3인칭 -s",
+   "sentence": "My wife {{works}} from home on Fridays.",
+   "accept": [],
+   "ko": "아내는 금요일마다 재택근무를 해.",
+   "tip": "한 사람 주어 → works (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1222-12",
+   "lesson": "review-2026-12-22",
+   "type": "pattern",
+   "topic": "3인칭 has",
+   "sentence": "My boss {{has}} a lot of meetings before the holidays.",
+   "accept": [],
+   "ko": "상사는 연휴 전에 회의가 많아.",
+   "tip": "have → has (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1222-13",
+   "lesson": "review-2026-12-22",
+   "type": "pattern",
+   "topic": "3인칭 doesn't + 동사원형",
+   "sentence": "My mother {{doesn't eat}} spicy food.",
+   "accept": [
+    "does not eat"
+   ],
+   "ko": "어머니는 매운 음식을 안 드셔.",
+   "tip": "doesn't 뒤에는 동사원형 (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1222-14",
+   "lesson": "review-2026-12-22",
+   "type": "pattern",
+   "topic": "3인칭 doesn't + 동사원형",
+   "sentence": "My wife {{doesn't like}} coffee.",
+   "accept": [
+    "does not like"
+   ],
+   "ko": "아내는 커피를 안 좋아해.",
+   "tip": "don't가 아니라 doesn't + 동사원형 (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1222-15",
+   "lesson": "review-2026-12-22",
+   "type": "pattern",
+   "topic": "3인칭 -s",
+   "sentence": "My daughter {{counts}} the days until our trip, and honestly, so do I.",
+   "accept": [],
+   "ko": "딸이 여행 날만 손꼽아 기다리는데, 솔직히 나도 그래.",
+   "tip": "count the days: 손꼽아 기다리다 · 3인칭 -s (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1222-16",
+   "lesson": "review-2026-12-22",
+   "type": "pattern",
+   "topic": "There isn't much — ~이 많지 않다",
+   "sentence": "There {{isn't much}} snow in Seoul this year.",
+   "accept": [
+    "is not much"
+   ],
+   "ko": "올해 서울에는 눈이 많이 없어.",
+   "tip": "셀 수 없는 명사(snow) → isn't much",
+   "level": 1
+  },
+  {
+   "id": "r1222-17",
+   "lesson": "review-2026-12-22",
+   "type": "pattern",
+   "topic": "It's been ~ since — ~한 지 …됐다",
+   "sentence": "It's been ten years {{since}} I started using this golf club.",
+   "accept": [],
+   "ko": "이 골프채를 쓰기 시작한 지 10년 됐어.",
+   "tip": "It's been + 기간 + since + 과거시제 (TOP7 #6)",
+   "level": 1
+  },
+  {
+   "id": "r1222-18",
+   "lesson": "review-2026-12-22",
+   "type": "pattern",
+   "topic": "try -ing — ~해 보다",
+   "sentence": "One day, I want to try {{playing}} golf in Scotland with my daughter.",
+   "accept": [],
+   "ko": "언젠가 딸이랑 스코틀랜드에서 골프 쳐 보고 싶어.",
+   "tip": "try + -ing: (경험 삼아) ~해 보다",
+   "level": 2
+  },
+  {
+   "id": "r1222-19",
+   "lesson": "review-2026-12-22",
+   "type": "cloze",
+   "topic": "be hesitant about — ~을 망설이다",
+   "sentence": "I was {{hesitant about}} joining the new project, but I'm glad I did.",
+   "accept": [],
+   "ko": "새 프로젝트에 합류하는 게 망설여졌지만, 하길 잘했어.",
+   "tip": "be hesitant about + -ing: ~하는 것을 망설이다",
+   "level": 1
+  },
+  {
+   "id": "r1222-20",
+   "lesson": "review-2026-12-22",
+   "type": "cloze",
+   "topic": "by coincidence — 우연히",
+   "sentence": "{{By coincidence}}, I met my old boss at the airport.",
+   "accept": [
+    "By chance",
+    "Coincidentally"
+   ],
+   "ko": "우연히 공항에서 예전 상사를 만났어.",
+   "tip": "by coincidence = by chance: 우연히",
    "level": 1
   }
  ]
