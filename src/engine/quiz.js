@@ -55,6 +55,11 @@ function shiftDate(dateKey, days) {
 // "review-2026-12-08" / "2026-12-02" → "2026-12-08" / "2026-12-02"
 export const lessonDate = (lessonId) => lessonId.slice(-10);
 
+// 중요도(2026-12-21 사용자 요청: 수업 메인과 내 실수 위주로).
+// 1 = 메인(오늘의 표현·문법·수업 중 교정·내 실수) → 주로 출제 / 2 = 보조(기사 Useful Expression 등) → 1이 모자랄 때만
+// 3 = 참고용(기사 단어·More Words·지나가듯 나온 단어) → 출제·복습 안 함. level이 없는 예전 문항은 실수=1, 나머지=2로 본다.
+export const levelOf = (it) => it.level ?? (it.type === "fix" ? 1 : 2);
+
 // 그 주 월요일(YYYY-MM-DD)
 export function weekStart(dateKey) {
   const d = new Date(`${dateKey}T12:00:00`);
@@ -114,7 +119,9 @@ export function buildDailySet(date, study, { recentIds = [], seenIds = [], dueKe
 
   // ① 복습: 오래 기다린 것부터, 지금 데이터에 남아 있는 것만, 하루 최대 3개
   const excluded = new Set(exclude);
-  const chosen = dueKeys.filter((k) => k.startsWith("item:") && byId.has(idOf(k)) && !excluded.has(idOf(k))).slice(0, MAX_REVIEW);
+  const chosen = dueKeys
+    .filter((k) => k.startsWith("item:") && byId.has(idOf(k)) && !excluded.has(idOf(k)) && levelOf(byId.get(idOf(k))) <= 2)
+    .slice(0, MAX_REVIEW);
   const reviewIds = new Set(chosen.map(idOf));
   const blocked = new Set([...recentIds, ...scheduled.map(idOf), ...exclude]); // 최근에 냈거나 복습 대기 중인 것은 새 문항으로 안 낸다
   const seen = new Set(seenIds);
@@ -134,24 +141,30 @@ export function buildDailySet(date, study, { recentIds = [], seenIds = [], dueKe
   };
   for (const id of reviewIds) take(byId.get(id), true);
 
-  const fresh = study.items.filter((it) => inWindow(it) && !blocked.has(it.id) && !reviewIds.has(it.id));
+  const fresh = study.items.filter((it) => inWindow(it) && !blocked.has(it.id) && !reviewIds.has(it.id) && levelOf(it) <= 2);
   const isFocus = (it) => focus && it.lesson === focus.id;
-  const focused = shuffle(fresh.filter(isFocus), rnd);
-  const unseen = shuffle(fresh.filter((it) => !isFocus(it) && !seen.has(it.id)), rnd); // 최근 한 달 중 무작위
-  const again = shuffle(fresh.filter((it) => !isFocus(it) && seen.has(it.id)), rnd);
-  const fallback = shuffle(study.items.filter((it) => !reviewIds.has(it.id) && !excluded.has(it.id) && usableLesson(lessons.get(it.lesson), date)), rnd); // 자료가 너무 적을 때만
+  const main = (list) => list.filter((it) => levelOf(it) === 1);
+  const support = (list) => list.filter((it) => levelOf(it) === 2);
+  // 같은 목록 안에서는 메인(1)을 먼저, 보조(2)는 뒤에
+  const byLevel = (list) => [...main(list), ...support(list)];
+  const focused = byLevel(shuffle(fresh.filter(isFocus), rnd));
+  const others = shuffle(fresh.filter((it) => !isFocus(it)), rnd);
+  const unseen = main(others.filter((it) => !seen.has(it.id))); // 최근 한 달 메인 중 무작위
+  const again = main(others.filter((it) => seen.has(it.id)));
+  const supportPool = byLevel([...support(others.filter((it) => !seen.has(it.id))), ...support(others.filter((it) => seen.has(it.id)))]);
+  const fallback = byLevel(shuffle(study.items.filter((it) => !reviewIds.has(it.id) && !excluded.has(it.id) && levelOf(it) <= 2 && usableLesson(lessons.get(it.lesson), date)), rnd)); // 자료가 너무 적을 때만
 
-  // ② 전날 학습지: 유형별 정원의 절반(올림)까지
+  // ② 전날 학습지: 유형별 정원의 절반(올림)까지, 메인 문항만
   const share = (type) => Math.ceil(QUOTA[type] * FOCUS_SHARE);
   for (const type of ORDER) {
-    for (const it of focused) {
+    for (const it of main(focused)) {
       if (picked[type].length >= share(type)) break;
       if (it.type === type) take(it, false);
     }
   }
-  // ③ 나머지: 안 본 최근 자료 무작위 → 본 자료 → 전날 학습지 → 그 밖의 자료
+  // ③ 나머지: 메인(안 본 최근 자료 무작위 → 본 자료 → 전날 학습지) → 보조 → 그 밖의 자료
   const fill = (type, quota) => {
-    for (const list of [unseen, again, focused, fallback]) {
+    for (const list of [unseen, again, main(focused), supportPool, support(focused), fallback]) {
       for (const it of list) {
         if (picked[type].length >= quota) return;
         if (it.type === type) take(it, false);
