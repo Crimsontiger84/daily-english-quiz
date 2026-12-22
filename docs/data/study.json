@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-22",
+ "syncedAt": "2026-12-23",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -396,6 +396,31 @@
     "3인칭 -s (TOP7 #4)",
     "4주 전 복습: 11/25 (there is · prefer A to B · stressed out · go bankrupt · hesitant about)",
     "4주 전 복습: 11/27 (there is no / isn't much / was · make up my mind · cut down on · by coincidence)"
+   ]
+  },
+  {
+   "id": "2026-12-22",
+   "title": "Aartie 수업 12/22 (#19)",
+   "kind": "class",
+   "fileId": "17lWEHfCf8jvzJzJtW61cP2991UgQ3CLc",
+   "topics": [
+    "talk it out · get over · move on",
+    "few vs a few",
+    "while + -ing",
+    "would you rather + 동사원형",
+    "116년 된 크리스마스트리 기사 어휘"
+   ]
+  },
+  {
+   "id": "review-2026-12-23",
+   "title": "AI 복습 학습지 12/23",
+   "kind": "review",
+   "fileId": "1Z5RPRJ1HDH_36TuC5vbpIs5txU_uCwZ5",
+   "topics": [
+    "12/22 수업 복습: talk it out · get over · move on",
+    "few vs a few",
+    "pay off의 주어 · 3인칭 -s (TOP7 #4) · years old",
+    "기사 어휘: value for money · be handed down"
    ]
   }
  ],
@@ -8924,6 +8949,628 @@
    "ko": "우연히 공항에서 예전 상사를 만났어.",
    "tip": "by coincidence = by chance: 우연히",
    "level": 1
+  },
+  {
+   "id": "c1222-01",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "talk it out — 대화로 풀다",
+   "sentence": "After a big argument, we decided to sit down and {{talk it out}}.",
+   "accept": [],
+   "ko": "크게 다툰 뒤 우리는 앉아서 대화로 풀기로 했어.",
+   "tip": "talk it out: 대화로 문제를 풀다",
+   "level": 1
+  },
+  {
+   "id": "c1222-02",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "get over — (상처를) 극복하다",
+   "sentence": "It took me months to {{get over}} my breakup.",
+   "accept": [],
+   "ko": "이별을 극복하는 데 몇 달이 걸렸어.",
+   "tip": "get over + 목적어: 감정적인 상처를 극복하다",
+   "level": 1
+  },
+  {
+   "id": "c1222-03",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "move on — 다음 단계로 나아가다",
+   "sentence": "You made a mistake, but don't let it define you. It's time to {{move on}}.",
+   "accept": [],
+   "ko": "실수했지만 거기에 얽매이지 마. 이제 앞으로 나아갈 때야.",
+   "tip": "move on: 다음 단계로 나아가다 (목적어가 바로 오지 않음)",
+   "level": 1
+  },
+  {
+   "id": "c1222-04",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "talk it out — 대화로 풀다",
+   "sentence": "Instead of ignoring the problem, we should {{talk it out}}.",
+   "accept": [],
+   "ko": "문제를 외면하지 말고 대화로 풀어야 해.",
+   "tip": "talk it out: 대화로 문제를 풀다 (it은 가운데)",
+   "level": 1
+  },
+  {
+   "id": "c1222-05",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "move on — 다음 단계로 나아가다",
+   "sentence": "She lost her job, but she's ready to {{move on}} and find a new opportunity.",
+   "accept": [],
+   "ko": "그녀는 직장을 잃었지만, 털고 나아가 새 기회를 찾을 준비가 됐어.",
+   "tip": "move on 뒤에는 목적어가 바로 오지 않음",
+   "level": 1
+  },
+  {
+   "id": "c1222-06",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "get over — (상처를) 극복하다",
+   "sentence": "It's hard to {{get over}} a painful experience.",
+   "accept": [],
+   "ko": "아픈 경험을 극복하는 건 어려워.",
+   "tip": "get over + 목적어 (move on은 목적어가 바로 오지 않음)",
+   "level": 1
+  },
+  {
+   "id": "c1222-07",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "talk it out — 대화로 풀다",
+   "sentence": "We have different opinions, but we can {{talk it out}} and find a solution.",
+   "accept": [],
+   "ko": "우리는 의견이 다르지만, 대화로 풀어서 해결책을 찾을 수 있어.",
+   "tip": "talk it out: 대화로 문제를 풀다",
+   "level": 1
+  },
+  {
+   "id": "c1222-08",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "get over — (상처를) 극복하다",
+   "sentence": "What helps you {{get over}} stress or disappointment?",
+   "accept": [],
+   "ko": "스트레스나 실망을 이겨내는 데 뭐가 도움이 돼?",
+   "tip": "help + 사람 + 동사원형 · get over + 목적어",
+   "level": 1
+  },
+  {
+   "id": "c1222-09",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "micromanage — 사사건건 관리하다",
+   "sentence": "Good managers don't {{micromanage}} their team.",
+   "accept": [],
+   "ko": "좋은 관리자는 팀을 사사건건 관리하지 않아.",
+   "tip": "micromanage: 사소한 것까지 간섭하며 관리하다 (부정적)",
+   "level": 1
+  },
+  {
+   "id": "c1222-10",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "get involved — 관여하다",
+   "sentence": "I don't want to {{get involved}} in their argument.",
+   "accept": [],
+   "ko": "나는 그들의 말다툼에 관여하고 싶지 않아.",
+   "tip": "get involved in: ~에 관여하다, 끼어들다",
+   "level": 1
+  },
+  {
+   "id": "c1222-11",
+   "lesson": "2026-12-22",
+   "type": "pattern",
+   "topic": "few — 거의 없는",
+   "sentence": "Many families have Christmas traditions, but {{few}} can rival this one.",
+   "accept": [
+    "very few"
+   ],
+   "ko": "크리스마스 전통이 있는 집은 많지만, 이것에 견줄 만한 건 거의 없어.",
+   "tip": "few(거의 없는, 부정) ↔ a few(조금 있는, 긍정) · rival: ~에 견주다",
+   "level": 1
+  },
+  {
+   "id": "c1222-12",
+   "lesson": "2026-12-22",
+   "type": "pattern",
+   "topic": "while + -ing — ~하면서",
+   "sentence": "We're going to have steak and wine {{while watching}} a Christmas movie.",
+   "accept": [
+    "while we watch",
+    "while we're watching"
+   ],
+   "ko": "크리스마스 영화를 보면서 스테이크와 와인을 먹을 거야.",
+   "tip": "~하면서 = while + -ing (during ✕) (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "c1222-13",
+   "lesson": "2026-12-22",
+   "type": "pattern",
+   "topic": "believe in + 3인칭 -s",
+   "sentence": "My daughter still {{believes in}} Santa Claus.",
+   "accept": [],
+   "ko": "우리 딸은 아직도 산타클로스를 믿어.",
+   "tip": "존재를 믿다 = believe in · 3인칭 -s (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "c1222-14",
+   "lesson": "2026-12-22",
+   "type": "pattern",
+   "topic": "Would you rather + 동사원형 — 차라리 ~할래?",
+   "sentence": "Would you rather {{receive}} money or a surprise gift?",
+   "accept": [
+    "get"
+   ],
+   "ko": "돈을 받을래, 아니면 깜짝 선물을 받을래?",
+   "tip": "Would you rather + 동사원형 (to ✕)",
+   "level": 2
+  },
+  {
+   "id": "c1222-15",
+   "lesson": "2026-12-22",
+   "type": "pattern",
+   "topic": "Would you rather + 동사원형 — 차라리 ~할래?",
+   "sentence": "Would you rather {{have}} Christmas dinner at home or at a fancy restaurant?",
+   "accept": [
+    "eat"
+   ],
+   "ko": "크리스마스 저녁을 집에서 먹을래, 아니면 고급 식당에서 먹을래?",
+   "tip": "Would you rather + 동사원형 · have dinner: 저녁을 먹다",
+   "level": 2
+  },
+  {
+   "id": "c1222-16",
+   "lesson": "2026-12-22",
+   "type": "pattern",
+   "topic": "prefer -ing — ~하는 것을 더 좋아하다",
+   "sentence": "Do you prefer {{staying}} home or going out on Christmas?",
+   "accept": [],
+   "ko": "크리스마스에 집에 있는 게 좋아, 나가는 게 좋아?",
+   "tip": "prefer A or B: 뒤의 going out과 같은 -ing 형태로 맞추기",
+   "level": 2
+  },
+  {
+   "id": "c1222-17",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "take pride of place — 가장 좋은 자리를 차지하다",
+   "sentence": "The old tree takes {{pride of place}} in his living room.",
+   "accept": [],
+   "ko": "그 오래된 트리는 그의 거실에서 가장 좋은 자리를 차지하고 있어.",
+   "tip": "take pride of place: 가장 눈에 띄는 좋은 자리를 차지하다",
+   "level": 3
+  },
+  {
+   "id": "c1222-18",
+   "lesson": "2026-12-22",
+   "type": "cloze",
+   "topic": "be handed down — 대대로 전해지다",
+   "sentence": "Some family traditions are {{handed down}} through generations.",
+   "accept": [
+    "passed down"
+   ],
+   "ko": "어떤 가족 전통은 대대로 전해져.",
+   "tip": "be handed down: 전해지다, 물려받다",
+   "level": 3
+  },
+  {
+   "id": "m1222-01",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "pay off의 주어는 노력·일",
+   "wrong": "I'm trying to do my business but I didn't pay off.",
+   "answer": "I tried to do more work, but it didn't pay off.",
+   "accept": [],
+   "distractors": [
+    "I tried to do more work, but I didn't pay off.",
+    "I tried to do more work, but it didn't paid off.",
+    "I tried to do more work, but it wasn't pay off."
+   ],
+   "ko": "일을 더 해 보려 했지만 성과가 없었어.",
+   "tip": "pay off(성과가 나다)의 주어는 사람이 아니라 노력·일(it)",
+   "level": 1
+  },
+  {
+   "id": "m1222-02",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "problem은 명사",
+   "wrong": "They are very problem.",
+   "answer": "They are the problem.",
+   "accept": [
+    "They're the problem.",
+    "They are a big problem."
+   ],
+   "distractors": [
+    "They are very the problem.",
+    "They are too problem.",
+    "They are the problematic."
+   ],
+   "ko": "그들이 문제야.",
+   "tip": "problem은 명사 → very를 붙일 수 없음",
+   "level": 1
+  },
+  {
+   "id": "m1222-03",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "nervously — 초조하게",
+   "wrong": "We are waiting with scared.",
+   "answer": "We are waiting nervously.",
+   "accept": [
+    "We're waiting nervously.",
+    "We are waiting with fear.",
+    "We are nervously waiting."
+   ],
+   "distractors": [
+    "We are waiting with nervous.",
+    "We are waiting nervousness.",
+    "We are waiting with nervously."
+   ],
+   "ko": "우리는 초조하게 기다리고 있어.",
+   "tip": "with + 명사(with fear) 또는 부사(nervously) · scared는 형용사",
+   "level": 1
+  },
+  {
+   "id": "m1222-04",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "executive · leave the company",
+   "wrong": "Some few president left to go home.",
+   "answer": "A few executives left the company.",
+   "accept": [
+    "Some executives left the company."
+   ],
+   "distractors": [
+    "A few executive left the company.",
+    "A few of executives left the company.",
+    "A few executives leaved the company."
+   ],
+   "ko": "임원 몇 명이 회사를 떠났어.",
+   "tip": "임원 = executive · 퇴사하다 = leave the company · a few + 복수명사",
+   "level": 1
+  },
+  {
+   "id": "m1222-05",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "He always go to very famous golf course.",
+   "answer": "He always goes to very famous golf courses.",
+   "accept": [],
+   "distractors": [
+    "He always going to very famous golf courses.",
+    "He is always go to very famous golf courses.",
+    "He always goes very famous golf courses."
+   ],
+   "ko": "그는 항상 아주 유명한 골프장에 가.",
+   "tip": "he 주어 → goes (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "m1222-06",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "surprising vs surprised",
+   "wrong": "The house surprise more surprise than tree.",
+   "answer": "The house is more surprising than the tree.",
+   "accept": [],
+   "distractors": [
+    "The house is more surprised than the tree.",
+    "The house is more surprise than the tree.",
+    "The house is more surprising from the tree."
+   ],
+   "ko": "트리보다 집이 더 놀라워.",
+   "tip": "놀라게 하는 것 = surprising, 놀란 사람 = surprised (TOP7 #5)",
+   "level": 1
+  },
+  {
+   "id": "m1222-07",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "while + -ing — ~하면서",
+   "wrong": "We are watching and eating.",
+   "answer": "We're going to eat while watching the movie.",
+   "accept": [
+    "We are going to eat while watching the movie.",
+    "We're going to eat while we watch the movie."
+   ],
+   "distractors": [
+    "We're going to eat during watching the movie.",
+    "We're going to eat while watch the movie.",
+    "We're going to eating while watching the movie."
+   ],
+   "ko": "우리는 영화를 보면서 먹을 거야.",
+   "tip": "~하면서 = while + -ing (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "m1222-08",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "종류 전체는 복수",
+   "wrong": "My daughter likes dog.",
+   "answer": "My daughter likes dogs.",
+   "accept": [],
+   "distractors": [
+    "My daughter likes a dogs.",
+    "My daughter likes many dog.",
+    "My daughter like dogs."
+   ],
+   "ko": "우리 딸은 강아지를 좋아해.",
+   "tip": "종류 전체를 좋아할 때는 복수(dogs)",
+   "level": 1
+  },
+  {
+   "id": "m1222-09",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "3인칭 -s · prefer A to B",
+   "wrong": "My wife prefer Paris to America.",
+   "answer": "My wife prefers Paris to New York.",
+   "accept": [
+    "My wife prefers Paris to America."
+   ],
+   "distractors": [
+    "My wife is prefer Paris to New York.",
+    "My wife prefers Paris than New York.",
+    "My wife preferring Paris to New York."
+   ],
+   "ko": "아내는 뉴욕보다 파리를 더 좋아해.",
+   "tip": "3인칭 -s (TOP7 #4) · prefer A to B · 도시끼리 비교",
+   "level": 1
+  },
+  {
+   "id": "m1222-10",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "he/she 구분 · 3인칭 -s",
+   "wrong": "So he want the black backpack.",
+   "answer": "So she wants a black backpack.",
+   "accept": [
+    "So she wants the black backpack."
+   ],
+   "distractors": [
+    "So she want a black backpack.",
+    "So she is want a black backpack.",
+    "So she wants black backpack."
+   ],
+   "ko": "그래서 딸은 검정 백팩을 갖고 싶어 해.",
+   "tip": "딸은 she · she 주어 → wants (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "m1222-11",
+   "lesson": "2026-12-22",
+   "type": "fix",
+   "topic": "나이는 years old",
+   "wrong": "Maybe I was six years.",
+   "answer": "I was about six years old.",
+   "accept": [
+    "I was about six.",
+    "Maybe I was six years old.",
+    "I was six."
+   ],
+   "distractors": [
+    "I was about six years.",
+    "I was about six year old.",
+    "I had about six years old."
+   ],
+   "ko": "나는 여섯 살쯤이었어.",
+   "tip": "나이는 years old까지 말하거나 숫자만 (I was six)",
+   "level": 1
+  },
+  {
+   "id": "r1223-01",
+   "lesson": "review-2026-12-23",
+   "type": "fix",
+   "topic": "pay off의 주어는 노력·일",
+   "wrong": "I worked hard, but I didn't pay off.",
+   "answer": "I worked hard, but it didn't pay off.",
+   "accept": [
+    "I worked hard on it, but it didn't pay off."
+   ],
+   "distractors": [
+    "I worked hard, but it didn't paid off.",
+    "I worked hard, but it wasn't pay off.",
+    "I worked hard, but it didn't pay out of."
+   ],
+   "ko": "열심히 했는데, 성과가 없었어.",
+   "tip": "pay off(성과가 나다)의 주어는 사람이 아니라 노력·일(it)",
+   "level": 1
+  },
+  {
+   "id": "r1223-02",
+   "lesson": "review-2026-12-23",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "My wife want to watch Home Alone.",
+   "answer": "My wife wants to watch Home Alone.",
+   "accept": [],
+   "distractors": [
+    "My wife is want to watch Home Alone.",
+    "My wife wanting to watch Home Alone.",
+    "My wife wants watch Home Alone."
+   ],
+   "ko": "아내는 〈나 홀로 집에〉를 보고 싶어 해.",
+   "tip": "she 주어 → wants (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1223-03",
+   "lesson": "review-2026-12-23",
+   "type": "fix",
+   "topic": "나이는 years old",
+   "wrong": "I was about six years when my brother told me about Santa.",
+   "answer": "I was about six years old when my brother told me about Santa.",
+   "accept": [
+    "I was about six when my brother told me about Santa."
+   ],
+   "distractors": [
+    "I was about six year old when my brother told me about Santa.",
+    "I had about six years old when my brother told me about Santa.",
+    "I was about six years old when my brother told to me about Santa."
+   ],
+   "ko": "형이 산타 이야기를 해 줬을 때 나는 여섯 살쯤이었어.",
+   "tip": "나이는 years old까지 말하거나 숫자만 (I was about six)",
+   "level": 1
+  },
+  {
+   "id": "r1223-04",
+   "lesson": "review-2026-12-23",
+   "type": "pattern",
+   "topic": "a few — 조금 있는",
+   "sentence": "It's not a secret. {{A few}} people know the answer.",
+   "accept": [],
+   "ko": "비밀은 아니야. 답을 아는 사람이 몇 명 있어.",
+   "tip": "a few: 조금 있다(긍정) ↔ few: 거의 없다(부정)",
+   "level": 1
+  },
+  {
+   "id": "r1223-05",
+   "lesson": "review-2026-12-23",
+   "type": "pattern",
+   "topic": "few — 거의 없는",
+   "sentence": "It's a very hard question. {{Few}} people know the answer.",
+   "accept": [
+    "Very few"
+   ],
+   "ko": "아주 어려운 문제야. 답을 아는 사람이 거의 없어.",
+   "tip": "a가 없으면 \"거의 없다\" (little ↔ a little도 똑같음)",
+   "level": 1
+  },
+  {
+   "id": "r1223-06",
+   "lesson": "review-2026-12-23",
+   "type": "pattern",
+   "topic": "few — 거의 없는",
+   "sentence": "The test was very hard, so {{few}} students passed.",
+   "accept": [
+    "very few"
+   ],
+   "ko": "시험이 아주 어려워서 합격한 학생이 거의 없었어.",
+   "tip": "few + 복수명사: 거의 없는 (부정)",
+   "level": 1
+  },
+  {
+   "id": "r1223-07",
+   "lesson": "review-2026-12-23",
+   "type": "pattern",
+   "topic": "on + 날짜·특정한 날",
+   "sentence": "We're having steak and wine at home {{on}} Christmas Day.",
+   "accept": [],
+   "ko": "크리스마스 날에 집에서 스테이크와 와인을 먹을 거야.",
+   "tip": "Christmas Day처럼 특정한 날 앞에는 on (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1223-08",
+   "lesson": "review-2026-12-23",
+   "type": "cloze",
+   "topic": "talk it out — 대화로 풀다",
+   "sentence": "Let's sit down and {{talk it out}}.",
+   "accept": [],
+   "ko": "앉아서 대화로 풀자.",
+   "tip": "talk it out = 대화 · get over = 감정 회복 · move on = 다음 단계",
+   "level": 1
+  },
+  {
+   "id": "r1223-09",
+   "lesson": "review-2026-12-23",
+   "type": "cloze",
+   "topic": "talk it out — 대화로 풀다",
+   "sentence": "Sometimes it's better to {{talk it out}} than to stay silent.",
+   "accept": [],
+   "ko": "가끔은 말없이 있는 것보다 대화로 푸는 게 나아.",
+   "tip": "이번 주 한 문장 · stay silent: 말없이 있다",
+   "level": 1
+  },
+  {
+   "id": "r1223-10",
+   "lesson": "review-2026-12-23",
+   "type": "cloze",
+   "topic": "get over — (상처를) 극복하다",
+   "sentence": "I was really hurt, and it took me months to {{get over}} it.",
+   "accept": [],
+   "ko": "정말 상처받았고, 극복하는 데 몇 달이 걸렸어.",
+   "tip": "get over + 목적어: 감정적인 상처를 극복하다",
+   "level": 1
+  },
+  {
+   "id": "r1223-11",
+   "lesson": "review-2026-12-23",
+   "type": "cloze",
+   "topic": "move on — 다음 단계로 나아가다",
+   "sentence": "We made a mistake, but it's time to {{move on}}.",
+   "accept": [],
+   "ko": "우리가 실수했지만, 이제 앞으로 나아갈 때야.",
+   "tip": "move on: 다음 단계로 나아가다 (목적어가 바로 오지 않음)",
+   "level": 1
+  },
+  {
+   "id": "r1223-12",
+   "lesson": "review-2026-12-23",
+   "type": "cloze",
+   "topic": "value for money — 가성비",
+   "sentence": "This backpack is great {{value for money}}.",
+   "accept": [],
+   "ko": "이 백팩은 가성비가 아주 좋아.",
+   "tip": "value for money: 돈값을 하다, 가성비가 좋다",
+   "level": 2
+  },
+  {
+   "id": "r1223-13",
+   "lesson": "review-2026-12-23",
+   "type": "cloze",
+   "topic": "be handed down — 물려받다",
+   "sentence": "This recipe was {{handed down}} from my grandmother.",
+   "accept": [
+    "passed down"
+   ],
+   "ko": "이 요리법은 할머니에게서 물려받은 거야.",
+   "tip": "be handed down: 대대로 전해지다, 물려받다",
+   "level": 2
+  },
+  {
+   "id": "r1223-14",
+   "lesson": "review-2026-12-23",
+   "type": "cloze",
+   "topic": "take pride of place — 가장 좋은 자리를 차지하다",
+   "sentence": "Our family photo takes {{pride of place}} in the living room.",
+   "accept": [],
+   "ko": "우리 가족사진은 거실에서 가장 좋은 자리를 차지하고 있어.",
+   "tip": "take pride of place: 가장 눈에 띄는 좋은 자리를 차지하다",
+   "level": 3
+  },
+  {
+   "id": "r1223-15",
+   "lesson": "review-2026-12-23",
+   "type": "cloze",
+   "topic": "in anticipation of — ~을 기대하며",
+   "sentence": "The kids sat by the tree {{in anticipation of}} opening their presents.",
+   "accept": [],
+   "ko": "아이들은 선물을 열어 볼 기대에 차서 트리 옆에 앉아 있었어.",
+   "tip": "in anticipation of + 명사/-ing: ~을 기대하며",
+   "level": 3
+  },
+  {
+   "id": "r1223-16",
+   "lesson": "review-2026-12-23",
+   "type": "cloze",
+   "topic": "simultaneously — 동시에",
+   "sentence": "The tree turns and plays music {{simultaneously}}.",
+   "accept": [
+    "at the same time"
+   ],
+   "ko": "그 트리는 돌아가면서 동시에 음악을 연주해.",
+   "tip": "simultaneously = at the same time",
+   "level": 3
   }
  ]
 }
