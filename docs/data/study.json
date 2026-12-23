@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-23",
+ "syncedAt": "2026-12-24",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -376,6 +376,30 @@
    ]
   },
   {
+   "id": "review-2026-12-19",
+   "title": "AI 복습 학습지 12/19",
+   "kind": "review",
+   "fileId": "1YnuaOTvGhKpc1SJR88H80KiMm1zt0Wad",
+   "topics": [
+    "주간 총정리 12/14~12/18",
+    "stressed out · it depends on how ~ · pay off",
+    "과거시제 (TOP7 #3) · It's been ~ since (TOP7 #6)",
+    "kept -ing · get used to · should have p.p. / was supposed to"
+   ]
+  },
+  {
+   "id": "review-2026-12-20",
+   "title": "AI 복습 학습지 12/20",
+   "kind": "review",
+   "fileId": "1o1BaCkB21KErfirN-nI9vmFiELhJ761U",
+   "topics": [
+    "주말 챌린지: 12/14~12/18 복습 새 문장",
+    "during vs while (TOP7 #7) · It's been ~ since (TOP7 #6)",
+    "be used to / get used to · whether to",
+    "should have p.p. / was supposed to · pay off"
+   ]
+  },
+  {
    "id": "review-2026-12-21",
    "title": "AI 복습 학습지 12/21",
    "kind": "review",
@@ -421,6 +445,18 @@
     "few vs a few",
     "pay off의 주어 · 3인칭 -s (TOP7 #4) · years old",
     "기사 어휘: value for money · be handed down"
+   ]
+  },
+  {
+   "id": "review-2026-12-24",
+   "title": "AI 복습 학습지 12/24",
+   "kind": "review",
+   "fileId": "1lUgFkSamAkpCleUYqOBHh60Kgf00emey",
+   "topics": [
+    "12/22 수업 심화: 종류 전체는 복수 · believe in",
+    "micromanage · get involved in",
+    "in anticipation of · take pride of place",
+    "during vs while (TOP7 #7)"
    ]
   }
  ],
@@ -1741,7 +1777,7 @@
   },
   {
    "id": "r1119-17",
-   "lesson": "review-2026-11-19",
+   "lesson": "review-2026-12-20",
    "type": "pattern",
    "topic": "while + 주어 + 동사",
    "sentence": "I listened to a podcast {{while}} I was driving.",
@@ -2788,7 +2824,7 @@
   },
   {
    "id": "r1125-07",
-   "lesson": "review-2026-12-15",
+   "lesson": "review-2026-12-20",
    "type": "fix",
    "topic": "It's been ~ since (last)",
    "wrong": "It's been ten days since I didn't go to the gym.",
@@ -4567,7 +4603,7 @@
   },
   {
    "id": "r1202-02",
-   "lesson": "review-2026-12-14",
+   "lesson": "review-2026-12-20",
    "type": "fix",
    "topic": "be stressed out",
    "wrong": "I have received a lot of stress nowadays.",
@@ -5245,7 +5281,7 @@
   },
   {
    "id": "r1207-09",
-   "lesson": "review-2026-12-14",
+   "lesson": "review-2026-12-20",
    "type": "fix",
    "topic": "pay off",
    "wrong": "I tried hard this year, but I can't show the big performance.",
@@ -5347,7 +5383,7 @@
   },
   {
    "id": "r1207-17",
-   "lesson": "review-2026-12-07",
+   "lesson": "review-2026-12-19",
    "type": "cloze",
    "topic": "pay off",
    "sentence": "I studied hard for the test, and it {{paid off}}.",
@@ -6744,7 +6780,7 @@
   },
   {
    "id": "r1211-03",
-   "lesson": "review-2026-12-11",
+   "lesson": "review-2026-12-20",
    "type": "pattern",
    "topic": "kept + -ing — 계속 ~했다",
    "sentence": "The client {{kept changing}} the schedule.",
@@ -7117,7 +7153,7 @@
   },
   {
    "id": "r1215-04",
-   "lesson": "review-2026-12-15",
+   "lesson": "review-2026-12-20",
    "type": "pattern",
    "topic": "과거시제 bought",
    "sentence": "I {{bought}} a Christmas present for my daughter yesterday.",
@@ -7128,7 +7164,7 @@
   },
   {
    "id": "r1215-05",
-   "lesson": "review-2026-12-15",
+   "lesson": "review-2026-12-19",
    "type": "pattern",
    "topic": "과거시제 met",
    "sentence": "I {{met}} a client from Japan last Thursday.",
@@ -7139,7 +7175,7 @@
   },
   {
    "id": "r1215-06",
-   "lesson": "review-2026-12-15",
+   "lesson": "review-2026-12-20",
    "type": "pattern",
    "topic": "while + 주어 + 동사",
    "sentence": "I fell asleep {{while}} I was watching TV.",
@@ -7419,7 +7455,7 @@
   },
   {
    "id": "r1216-11",
-   "lesson": "review-2026-12-16",
+   "lesson": "review-2026-12-20",
    "type": "pattern",
    "topic": "kept + -ing — 계속 ~했다",
    "sentence": "My daughter {{kept asking}} me about the trip.",
@@ -8044,7 +8080,7 @@
   },
   {
    "id": "r1217-08",
-   "lesson": "review-2026-12-17",
+   "lesson": "review-2026-12-20",
    "type": "pattern",
    "topic": "I'm not sure whether to — ~할지 잘 모르겠어",
    "sentence": "I'm not sure {{whether to tell}} my boss or not.",
@@ -8244,7 +8280,7 @@
   },
   {
    "id": "r1218-04",
-   "lesson": "review-2026-12-18",
+   "lesson": "review-2026-12-20",
    "type": "pattern",
    "topic": "should have + p.p. — 진작 ~했어야 했다",
    "sentence": "I {{should have booked}} the hotel earlier. Now it's so expensive.",
@@ -9539,7 +9575,7 @@
   },
   {
    "id": "r1223-14",
-   "lesson": "review-2026-12-23",
+   "lesson": "review-2026-12-24",
    "type": "cloze",
    "topic": "take pride of place — 가장 좋은 자리를 차지하다",
    "sentence": "Our family photo takes {{pride of place}} in the living room.",
@@ -9571,6 +9607,540 @@
    "ko": "그 트리는 돌아가면서 동시에 음악을 연주해.",
    "tip": "simultaneously = at the same time",
    "level": 3
+  },
+  {
+   "id": "r1219-01",
+   "lesson": "review-2026-12-19",
+   "type": "fix",
+   "topic": "be stressed out — 스트레스를 받다",
+   "wrong": "I have received a lot of stress this week.",
+   "answer": "I've been really stressed out this week.",
+   "accept": [
+    "I have been really stressed out this week."
+   ],
+   "distractors": [
+    "I've been really stress out this week.",
+    "I've been really stressing out by this week.",
+    "I've really stressed out of this week."
+   ],
+   "ko": "이번 주에 스트레스를 정말 많이 받았어.",
+   "tip": "receive stress ✕ → be stressed out",
+   "level": 1
+  },
+  {
+   "id": "r1219-02",
+   "lesson": "review-2026-12-19",
+   "type": "fix",
+   "topic": "It depends on how + 형용사 + 주어 + 동사",
+   "wrong": "It depends on how far.",
+   "answer": "It depends on how far it is.",
+   "accept": [
+    "That depends on how far it is."
+   ],
+   "distractors": [
+    "It depends on how far is it.",
+    "It depends on how it is far.",
+    "It depends how far is."
+   ],
+   "ko": "얼마나 먼지에 따라 달라.",
+   "tip": "how + 형용사 뒤에 주어 + 동사(it is)까지 말하기",
+   "level": 1
+  },
+  {
+   "id": "r1219-03",
+   "lesson": "review-2026-12-19",
+   "type": "fix",
+   "topic": "It's been ~ since + 과거",
+   "wrong": "It's been a month since I didn't see a movie.",
+   "answer": "It's been a month since I last saw a movie.",
+   "accept": [
+    "It has been a month since I last saw a movie."
+   ],
+   "distractors": [
+    "It's been a month since I don't see a movie.",
+    "It's been a month since I last see a movie.",
+    "It's been a month since I haven't seen a movie."
+   ],
+   "ko": "영화를 본 지 한 달 됐어.",
+   "tip": "since 뒤에는 부정문이 아니라 I last + 과거동사 (TOP7 #6)",
+   "level": 1
+  },
+  {
+   "id": "r1219-04",
+   "lesson": "review-2026-12-19",
+   "type": "fix",
+   "topic": "kept + -ing — 계속 ~했다",
+   "wrong": "My daughter keep calling me yesterday.",
+   "answer": "My daughter kept calling me yesterday.",
+   "accept": [],
+   "distractors": [
+    "My daughter kept call me yesterday.",
+    "My daughter kept to call me yesterday.",
+    "My daughter keeps calling me yesterday."
+   ],
+   "ko": "어제 딸이 나한테 계속 전화했어.",
+   "tip": "과거에 계속 반복 = kept + -ing (TOP7 #3)",
+   "level": 1
+  },
+  {
+   "id": "r1219-05",
+   "lesson": "review-2026-12-19",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "My mother play golf every weekend.",
+   "answer": "My mother plays golf every weekend.",
+   "accept": [],
+   "distractors": [
+    "My mother is play golf every weekend.",
+    "My mother playing golf every weekend.",
+    "My mother plays a golf every weekend."
+   ],
+   "ko": "어머니는 주말마다 골프를 치셔.",
+   "tip": "she 주어 → plays (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1219-06",
+   "lesson": "review-2026-12-19",
+   "type": "pattern",
+   "topic": "should have p.p. — ~했어야 했다",
+   "sentence": "I {{should have brought}} my umbrella. Now I'm all wet.",
+   "accept": [
+    "should have taken",
+    "should've brought",
+    "should've taken"
+   ],
+   "ko": "우산을 가져왔어야 했는데. 이제 다 젖었어.",
+   "tip": "후회 = should have + p.p. (bring → brought)",
+   "level": 1
+  },
+  {
+   "id": "r1219-07",
+   "lesson": "review-2026-12-19",
+   "type": "pattern",
+   "topic": "should have p.p. — ~했어야 했다",
+   "sentence": "I {{should have started}} earlier, but it's never too late.",
+   "accept": [
+    "should've started"
+   ],
+   "ko": "더 일찍 시작했어야 했지만, 늦은 때란 없어.",
+   "tip": "후회 = should have + p.p. (start → started)",
+   "level": 1
+  },
+  {
+   "id": "r1219-08",
+   "lesson": "review-2026-12-19",
+   "type": "pattern",
+   "topic": "was supposed to — ~하기로 되어 있었다",
+   "sentence": "I {{was supposed to}} go to the gym, but I worked late.",
+   "accept": [],
+   "ko": "헬스장에 가기로 했었는데, 야근했어.",
+   "tip": "계획이 있었지만 못 했을 때 = was supposed to + 동사원형",
+   "level": 1
+  },
+  {
+   "id": "r1219-09",
+   "lesson": "review-2026-12-19",
+   "type": "pattern",
+   "topic": "get used to — 익숙해지다",
+   "sentence": "We moved a month ago, but I can't {{get used to}} the new office.",
+   "accept": [],
+   "ko": "한 달 전에 이사했는데 새 사무실에 익숙해지지가 않아.",
+   "tip": "get used to = 익숙해지다 · be used to = 이미 익숙하다",
+   "level": 1
+  },
+  {
+   "id": "r1220-01",
+   "lesson": "review-2026-12-20",
+   "type": "fix",
+   "topic": "be stressed out — 스트레스를 받다",
+   "wrong": "My wife is stress out because of work.",
+   "answer": "My wife is stressed out because of work.",
+   "accept": [
+    "My wife's stressed out because of work."
+   ],
+   "distractors": [
+    "My wife is stressing because of out work.",
+    "My wife stressed out is because of work.",
+    "My wife is stressed out because work."
+   ],
+   "ko": "아내는 일 때문에 스트레스를 많이 받고 있어.",
+   "tip": "스트레스 받은 상태 = stressed out (-ed) (TOP7 #5)",
+   "level": 1
+  },
+  {
+   "id": "r1220-02",
+   "lesson": "review-2026-12-20",
+   "type": "fix",
+   "topic": "since I started working — 재직 중",
+   "wrong": "It's been five years since I worked here.",
+   "answer": "It's been five years since I started working here.",
+   "accept": [
+    "It has been five years since I started working here.",
+    "I've been working here for five years."
+   ],
+   "distractors": [
+    "It's been five years since I start working here.",
+    "It's been five years since I didn't work here.",
+    "It's been five years since I started work in here."
+   ],
+   "ko": "여기서 일한 지 5년 됐어.",
+   "tip": "아직 다니는 중이면 since I started working (since I worked는 그만둔 느낌) (TOP7 #6)",
+   "level": 1
+  },
+  {
+   "id": "r1220-03",
+   "lesson": "review-2026-12-20",
+   "type": "fix",
+   "topic": "불규칙 과거 — drink → drank",
+   "wrong": "We drinked too much beer last night.",
+   "answer": "We drank too much beer last night.",
+   "accept": [],
+   "distractors": [
+    "We drunk too much beer last night.",
+    "We were drank too much beer last night.",
+    "We drink too much beer last night."
+   ],
+   "ko": "우리는 어젯밤에 맥주를 너무 많이 마셨어.",
+   "tip": "drink – drank – drunk · last night → 과거형 (TOP7 #3)",
+   "level": 1
+  },
+  {
+   "id": "r1220-04",
+   "lesson": "review-2026-12-20",
+   "type": "fix",
+   "topic": "3인칭 doesn't",
+   "wrong": "My boss don't take a long time to make a decision.",
+   "answer": "My boss doesn't take a long time to make a decision.",
+   "accept": [
+    "My boss does not take a long time to make a decision."
+   ],
+   "distractors": [
+    "My boss doesn't takes a long time to make a decision.",
+    "My boss isn't take a long time to make a decision.",
+    "My boss not takes a long time to make a decision."
+   ],
+   "ko": "우리 상사는 결정하는 데 오래 걸리지 않아.",
+   "tip": "he/she 주어 → doesn't + 동사원형 (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1220-05",
+   "lesson": "review-2026-12-20",
+   "type": "pattern",
+   "topic": "It depends on how + 형용사 + 주어 + 동사",
+   "sentence": "I don't like crowds. It depends on how {{crowded it is}}.",
+   "accept": [
+    "crowded it will be",
+    "crowded it'll be"
+   ],
+   "ko": "난 사람 많은 곳이 싫어. 얼마나 붐비는지에 따라 달라.",
+   "tip": "how + 형용사(crowded) + 주어 + 동사",
+   "level": 1
+  },
+  {
+   "id": "r1220-06",
+   "lesson": "review-2026-12-20",
+   "type": "pattern",
+   "topic": "It's been ~ since I last + 과거",
+   "sentence": "It's been a month since I last {{saw}} my brother.",
+   "accept": [
+    "met"
+   ],
+   "ko": "형을 마지막으로 본 지 한 달 됐어.",
+   "tip": "since I last + 과거동사 (TOP7 #6)",
+   "level": 1
+  },
+  {
+   "id": "r1220-07",
+   "lesson": "review-2026-12-20",
+   "type": "pattern",
+   "topic": "과거시제 — go → went",
+   "sentence": "We {{went}} to Songdo last weekend and had dinner with my in-laws.",
+   "accept": [],
+   "ko": "지난 주말에 송도에 가서 처가 식구들과 저녁을 먹었어.",
+   "tip": "last weekend → 과거동사 (TOP7 #3)",
+   "level": 1
+  },
+  {
+   "id": "r1220-08",
+   "lesson": "review-2026-12-20",
+   "type": "pattern",
+   "topic": "whether to + 동사원형 — ~할지 말지",
+   "sentence": "I'm not sure {{whether to take}} my golf clubs to Phuket.",
+   "accept": [
+    "whether to bring"
+   ],
+   "ko": "푸켓에 골프채를 가져갈지 말지 모르겠어.",
+   "tip": "whether to + 동사원형 = ~할지 말지",
+   "level": 1
+  },
+  {
+   "id": "r1220-09",
+   "lesson": "review-2026-12-20",
+   "type": "pattern",
+   "topic": "while + 주어 + 동사",
+   "sentence": "I took a lot of pictures {{while}} we were walking on the beach.",
+   "accept": [
+    "when",
+    "as"
+   ],
+   "ko": "해변을 걷는 동안 사진을 많이 찍었어.",
+   "tip": "while + 주어 + 동사 · during + 명사 (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1220-10",
+   "lesson": "review-2026-12-20",
+   "type": "pattern",
+   "topic": "be used to — 이미 익숙하다",
+   "sentence": "The new phone was hard at first, but I'm {{used to}} it now.",
+   "accept": [],
+   "ko": "새 휴대폰이 처음엔 어려웠는데, 이제는 익숙해.",
+   "tip": "이미 익숙하면 be used to · 익숙해지는 과정은 get used to",
+   "level": 1
+  },
+  {
+   "id": "r1220-11",
+   "lesson": "review-2026-12-20",
+   "type": "pattern",
+   "topic": "was supposed to — ~하기로 되어 있었다",
+   "sentence": "The package {{was supposed to}} arrive yesterday, but it's still not here.",
+   "accept": [],
+   "ko": "택배가 어제 오기로 되어 있었는데 아직도 안 왔어.",
+   "tip": "예정이었지만 일어나지 않은 일 = was supposed to",
+   "level": 1
+  },
+  {
+   "id": "r1220-12",
+   "lesson": "review-2026-12-20",
+   "type": "cloze",
+   "topic": "pay off — 결실을 맺다",
+   "sentence": "I practiced my swing every day, and it finally {{paid off}}.",
+   "accept": [],
+   "ko": "매일 스윙 연습을 했고, 마침내 성과가 있었어.",
+   "tip": "pay off의 과거 = paid off · 주어는 노력(it)",
+   "level": 1
+  },
+  {
+   "id": "r1224-01",
+   "lesson": "review-2026-12-24",
+   "type": "fix",
+   "topic": "종류 전체는 복수",
+   "wrong": "My mother-in-law loves flower.",
+   "answer": "My mother-in-law loves flowers.",
+   "accept": [],
+   "distractors": [
+    "My mother-in-law loves a flowers.",
+    "My mother-in-law love flowers.",
+    "My mother-in-law loves many flower."
+   ],
+   "ko": "장모님은 꽃을 아주 좋아하셔.",
+   "tip": "종류 전체를 좋아할 때는 복수(flowers)",
+   "level": 1
+  },
+  {
+   "id": "r1224-02",
+   "lesson": "review-2026-12-24",
+   "type": "fix",
+   "topic": "종류 전체는 복수 · 3인칭 -s",
+   "wrong": "My wife like cat.",
+   "answer": "My wife likes cats.",
+   "accept": [],
+   "distractors": [
+    "My wife likes cat.",
+    "My wife like cats.",
+    "My wife is like cats."
+   ],
+   "ko": "아내는 고양이를 좋아해.",
+   "tip": "she 주어 → likes (TOP7 #4) · 종류 전체는 복수(cats)",
+   "level": 1
+  },
+  {
+   "id": "r1224-03",
+   "lesson": "review-2026-12-24",
+   "type": "fix",
+   "topic": "during + 명사",
+   "wrong": "While my vacation, I'm not going to check my email.",
+   "answer": "During my vacation, I'm not going to check my email.",
+   "accept": [
+    "While I'm on vacation, I'm not going to check my email."
+   ],
+   "distractors": [
+    "During I'm on vacation, I'm not going to check my email.",
+    "While during my vacation, I'm not going to check my email.",
+    "During my vacation, I'm not going to checking my email."
+   ],
+   "ko": "휴가 동안에는 이메일을 확인하지 않을 거야.",
+   "tip": "during + 명사(my vacation) (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1224-04",
+   "lesson": "review-2026-12-24",
+   "type": "fix",
+   "topic": "while + 주어 + 동사",
+   "wrong": "Let's listen to Christmas songs during cooking dinner.",
+   "answer": "Let's listen to Christmas songs while we're cooking dinner.",
+   "accept": [
+    "Let's listen to Christmas songs while cooking dinner.",
+    "Let's listen to Christmas songs while we cook dinner."
+   ],
+   "distractors": [
+    "Let's listen to Christmas songs during we're cooking dinner.",
+    "Let's listen to Christmas songs while we cooking dinner.",
+    "Let's listen Christmas songs while we're cooking dinner."
+   ],
+   "ko": "저녁 요리하는 동안 크리스마스 노래를 듣자.",
+   "tip": "while + 주어 + 동사 (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1224-05",
+   "lesson": "review-2026-12-24",
+   "type": "pattern",
+   "topic": "during + 명사",
+   "sentence": "I fell asleep {{during}} the movie.",
+   "accept": [],
+   "ko": "영화 보다가 잠들었어.",
+   "tip": "the movie는 명사 → during (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1224-06",
+   "lesson": "review-2026-12-24",
+   "type": "pattern",
+   "topic": "during + 명사",
+   "sentence": "I'm going to read a book {{during}} the flight.",
+   "accept": [
+    "on"
+   ],
+   "ko": "비행 중에 책을 읽을 거야.",
+   "tip": "the flight는 명사 → during (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1224-07",
+   "lesson": "review-2026-12-24",
+   "type": "pattern",
+   "topic": "during + 명사",
+   "sentence": "Let's put our phones away {{during}} dinner and enjoy Christmas Eve.",
+   "accept": [
+    "at"
+   ],
+   "ko": "저녁 먹는 동안 휴대폰은 치워 두고 크리스마스이브를 즐기자.",
+   "tip": "dinner는 명사 → during (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1224-08",
+   "lesson": "review-2026-12-24",
+   "type": "pattern",
+   "topic": "believe in — ~의 존재를 믿다",
+   "sentence": "How old were you when you stopped {{believing in}} Santa?",
+   "accept": [],
+   "ko": "몇 살 때 산타를 안 믿게 됐어?",
+   "tip": "존재를 믿다 = believe in · stop + -ing",
+   "level": 1
+  },
+  {
+   "id": "r1224-09",
+   "lesson": "review-2026-12-24",
+   "type": "pattern",
+   "topic": "believe in — ~을 신뢰하다",
+   "sentence": "They always do a great job. I {{believe in}} my team.",
+   "accept": [],
+   "ko": "그들은 항상 잘 해내. 나는 우리 팀을 믿어.",
+   "tip": "believe + 사람: 말을 믿다 · believe in + 사람: 능력을 믿다",
+   "level": 1
+  },
+  {
+   "id": "r1224-10",
+   "lesson": "review-2026-12-24",
+   "type": "pattern",
+   "topic": "종류 전체는 복수",
+   "sentence": "I like movies with happy {{endings}}.",
+   "accept": [],
+   "ko": "나는 해피 엔딩인 영화를 좋아해.",
+   "tip": "일반적으로 말할 때는 복수: movies, endings",
+   "level": 1
+  },
+  {
+   "id": "r1224-11",
+   "lesson": "review-2026-12-24",
+   "type": "cloze",
+   "topic": "micromanage — 사사건건 관리하다",
+   "sentence": "I try not to {{micromanage}} my team.",
+   "accept": [],
+   "ko": "나는 팀을 사사건건 관리하지 않으려고 해.",
+   "tip": "micromanage: 사소한 것까지 간섭하며 관리하다 (항상 부정적)",
+   "level": 1
+  },
+  {
+   "id": "r1224-12",
+   "lesson": "review-2026-12-24",
+   "type": "cloze",
+   "topic": "micromanage — 사사건건 관리하다",
+   "sentence": "My boss {{micromanages}} me. He checks every email I write.",
+   "accept": [],
+   "ko": "상사가 나를 사사건건 간섭해. 내가 쓰는 이메일을 전부 확인해.",
+   "tip": "micromanage + 사람 · 3인칭 -s (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1224-13",
+   "lesson": "review-2026-12-24",
+   "type": "cloze",
+   "topic": "get involved in — ~에 관여하다",
+   "sentence": "He suddenly {{got involved in}} the project.",
+   "accept": [],
+   "ko": "그가 갑자기 그 프로젝트에 관여하게 됐어.",
+   "tip": "get involved in: ~에 관여하다, 참여하다 (좋은 뜻·나쁜 뜻 모두)",
+   "level": 1
+  },
+  {
+   "id": "r1224-14",
+   "lesson": "review-2026-12-24",
+   "type": "cloze",
+   "topic": "get involved in — ~에 관여하다",
+   "sentence": "I don't want to {{get involved in}} office politics.",
+   "accept": [],
+   "ko": "나는 사내 정치에 끼고 싶지 않아.",
+   "tip": "get involved in: ~에 관여하다, 끼어들다",
+   "level": 1
+  },
+  {
+   "id": "r1224-15",
+   "lesson": "review-2026-12-24",
+   "type": "cloze",
+   "topic": "in anticipation of — ~에 대비하여",
+   "sentence": "We're hiring more people {{in anticipation of}} a busy spring.",
+   "accept": [],
+   "ko": "바쁜 봄에 대비해 사람을 더 뽑고 있어.",
+   "tip": "in anticipation of + 명사: ~을 기대하며, ~에 대비하여",
+   "level": 2
+  },
+  {
+   "id": "r1224-16",
+   "lesson": "review-2026-12-24",
+   "type": "cloze",
+   "topic": "in anticipation of — ~을 기대하며",
+   "sentence": "My daughter is too excited to sleep, {{in anticipation of}} Christmas morning.",
+   "accept": [],
+   "ko": "딸은 크리스마스 아침을 기대하느라 너무 들떠서 잠을 못 자.",
+   "tip": "in anticipation of + 명사: ~을 기대하며, ~에 대비하여",
+   "level": 2
+  },
+  {
+   "id": "r1224-17",
+   "lesson": "review-2026-12-24",
+   "type": "cloze",
+   "topic": "take pride of place — 가장 좋은 자리를 차지하다",
+   "sentence": "Our new simulator will take {{pride of place}} at the show.",
+   "accept": [],
+   "ko": "우리 새 시뮬레이터가 전시회에서 가장 좋은 자리를 차지할 거야.",
+   "tip": "take pride of place: 가장 눈에 띄는 좋은 자리를 차지하다",
+   "level": 2
   }
  ]
 }
