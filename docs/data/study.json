@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-24",
+ "syncedAt": "2026-12-25",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -457,6 +457,18 @@
     "micromanage · get involved in",
     "in anticipation of · take pride of place",
     "during vs while (TOP7 #7)"
+   ]
+  },
+  {
+   "id": "review-2026-12-25",
+   "title": "AI 복습 학습지 12/25",
+   "kind": "review",
+   "fileId": "1gZDHt7BC2qFTPn0dhDCpc4zMz4-qlXo9",
+   "topics": [
+    "12/22 수업 마무리: while + -ing · nervously / with + 명사",
+    "few / a few · little / a little",
+    "related to · animated · 3인칭 -s (TOP7 #4)",
+    "simultaneously · carry memories · have an opportunity to"
    ]
   }
  ],
@@ -9597,7 +9609,7 @@
   },
   {
    "id": "r1223-16",
-   "lesson": "review-2026-12-23",
+   "lesson": "review-2026-12-25",
    "type": "cloze",
    "topic": "simultaneously — 동시에",
    "sentence": "The tree turns and plays music {{simultaneously}}.",
@@ -10140,6 +10152,301 @@
    "accept": [],
    "ko": "우리 새 시뮬레이터가 전시회에서 가장 좋은 자리를 차지할 거야.",
    "tip": "take pride of place: 가장 눈에 띄는 좋은 자리를 차지하다",
+   "level": 2
+  },
+  {
+   "id": "r1225-01",
+   "lesson": "review-2026-12-25",
+   "type": "fix",
+   "topic": "while + -ing — ~하면서",
+   "wrong": "I practice English during working out.",
+   "answer": "I practice English while working out.",
+   "accept": [
+    "I practice English while I'm working out.",
+    "I practice English while I work out."
+   ],
+   "distractors": [
+    "I practice English while work out.",
+    "I practice English while I working out.",
+    "I practice English while to work out."
+   ],
+   "ko": "나는 운동하면서 영어를 연습해.",
+   "tip": "같은 사람이 두 가지를 동시에 = while + -ing (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1225-02",
+   "lesson": "review-2026-12-25",
+   "type": "fix",
+   "topic": "nervously — 초조하게",
+   "wrong": "Everyone waited with scared for the announcement.",
+   "answer": "Everyone waited nervously for the announcement.",
+   "accept": [
+    "Everyone nervously waited for the announcement.",
+    "Everyone waited with fear for the announcement."
+   ],
+   "distractors": [
+    "Everyone waited with nervous for the announcement.",
+    "Everyone waited with nervously for the announcement.",
+    "Everyone waited nervously the announcement."
+   ],
+   "ko": "모두가 초조하게 발표를 기다렸어.",
+   "tip": "scared는 형용사 → 부사(nervously) 또는 with + 명사(with fear)",
+   "level": 1
+  },
+  {
+   "id": "r1225-03",
+   "lesson": "review-2026-12-25",
+   "type": "fix",
+   "topic": "nervously — 초조하게",
+   "wrong": "She is waiting with nervous.",
+   "answer": "She is waiting nervously.",
+   "accept": [
+    "She's waiting nervously.",
+    "She is nervous."
+   ],
+   "distractors": [
+    "She is waiting nervousness.",
+    "She is waiting with nervously.",
+    "She is wait nervously."
+   ],
+   "ko": "그녀는 초조하게 기다리고 있어.",
+   "tip": "nervous는 형용사라 with 뒤에 올 수 없음 → 부사 nervously",
+   "level": 1
+  },
+  {
+   "id": "r1225-04",
+   "lesson": "review-2026-12-25",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "Maybe he stay in Korea two months a year.",
+   "answer": "He stays in Korea for two months a year.",
+   "accept": [
+    "He stays in Korea two months a year.",
+    "Maybe he stays in Korea for two months a year."
+   ],
+   "distractors": [
+    "He is stay in Korea for two months a year.",
+    "He staying in Korea for two months a year.",
+    "He stays in Korea during two months a year."
+   ],
+   "ko": "그는 1년에 두 달은 한국에서 지내.",
+   "tip": "he 주어 → stays (TOP7 #4) · for + 기간",
+   "level": 1
+  },
+  {
+   "id": "r1225-05",
+   "lesson": "review-2026-12-25",
+   "type": "fix",
+   "topic": "related to — ~와 관련된",
+   "wrong": "I did read books about related problems.",
+   "answer": "I read some books related to the problem.",
+   "accept": [
+    "I read books related to the problem.",
+    "I read some books about the problem."
+   ],
+   "distractors": [
+    "I read some related to the problem books.",
+    "I read some books related the problem.",
+    "I read some books relating the problem."
+   ],
+   "ko": "나는 그 문제와 관련된 책을 몇 권 읽었어.",
+   "tip": "명사 먼저, 그 뒤에 related to (books related to ~)",
+   "level": 1
+  },
+  {
+   "id": "r1225-06",
+   "lesson": "review-2026-12-25",
+   "type": "fix",
+   "topic": "animated — 만화 영화로 된",
+   "wrong": "The Grinch is animation about Christmas.",
+   "answer": "The Grinch is an animated Christmas movie.",
+   "accept": [
+    "The Grinch is an animated movie about Christmas."
+   ],
+   "distractors": [
+    "The Grinch is an animation Christmas movie.",
+    "The Grinch is an animating Christmas movie.",
+    "The Grinch is animated Christmas movie."
+   ],
+   "ko": "〈그린치〉는 크리스마스 애니메이션 영화야.",
+   "tip": "애니메이션 영화 = an animated movie (형용사 animated + movie)",
+   "level": 1
+  },
+  {
+   "id": "r1225-07",
+   "lesson": "review-2026-12-25",
+   "type": "pattern",
+   "topic": "while + -ing — ~하면서",
+   "sentence": "I listen to music {{while cooking}} dinner.",
+   "accept": [
+    "while I cook",
+    "while I'm cooking",
+    "while I am cooking"
+   ],
+   "ko": "나는 저녁을 요리하면서 음악을 들어.",
+   "tip": "~하면서 = while + -ing (during ✕) (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1225-08",
+   "lesson": "review-2026-12-25",
+   "type": "pattern",
+   "topic": "with + 명사",
+   "sentence": "She opened her present {{with}} excitement.",
+   "accept": [],
+   "ko": "그녀는 신이 나서 선물을 열었어.",
+   "tip": "with + 명사(excitement): 신이 나서 (with excited ✕)",
+   "level": 1
+  },
+  {
+   "id": "r1225-09",
+   "lesson": "review-2026-12-25",
+   "type": "pattern",
+   "topic": "nervous about — ~에 대해 불안한",
+   "sentence": "My boss is nervous {{about}} the changes.",
+   "accept": [],
+   "ko": "상사는 그 변화를 불안해해.",
+   "tip": "nervous about + 명사: ~에 대해 불안한 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1225-10",
+   "lesson": "review-2026-12-25",
+   "type": "pattern",
+   "topic": "a few — 조금 있는",
+   "sentence": "Don't worry. We still have {{a few}} days to pack.",
+   "accept": [
+    "several"
+   ],
+   "ko": "걱정 마. 짐 쌀 날이 아직 며칠 있어.",
+   "tip": "셀 수 있는 명사(days) + 조금 있다(긍정) = a few",
+   "level": 1
+  },
+  {
+   "id": "r1225-11",
+   "lesson": "review-2026-12-25",
+   "type": "pattern",
+   "topic": "a little — 조금 있는",
+   "sentence": "There's {{a little}} wine left. Do you want some?",
+   "accept": [
+    "some"
+   ],
+   "ko": "와인이 조금 남았어. 좀 마실래?",
+   "tip": "셀 수 없는 명사(wine) + 조금 있다(긍정) = a little",
+   "level": 1
+  },
+  {
+   "id": "r1225-12",
+   "lesson": "review-2026-12-25",
+   "type": "pattern",
+   "topic": "little — 거의 없는",
+   "sentence": "It's hard to decide because we have {{little}} information about the new plan.",
+   "accept": [
+    "very little"
+   ],
+   "ko": "새 계획에 대한 정보가 거의 없어서 결정하기 어려워.",
+   "tip": "셀 수 없는 명사(information) + 거의 없다(부정) = little",
+   "level": 1
+  },
+  {
+   "id": "r1225-13",
+   "lesson": "review-2026-12-25",
+   "type": "pattern",
+   "topic": "few — 거의 없는",
+   "sentence": "Let's eat at home. {{Few}} restaurants are open late on Christmas.",
+   "accept": [
+    "Very few"
+   ],
+   "ko": "집에서 먹자. 크리스마스에 늦게까지 여는 식당은 거의 없어.",
+   "tip": "셀 수 있는 명사(restaurants) + 거의 없다(부정) = few",
+   "level": 1
+  },
+  {
+   "id": "r1225-14",
+   "lesson": "review-2026-12-25",
+   "type": "pattern",
+   "topic": "little — 거의 없는",
+   "sentence": "I can't buy it now, because I have {{little}} money.",
+   "accept": [
+    "very little"
+   ],
+   "ko": "돈이 거의 없어서 지금은 그걸 살 수 없어.",
+   "tip": "a가 없으면 \"거의 없다\": little money ↔ a little money(조금 있다)",
+   "level": 1
+  },
+  {
+   "id": "r1225-15",
+   "lesson": "review-2026-12-25",
+   "type": "pattern",
+   "topic": "would rather A than B — B보다 A 하고 싶다",
+   "sentence": "I'd rather spend Christmas in Paris {{than}} in New York.",
+   "accept": [],
+   "ko": "크리스마스를 뉴욕보다 파리에서 보내고 싶어.",
+   "tip": "would rather + 동사원형 ~ than ~ (prefer는 to를 씀)",
+   "level": 2
+  },
+  {
+   "id": "r1225-16",
+   "lesson": "review-2026-12-25",
+   "type": "cloze",
+   "topic": "simultaneously — 동시에",
+   "sentence": "It's hard to manage three projects {{simultaneously}}.",
+   "accept": [
+    "at the same time"
+   ],
+   "ko": "프로젝트 세 개를 동시에 관리하는 건 어려워.",
+   "tip": "simultaneously = at the same time",
+   "level": 2
+  },
+  {
+   "id": "r1225-17",
+   "lesson": "review-2026-12-25",
+   "type": "cloze",
+   "topic": "carry memories — 추억을 간직하다",
+   "sentence": "This old tree {{carries memories}} of my childhood.",
+   "accept": [],
+   "ko": "이 오래된 트리에는 내 어린 시절의 추억이 담겨 있어.",
+   "tip": "물건 + carry memories of ~: ~의 추억을 간직하다 · 3인칭 -s",
+   "level": 2
+  },
+  {
+   "id": "r1225-18",
+   "lesson": "review-2026-12-25",
+   "type": "cloze",
+   "topic": "carry memories — 추억을 간직하다",
+   "sentence": "My old golf clubs {{carry memories}} of New Zealand.",
+   "accept": [],
+   "ko": "내 오래된 골프채에는 뉴질랜드의 추억이 담겨 있어.",
+   "tip": "carry memories of ~: ~의 추억을 간직하다",
+   "level": 2
+  },
+  {
+   "id": "r1225-19",
+   "lesson": "review-2026-12-25",
+   "type": "cloze",
+   "topic": "have an opportunity to — ~할 기회가 있다",
+   "sentence": "I {{had an opportunity to}} go to Paris, but I didn't.",
+   "accept": [
+    "had the opportunity to",
+    "had a chance to",
+    "had the chance to"
+   ],
+   "ko": "파리에 갈 기회가 있었지만 가지 않았어.",
+   "tip": "have an opportunity to + 동사원형: ~할 기회가 있다",
+   "level": 2
+  },
+  {
+   "id": "r1225-20",
+   "lesson": "review-2026-12-25",
+   "type": "cloze",
+   "topic": "make memories — 추억을 만들다",
+   "sentence": "Let's {{make some happy memories}} together today.",
+   "accept": [
+    "make happy memories"
+   ],
+   "ko": "오늘 함께 행복한 추억을 만들자.",
+   "tip": "오늘의 한 문장 · 추억을 만들다 = make memories",
    "level": 2
   }
  ]
