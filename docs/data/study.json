@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-25",
+ "syncedAt": "2026-12-28",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -469,6 +469,44 @@
     "few / a few · little / a little",
     "related to · animated · 3인칭 -s (TOP7 #4)",
     "simultaneously · carry memories · have an opportunity to"
+   ]
+  },
+  {
+   "id": "review-2026-12-26",
+   "title": "AI 복습 학습지 12/26",
+   "kind": "review",
+   "fileId": "1SukWZRdM8SiLdzMquSP4632flNXX6SP6",
+   "topics": [
+    "주간 총정리 12/21~12/25",
+    "stressed out · prefer A to B · there is no",
+    "pay off · talk it out · get over · move on",
+    "during vs while (TOP7 #7) · years old",
+    "few / a few · little / a little"
+   ]
+  },
+  {
+   "id": "review-2026-12-27",
+   "title": "AI 복습 학습지 12/27",
+   "kind": "review",
+   "fileId": "1-pyCDmZztcxUsubq2Sguw_5kjyO_XmmS",
+   "topics": [
+    "주말 챌린지: 12/21~12/25 복습 새 문장",
+    "과거시제 + slowly (TOP7 #3) · go home (TOP7 #2)",
+    "3인칭 -s (TOP7 #4) · prefer A to B · there is no",
+    "during vs while (TOP7 #7) · little / a little",
+    "pay off · get over · move on"
+   ]
+  },
+  {
+   "id": "review-2026-12-28",
+   "title": "AI 복습 학습지 12/28",
+   "kind": "review",
+   "fileId": "1x0jmLSDUmab7o8-GPZVdbGLc0H5kHNVG",
+   "topics": [
+    "2주 전 복습: 12/16 (on my way to work · over lunch · fine line · whether to)",
+    "12/22 수업 새 문장: pay off · the problem · surprising (TOP7 #5) · prefers A to B",
+    "talk it out · get over · move on",
+    "수업 스몰토크 (haven't packed · anything special)"
    ]
   }
  ],
@@ -4598,7 +4636,7 @@
   },
   {
    "id": "r1202-01",
-   "lesson": "review-2026-12-14",
+   "lesson": "review-2026-12-27",
    "type": "fix",
    "topic": "There is no",
    "wrong": "There is not parking lot nearby.",
@@ -8079,7 +8117,7 @@
   },
   {
    "id": "r1217-07",
-   "lesson": "review-2026-12-17",
+   "lesson": "review-2026-12-28",
    "type": "pattern",
    "topic": "I'm not sure whether to — ~할지 잘 모르겠어",
    "sentence": "I'm not sure {{whether to watch}} it again in the theater.",
@@ -8162,7 +8200,7 @@
   },
   {
    "id": "r1217-14",
-   "lesson": "review-2026-12-17",
+   "lesson": "review-2026-12-28",
    "type": "cloze",
    "topic": "fine line — 종이 한 장 차이",
    "sentence": "There's a {{fine line}} between giving advice and interfering.",
@@ -8726,7 +8764,7 @@
   },
   {
    "id": "r1222-03",
-   "lesson": "review-2026-12-22",
+   "lesson": "review-2026-12-26",
    "type": "fix",
    "topic": "be stressed out",
    "wrong": "When I receive stress, I go to the driving range.",
@@ -8746,7 +8784,7 @@
   },
   {
    "id": "r1222-04",
-   "lesson": "review-2026-12-22",
+   "lesson": "review-2026-12-26",
    "type": "fix",
    "topic": "There is no + 명사",
    "wrong": "There is not meeting room available this afternoon.",
@@ -9519,7 +9557,7 @@
   },
   {
    "id": "r1223-08",
-   "lesson": "review-2026-12-23",
+   "lesson": "review-2026-12-26",
    "type": "cloze",
    "topic": "talk it out — 대화로 풀다",
    "sentence": "Let's sit down and {{talk it out}}.",
@@ -9552,7 +9590,7 @@
   },
   {
    "id": "r1223-11",
-   "lesson": "review-2026-12-23",
+   "lesson": "review-2026-12-26",
    "type": "cloze",
    "topic": "move on — 다음 단계로 나아가다",
    "sentence": "We made a mistake, but it's time to {{move on}}.",
@@ -9970,7 +10008,7 @@
   },
   {
    "id": "r1224-03",
-   "lesson": "review-2026-12-24",
+   "lesson": "review-2026-12-26",
    "type": "fix",
    "topic": "during + 명사",
    "wrong": "While my vacation, I'm not going to check my email.",
@@ -9989,7 +10027,7 @@
   },
   {
    "id": "r1224-04",
-   "lesson": "review-2026-12-24",
+   "lesson": "review-2026-12-26",
    "type": "fix",
    "topic": "while + 주어 + 동사",
    "wrong": "Let's listen to Christmas songs during cooking dinner.",
@@ -10176,7 +10214,7 @@
   },
   {
    "id": "r1225-02",
-   "lesson": "review-2026-12-25",
+   "lesson": "review-2026-12-26",
    "type": "fix",
    "topic": "nervously — 초조하게",
    "wrong": "Everyone waited with scared for the announcement.",
@@ -10312,7 +10350,7 @@
   },
   {
    "id": "r1225-10",
-   "lesson": "review-2026-12-25",
+   "lesson": "review-2026-12-26",
    "type": "pattern",
    "topic": "a few — 조금 있는",
    "sentence": "Don't worry. We still have {{a few}} days to pack.",
@@ -10325,7 +10363,7 @@
   },
   {
    "id": "r1225-11",
-   "lesson": "review-2026-12-25",
+   "lesson": "review-2026-12-26",
    "type": "pattern",
    "topic": "a little — 조금 있는",
    "sentence": "There's {{a little}} wine left. Do you want some?",
@@ -10351,7 +10389,7 @@
   },
   {
    "id": "r1225-13",
-   "lesson": "review-2026-12-25",
+   "lesson": "review-2026-12-26",
    "type": "pattern",
    "topic": "few — 거의 없는",
    "sentence": "Let's eat at home. {{Few}} restaurants are open late on Christmas.",
@@ -10447,6 +10485,611 @@
    ],
    "ko": "오늘 함께 행복한 추억을 만들자.",
    "tip": "오늘의 한 문장 · 추억을 만들다 = make memories",
+   "level": 2
+  },
+  {
+   "id": "r1226-01",
+   "lesson": "review-2026-12-26",
+   "type": "fix",
+   "topic": "과거시제 — slept",
+   "wrong": "I sleep badly last night, so I'm tired.",
+   "answer": "I slept badly last night, so I'm tired.",
+   "accept": [],
+   "distractors": [
+    "I sleeped badly last night, so I'm tired.",
+    "I was slept badly last night, so I'm tired.",
+    "I slept badly last night, so I'm tiring."
+   ],
+   "ko": "어젯밤에 잠을 잘 못 자서 피곤해.",
+   "tip": "last night → 과거형 slept (TOP7 #3)",
+   "level": 1
+  },
+  {
+   "id": "r1226-02",
+   "lesson": "review-2026-12-26",
+   "type": "fix",
+   "topic": "be stressed out — 스트레스받다",
+   "wrong": "My wife receives a lot of stress at work.",
+   "answer": "My wife is really stressed out at work.",
+   "accept": [
+    "My wife is under a lot of stress at work.",
+    "My wife is stressed out at work."
+   ],
+   "distractors": [
+    "My wife is really stress out at work.",
+    "My wife does really stressed out at work.",
+    "My wife is really stressful out at work."
+   ],
+   "ko": "아내는 직장에서 스트레스를 많이 받고 있어.",
+   "tip": "receive stress ✕ → be stressed out",
+   "level": 1
+  },
+  {
+   "id": "r1226-03",
+   "lesson": "review-2026-12-26",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "My boss always go to the same restaurant.",
+   "answer": "My boss always goes to the same restaurant.",
+   "accept": [],
+   "distractors": [
+    "My boss is always go to the same restaurant.",
+    "My boss always going to the same restaurant.",
+    "My boss always goes the same restaurant."
+   ],
+   "ko": "상사는 항상 같은 식당에 가.",
+   "tip": "한 사람(my boss) → goes (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1226-04",
+   "lesson": "review-2026-12-26",
+   "type": "fix",
+   "topic": "years old — 나이 말하기",
+   "wrong": "My nephew is ten years.",
+   "answer": "My nephew is ten years old.",
+   "accept": [
+    "My nephew is ten."
+   ],
+   "distractors": [
+    "My nephew has ten years old.",
+    "My nephew is ten year old.",
+    "My nephew is ten years age."
+   ],
+   "ko": "내 조카는 열 살이야.",
+   "tip": "나이는 숫자 + years old (또는 숫자만: is ten)",
+   "level": 1
+  },
+  {
+   "id": "r1226-05",
+   "lesson": "review-2026-12-26",
+   "type": "pattern",
+   "topic": "prefer A to B — B보다 A를 더 좋아하다",
+   "sentence": "I prefer tea {{to}} coffee.",
+   "accept": [
+    "over"
+   ],
+   "ko": "나는 커피보다 차를 더 좋아해.",
+   "tip": "prefer A to B (than ✕) (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1226-06",
+   "lesson": "review-2026-12-26",
+   "type": "pattern",
+   "topic": "while + 주어 + 동사",
+   "sentence": "I hurt my back {{while}} I was playing golf.",
+   "accept": [
+    "when"
+   ],
+   "ko": "골프를 치다가 허리를 다쳤어.",
+   "tip": "뒤에 주어 + 동사(I was playing) → while (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1226-07",
+   "lesson": "review-2026-12-26",
+   "type": "pattern",
+   "topic": "few — 거의 없는",
+   "sentence": "The store was almost empty all day. Very {{few}} customers came in.",
+   "accept": [],
+   "ko": "가게가 하루 종일 거의 비어 있었어. 손님이 거의 안 왔어.",
+   "tip": "a가 없으면 \"거의 없다\" · 셀 수 있는 명사(customers) → few",
+   "level": 1
+  },
+  {
+   "id": "r1226-08",
+   "lesson": "review-2026-12-26",
+   "type": "pattern",
+   "topic": "by himself — 혼자서",
+   "sentence": "Nobody went with him. He went home {{by himself}}.",
+   "accept": [
+    "alone",
+    "on his own"
+   ],
+   "ko": "아무도 그와 함께 가지 않았어. 그는 혼자 집에 갔어.",
+   "tip": "by himself = 혼자서 · go home (to ✕)",
+   "level": 1
+  },
+  {
+   "id": "r1226-09",
+   "lesson": "review-2026-12-26",
+   "type": "cloze",
+   "topic": "pay off — 결실을 맺다",
+   "sentence": "I played golf all year, and my practice finally {{paid off}}.",
+   "accept": [],
+   "ko": "일 년 내내 골프를 쳤더니 연습이 드디어 결실을 맺었어.",
+   "tip": "pay off의 주어는 사람이 아니라 노력·연습",
+   "level": 1
+  },
+  {
+   "id": "r1226-10",
+   "lesson": "review-2026-12-26",
+   "type": "cloze",
+   "topic": "talk it out — 대화로 풀다",
+   "sentence": "We had a fight, but let's have coffee and {{talk it out}}.",
+   "accept": [],
+   "ko": "우리 싸웠지만, 커피 마시면서 대화로 풀자.",
+   "tip": "talk it out: 대화로 문제를 풀다",
+   "level": 1
+  },
+  {
+   "id": "r1226-11",
+   "lesson": "review-2026-12-26",
+   "type": "cloze",
+   "topic": "pay off — 결실을 맺다",
+   "sentence": "I studied hard this year, and it's {{paying off}}.",
+   "accept": [],
+   "ko": "올해 열심히 공부했는데, 그 결실이 나타나고 있어.",
+   "tip": "주말의 한 문장 · 지금 결실을 맺는 중 = it's paying off",
+   "level": 1
+  },
+  {
+   "id": "r1227-01",
+   "lesson": "review-2026-12-27",
+   "type": "fix",
+   "topic": "과거시제 + slowly",
+   "wrong": "I drive slow yesterday because the road was icy.",
+   "answer": "I drove slowly yesterday because the road was icy.",
+   "accept": [],
+   "distractors": [
+    "I drived slowly yesterday because the road was icy.",
+    "I was drove slowly yesterday because the road was icy.",
+    "I drive slowly yesterday because the road was icy."
+   ],
+   "ko": "어제 길이 얼어서 천천히 운전했어.",
+   "tip": "yesterday → drove (TOP7 #3) · 동사 + slowly",
+   "level": 1
+  },
+  {
+   "id": "r1227-02",
+   "lesson": "review-2026-12-27",
+   "type": "fix",
+   "topic": "go home — 집에 가다",
+   "wrong": "After the meeting, I went to home.",
+   "answer": "After the meeting, I went home.",
+   "accept": [],
+   "distractors": [
+    "After the meeting, I went at home.",
+    "After the meeting, I was went home.",
+    "After the meeting, I went in home."
+   ],
+   "ko": "회의가 끝나고 집에 갔어.",
+   "tip": "go home: home 앞에 to를 쓰지 않음 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1227-03",
+   "lesson": "review-2026-12-27",
+   "type": "fix",
+   "topic": "pay off의 주어",
+   "wrong": "I practiced my putting every day, but I didn't pay off.",
+   "answer": "I practiced my putting every day, but it didn't pay off.",
+   "accept": [],
+   "distractors": [
+    "I practiced my putting every day, but I didn't paid off.",
+    "I practiced my putting every day, but it didn't paid off.",
+    "I practiced my putting every day, but it wasn't pay off."
+   ],
+   "ko": "매일 퍼팅 연습을 했지만 성과가 없었어.",
+   "tip": "결실을 맺는 것은 사람이 아니라 연습 → it didn't pay off",
+   "level": 1
+  },
+  {
+   "id": "r1227-04",
+   "lesson": "review-2026-12-27",
+   "type": "fix",
+   "topic": "3인칭 부정 — doesn't",
+   "wrong": "My wife don't like cold weather.",
+   "answer": "My wife doesn't like cold weather.",
+   "accept": [
+    "My wife does not like cold weather."
+   ],
+   "distractors": [
+    "My wife isn't like cold weather.",
+    "My wife doesn't likes cold weather.",
+    "My wife not likes cold weather."
+   ],
+   "ko": "아내는 추운 날씨를 좋아하지 않아.",
+   "tip": "he / she / it → doesn't + 동사원형 (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1227-05",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "be stressed out — 스트레스받다",
+   "sentence": "I'm {{stressed}} out because of the year-end reports.",
+   "accept": [],
+   "ko": "연말 보고서 때문에 스트레스를 많이 받고 있어.",
+   "tip": "be stressed out: -ed를 꼭 붙임 (TOP7 #5)",
+   "level": 1
+  },
+  {
+   "id": "r1227-06",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "prefer A to B — B보다 A를 더 좋아하다",
+   "sentence": "I prefer morning flights {{to}} night flights.",
+   "accept": [
+    "over"
+   ],
+   "ko": "나는 밤 비행기보다 아침 비행기가 더 좋아.",
+   "tip": "prefer A to B (than ✕) (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1227-07",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "there is no + 명사",
+   "sentence": "There is {{no}} elevator in this building, so we have to take the stairs.",
+   "accept": [],
+   "ko": "이 건물에는 엘리베이터가 없어서 계단을 이용해야 해.",
+   "tip": "there is no + 명사 (there is not elevator ✕)",
+   "level": 1
+  },
+  {
+   "id": "r1227-08",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "during + 명사",
+   "sentence": "It rained a lot {{during}} our trip.",
+   "accept": [],
+   "ko": "여행하는 동안 비가 많이 왔어.",
+   "tip": "뒤에 명사(our trip) → during (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1227-09",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "while + 주어 + 동사",
+   "sentence": "It started to snow {{while}} I was driving home.",
+   "accept": [
+    "when",
+    "as"
+   ],
+   "ko": "집에 운전해서 가는 동안 눈이 오기 시작했어.",
+   "tip": "뒤에 주어 + 동사(I was driving) → while (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1227-10",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "a little — 조금 있는",
+   "sentence": "I speak {{a little}} Thai, so I can say hello and thank you.",
+   "accept": [
+    "some"
+   ],
+   "ko": "태국어를 조금 해서 인사와 감사 표현은 할 수 있어.",
+   "tip": "a가 있으면 \"조금 있다\" · 셀 수 없는 명사(Thai) → a little",
+   "level": 1
+  },
+  {
+   "id": "r1227-11",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "little — 거의 없는",
+   "sentence": "We had {{little}} time to prepare, but the meeting went well.",
+   "accept": [
+    "very little"
+   ],
+   "ko": "준비할 시간이 거의 없었지만 회의는 잘됐어.",
+   "tip": "a가 없으면 \"거의 없다\" · 셀 수 없는 명사(time) → little",
+   "level": 1
+  },
+  {
+   "id": "r1227-12",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "3인칭 -s",
+   "sentence": "My boss always {{checks}} the numbers twice.",
+   "accept": [],
+   "ko": "상사는 항상 숫자를 두 번 확인해.",
+   "tip": "한 사람(my boss) → 동사 + -s (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1227-13",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "동사 + slowly",
+   "sentence": "My boss spoke {{slowly}}, so I understood everything.",
+   "accept": [],
+   "ko": "상사가 천천히 말해서 다 알아들었어.",
+   "tip": "동사(spoke)를 꾸밀 때는 부사 slowly",
+   "level": 1
+  },
+  {
+   "id": "r1227-14",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "by myself — 혼자서",
+   "sentence": "I went home early and cooked dinner {{by myself}}.",
+   "accept": [
+    "alone",
+    "on my own"
+   ],
+   "ko": "일찍 집에 가서 혼자 저녁을 요리했어.",
+   "tip": "by myself = 혼자서",
+   "level": 1
+  },
+  {
+   "id": "r1227-15",
+   "lesson": "review-2026-12-27",
+   "type": "pattern",
+   "topic": "years old — 지은 지 ~년 된",
+   "sentence": "This building is about thirty {{years old}}.",
+   "accept": [],
+   "ko": "이 건물은 지은 지 30년쯤 됐어.",
+   "tip": "나이·연수는 숫자 + years old",
+   "level": 1
+  },
+  {
+   "id": "r1227-16",
+   "lesson": "review-2026-12-27",
+   "type": "cloze",
+   "topic": "move on — 다음으로 넘어가다",
+   "sentence": "This project is finished. Let's {{move on}} to the next one.",
+   "accept": [],
+   "ko": "이 프로젝트는 끝났어. 다음 프로젝트로 넘어가자.",
+   "tip": "move on to + 다음 것: ~로 넘어가다",
+   "level": 1
+  },
+  {
+   "id": "r1227-17",
+   "lesson": "review-2026-12-27",
+   "type": "cloze",
+   "topic": "pay off — 결실을 맺다",
+   "sentence": "We spent a lot of time on the new design, and it {{paid off}}.",
+   "accept": [],
+   "ko": "새 디자인에 시간을 많이 들였고, 그만한 성과가 있었어.",
+   "tip": "pay off의 주어는 사람이 아니라 노력 (it paid off)",
+   "level": 1
+  },
+  {
+   "id": "r1227-18",
+   "lesson": "review-2026-12-27",
+   "type": "cloze",
+   "topic": "get over — 극복하다",
+   "sentence": "I was disappointed at first, but I {{got over}} it quickly.",
+   "accept": [],
+   "ko": "처음에는 실망했지만 금방 털어 냈어.",
+   "tip": "get over + 명사: 극복하다, 털어 내다 (과거형 got over)",
+   "level": 1
+  },
+  {
+   "id": "r1227-19",
+   "lesson": "review-2026-12-27",
+   "type": "cloze",
+   "topic": "finish strong — 끝까지 잘 마무리하다",
+   "sentence": "It's the last week of the year, and I want to {{finish strong}}.",
+   "accept": [],
+   "ko": "올해의 마지막 주라서 끝까지 잘 마무리하고 싶어.",
+   "tip": "월요일로 가져갈 한 문장 · finish strong: 마지막까지 힘 있게 마무리하다",
+   "level": 2
+  },
+  {
+   "id": "r1228-01",
+   "lesson": "review-2026-12-28",
+   "type": "fix",
+   "topic": "on my way to work — 출근길에",
+   "wrong": "On my way work in this morning, I bought a coffee.",
+   "answer": "On my way to work this morning, I bought a coffee.",
+   "accept": [],
+   "distractors": [
+    "On my way to work in this morning, I bought a coffee.",
+    "On my way work this morning, I bought a coffee.",
+    "In my way to work this morning, I bought a coffee."
+   ],
+   "ko": "오늘 아침 출근길에 커피를 샀어.",
+   "tip": "on my way to work · this morning 앞에 in ✕ (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1228-02",
+   "lesson": "review-2026-12-28",
+   "type": "fix",
+   "topic": "3인칭 -s · prefer A to B",
+   "wrong": "My daughter prefer swimming to skiing.",
+   "answer": "My daughter prefers swimming to skiing.",
+   "accept": [],
+   "distractors": [
+    "My daughter is prefer swimming to skiing.",
+    "My daughter prefers swimming than skiing.",
+    "My daughter preferring swimming to skiing."
+   ],
+   "ko": "딸은 스키보다 수영을 더 좋아해.",
+   "tip": "한 사람(my daughter) → prefers (TOP7 #4) · prefer A to B",
+   "level": 1
+  },
+  {
+   "id": "r1228-03",
+   "lesson": "review-2026-12-28",
+   "type": "fix",
+   "topic": "pay off의 주어",
+   "wrong": "I took a lot of golf lessons, but I didn't pay off right away.",
+   "answer": "I took a lot of golf lessons, but they didn't pay off right away.",
+   "accept": [],
+   "distractors": [
+    "I took a lot of golf lessons, but they didn't paid off right away.",
+    "I took a lot of golf lessons, but I didn't paid off right away.",
+    "I took a lot of golf lessons, but they weren't pay off right away."
+   ],
+   "ko": "골프 레슨을 많이 받았지만 바로 성과가 나지는 않았어.",
+   "tip": "결실을 맺는 것은 사람이 아니라 레슨 → they didn't pay off",
+   "level": 1
+  },
+  {
+   "id": "r1228-04",
+   "lesson": "review-2026-12-28",
+   "type": "fix",
+   "topic": "problem은 명사",
+   "wrong": "Time is very problem, not money.",
+   "answer": "Time is the problem, not money.",
+   "accept": [],
+   "distractors": [
+    "Time is so problem, not money.",
+    "Time is problem, not money.",
+    "Time does the problem, not money."
+   ],
+   "ko": "문제는 돈이 아니라 시간이야.",
+   "tip": "problem은 명사라 very를 붙일 수 없음 → the problem",
+   "level": 1
+  },
+  {
+   "id": "r1228-05",
+   "lesson": "review-2026-12-28",
+   "type": "fix",
+   "topic": "surprising vs surprised",
+   "wrong": "The price surprise more surprise than the design.",
+   "answer": "The price was more surprising than the design.",
+   "accept": [],
+   "distractors": [
+    "The price was more surprised than the design.",
+    "The price was more surprise than the design.",
+    "The price was most surprising than the design."
+   ],
+   "ko": "디자인보다 가격이 더 놀라웠어.",
+   "tip": "사물은 surprising, 사람은 surprised (TOP7 #5)",
+   "level": 1
+  },
+  {
+   "id": "r1228-06",
+   "lesson": "review-2026-12-28",
+   "type": "pattern",
+   "topic": "prefer A to B — B보다 A를 더 좋아하다",
+   "sentence": "My daughter prefers the pool {{to}} the beach.",
+   "accept": [
+    "over"
+   ],
+   "ko": "딸은 해변보다 수영장을 더 좋아해.",
+   "tip": "prefer A to B (than ✕) (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1228-07",
+   "lesson": "review-2026-12-28",
+   "type": "pattern",
+   "topic": "whether to + 동사원형 — ~할지 말지",
+   "sentence": "I'm not sure {{whether to take}} the job.",
+   "accept": [
+    "whether to accept"
+   ],
+   "ko": "그 일자리를 받아들일지 말지 잘 모르겠어.",
+   "tip": "whether to + 동사원형: ~할지 말지",
+   "level": 1
+  },
+  {
+   "id": "r1228-08",
+   "lesson": "review-2026-12-28",
+   "type": "pattern",
+   "topic": "over lunch — 점심 먹으면서",
+   "sentence": "It's a long story. I'll tell you {{over}} lunch.",
+   "accept": [],
+   "ko": "얘기하자면 길어. 점심 먹으면서 말해 줄게.",
+   "tip": "over lunch = 점심을 먹으면서 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1228-09",
+   "lesson": "review-2026-12-28",
+   "type": "pattern",
+   "topic": "still haven't p.p. — 아직 ~ 안 했다",
+   "sentence": "I still {{haven't packed}} for Phuket, so I need to hurry.",
+   "accept": [
+    "have not packed"
+   ],
+   "ko": "아직 푸껫 여행 짐을 안 싸서 서둘러야 해.",
+   "tip": "still haven't + p.p.: 아직 ~하지 않았다",
+   "level": 2
+  },
+  {
+   "id": "r1228-10",
+   "lesson": "review-2026-12-28",
+   "type": "pattern",
+   "topic": "be proud of — ~을 자랑스러워하다",
+   "sentence": "I worked hard on my English this year, and I'm proud {{of}} it.",
+   "accept": [],
+   "ko": "올해 영어를 열심히 했고, 그게 자랑스러워.",
+   "tip": "이번 주의 한 문장 · be proud of (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1228-11",
+   "lesson": "review-2026-12-28",
+   "type": "cloze",
+   "topic": "pay off — 결실을 맺다",
+   "sentence": "I prepared for weeks, but it didn't {{pay off}}.",
+   "accept": [],
+   "ko": "몇 주 동안 준비했지만 성과가 없었어.",
+   "tip": "사람이 아니라 준비한 것(it)이 pay off",
+   "level": 1
+  },
+  {
+   "id": "r1228-12",
+   "lesson": "review-2026-12-28",
+   "type": "cloze",
+   "topic": "talk it out — 대화로 풀다",
+   "sentence": "My wife and I always {{talk it out}} after an argument.",
+   "accept": [],
+   "ko": "아내와 나는 다투고 나면 항상 대화로 풀어.",
+   "tip": "talk it out: 대화로 문제를 풀다",
+   "level": 1
+  },
+  {
+   "id": "r1228-13",
+   "lesson": "review-2026-12-28",
+   "type": "cloze",
+   "topic": "get over — (병이) 낫다",
+   "sentence": "It took me a week to {{get over}} my cold.",
+   "accept": [],
+   "ko": "감기가 낫는 데 일주일 걸렸어.",
+   "tip": "get over + 병: 낫다, 회복하다",
+   "level": 1
+  },
+  {
+   "id": "r1228-14",
+   "lesson": "review-2026-12-28",
+   "type": "cloze",
+   "topic": "move on — 다음으로 넘어가다",
+   "sentence": "Let's {{move on}} to the next topic.",
+   "accept": [],
+   "ko": "다음 주제로 넘어가자.",
+   "tip": "move on to + 다음 것: ~로 넘어가다",
+   "level": 1
+  },
+  {
+   "id": "r1228-15",
+   "lesson": "review-2026-12-28",
+   "type": "cloze",
+   "topic": "anything special — 특별한 것",
+   "sentence": "How was your Christmas, Aartie? Did you do {{anything special}}?",
+   "accept": [],
+   "ko": "크리스마스 어떻게 보냈어요, Aartie? 특별한 거 했어요?",
+   "tip": "수업 스몰토크 · anything + 형용사 순서",
    "level": 2
   }
  ]
