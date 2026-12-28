@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-28",
+ "syncedAt": "2026-12-29",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -507,6 +507,18 @@
     "12/22 수업 새 문장: pay off · the problem · surprising (TOP7 #5) · prefers A to B",
     "talk it out · get over · move on",
     "수업 스몰토크 (haven't packed · anything special)"
+   ]
+  },
+  {
+   "id": "review-2026-12-29",
+   "title": "AI 복습 학습지 12/29",
+   "kind": "review",
+   "fileId": "15Cpl10jrEq8U5Lt2qwnGsmPgZe1fQGOy",
+   "topics": [
+    "4주 전 복습: 12/2 (isn't famous · it depends on how ~ · overlap · electric · always dreamed of · peak season)",
+    "감정 -ed vs -ing (TOP7 #5)",
+    "다이어리 12/28 교정: interesting to · imagination · take place · over the last holiday",
+    "come up with · be into"
    ]
   }
  ],
@@ -4862,7 +4874,7 @@
   },
   {
    "id": "r1203-04",
-   "lesson": "review-2026-12-03",
+   "lesson": "review-2026-12-29",
    "type": "fix",
    "topic": "electric vs electronic",
    "wrong": "I don't like electronic cars.",
@@ -5261,7 +5273,7 @@
   },
   {
    "id": "r1207-05",
-   "lesson": "review-2026-12-14",
+   "lesson": "review-2026-12-29",
    "type": "fix",
    "topic": "형용사 부정 (isn't)",
    "wrong": "Full Swing didn't famous in Korea.",
@@ -5280,7 +5292,7 @@
   },
   {
    "id": "r1207-06",
-   "lesson": "review-2026-12-14",
+   "lesson": "review-2026-12-29",
    "type": "fix",
    "topic": "It depends on how ~ it is",
    "wrong": "Depends on how important.",
@@ -5641,7 +5653,7 @@
   },
   {
    "id": "r1208-09",
-   "lesson": "review-2026-12-08",
+   "lesson": "review-2026-12-29",
    "type": "fix",
    "topic": "impressed by",
    "wrong": "I was impressive the content.",
@@ -7019,7 +7031,7 @@
   },
   {
    "id": "r1214-01",
-   "lesson": "review-2026-12-14",
+   "lesson": "review-2026-12-29",
    "type": "fix",
    "topic": "it depends on how + 형용사 + 주어 + 동사",
    "wrong": "It depends on how expensive.",
@@ -11091,6 +11103,250 @@
    "ko": "크리스마스 어떻게 보냈어요, Aartie? 특별한 거 했어요?",
    "tip": "수업 스몰토크 · anything + 형용사 순서",
    "level": 2
+  },
+  {
+   "id": "r1229-01",
+   "lesson": "review-2026-12-29",
+   "type": "fix",
+   "topic": "interested vs interesting",
+   "wrong": "I'm very interesting in new AI tools.",
+   "answer": "I'm very interested in new AI tools.",
+   "accept": [
+    "I am very interested in new AI tools."
+   ],
+   "distractors": [
+    "I'm very interest in new AI tools.",
+    "I'm very interested on new AI tools.",
+    "I very interested in new AI tools."
+   ],
+   "ko": "새로운 AI 도구에 관심이 아주 많아.",
+   "tip": "내가 느끼는 감정은 -ed: interested in + 명사 (TOP7 #5)",
+   "level": 1
+  },
+  {
+   "id": "r1229-02",
+   "lesson": "review-2026-12-29",
+   "type": "fix",
+   "topic": "shocked vs shocking",
+   "wrong": "I was very shocking by the hotel prices in Phuket.",
+   "answer": "I was very shocked by the hotel prices in Phuket.",
+   "accept": [],
+   "distractors": [
+    "I was very shock by the hotel prices in Phuket.",
+    "I very shocked by the hotel prices in Phuket.",
+    "I was very shocked of the hotel prices in Phuket."
+   ],
+   "ko": "푸껫 호텔 가격에 정말 충격받았어.",
+   "tip": "내가 충격을 받은 것 → shocked by (TOP7 #5)",
+   "level": 1
+  },
+  {
+   "id": "r1229-03",
+   "lesson": "review-2026-12-29",
+   "type": "fix",
+   "topic": "impressed vs impressive",
+   "wrong": "I was very impressive by the movie.",
+   "answer": "I was very impressed by the movie.",
+   "accept": [],
+   "distractors": [
+    "I was very impressing by the movie.",
+    "I was very impressed of the movie.",
+    "I very impressed by the movie."
+   ],
+   "ko": "그 영화에 아주 깊은 인상을 받았어.",
+   "tip": "내가 느끼는 감정은 -ed: impressed by (TOP7 #5)",
+   "level": 1
+  },
+  {
+   "id": "r1229-04",
+   "lesson": "review-2026-12-29",
+   "type": "fix",
+   "topic": "overlap은 동사",
+   "wrong": "The two meetings are overlap.",
+   "answer": "The two meetings overlap.",
+   "accept": [],
+   "distractors": [
+    "The two meetings overlaps.",
+    "The two meetings are overlaps.",
+    "The two meetings is overlap."
+   ],
+   "ko": "회의 두 개가 겹쳐.",
+   "tip": "overlap은 동사라 are를 붙이지 않음 (TOP7 #1)",
+   "level": 1
+  },
+  {
+   "id": "r1229-05",
+   "lesson": "review-2026-12-29",
+   "type": "fix",
+   "topic": "interesting to + 사람",
+   "wrong": "The story is interesting as me.",
+   "answer": "The story is interesting to me.",
+   "accept": [
+    "The story is really interesting to me."
+   ],
+   "distractors": [
+    "The story is interested to me.",
+    "The story is interesting at me.",
+    "The story interesting to me."
+   ],
+   "ko": "그 이야기는 나한테 흥미로워.",
+   "tip": "interesting to + 사람: ~에게 흥미롭다 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1229-06",
+   "lesson": "review-2026-12-29",
+   "type": "fix",
+   "topic": "imagine vs imagination",
+   "wrong": "They had a amazing imagine.",
+   "answer": "They had an amazing imagination.",
+   "accept": [
+    "They have such an amazing imagination.",
+    "They had such an amazing imagination."
+   ],
+   "distractors": [
+    "They had an amazing imagine.",
+    "They had a amazing imagination.",
+    "They had an amazing imagining."
+   ],
+   "ko": "그들은 상상력이 놀라웠어.",
+   "tip": "imagine은 동사, imagination은 명사 · 모음 소리 앞에는 an",
+   "level": 1
+  },
+  {
+   "id": "r1229-07",
+   "lesson": "review-2026-12-29",
+   "type": "fix",
+   "topic": "take place — (이야기의) 배경이 ~이다",
+   "wrong": "The story is before the Lord of Ring.",
+   "answer": "The story takes place before The Lord of the Rings.",
+   "accept": [
+    "It takes place before The Lord of the Rings."
+   ],
+   "distractors": [
+    "The story take place before The Lord of the Rings.",
+    "The story is take place before The Lord of the Rings.",
+    "The story takes placed before The Lord of the Rings."
+   ],
+   "ko": "그 이야기는 〈반지의 제왕〉보다 앞선 시대를 배경으로 해.",
+   "tip": "take place: 이야기의 시간·장소 배경이 ~이다",
+   "level": 1
+  },
+  {
+   "id": "r1229-08",
+   "lesson": "review-2026-12-29",
+   "type": "fix",
+   "topic": "over the last holiday — 지난 연휴 동안",
+   "wrong": "I watched movies last holidays.",
+   "answer": "I watched movies over the last holiday.",
+   "accept": [
+    "I watched several movies over the last holiday."
+   ],
+   "distractors": [
+    "I watched movies at last holiday.",
+    "I watched movies over last the holiday.",
+    "I was watched movies over the last holiday."
+   ],
+   "ko": "지난 연휴에 영화를 봤어.",
+   "tip": "over the last holiday: 지난 연휴 동안 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1229-09",
+   "lesson": "review-2026-12-29",
+   "type": "pattern",
+   "topic": "형용사 부정 (과거)",
+   "sentence": "I {{wasn't}} ready for that question.",
+   "accept": [
+    "was not"
+   ],
+   "ko": "그 질문에는 준비가 안 돼 있었어.",
+   "tip": "ready는 형용사 → be동사로 부정 (didn't ready ✕)",
+   "level": 1
+  },
+  {
+   "id": "r1229-10",
+   "lesson": "review-2026-12-29",
+   "type": "pattern",
+   "topic": "It depends on how + 형용사 + 주어 + 동사",
+   "sentence": "It depends on how cold {{it is}} tomorrow.",
+   "accept": [
+    "it will be",
+    "it'll be"
+   ],
+   "ko": "내일 얼마나 추운지에 달렸어.",
+   "tip": "how + 형용사 뒤에 주어 + 동사(it is)까지 말하기",
+   "level": 1
+  },
+  {
+   "id": "r1229-11",
+   "lesson": "review-2026-12-29",
+   "type": "pattern",
+   "topic": "overlap with — ~와 겹치다",
+   "sentence": "The workshop {{overlaps with}} my daughter's school event.",
+   "accept": [],
+   "ko": "워크숍이 딸 학교 행사와 겹쳐.",
+   "tip": "overlap은 동사(is ✕) · 주어가 하나 → overlaps (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1229-12",
+   "lesson": "review-2026-12-29",
+   "type": "pattern",
+   "topic": "dream of + -ing",
+   "sentence": "I've always dreamed of {{seeing}} the northern lights.",
+   "accept": [
+    "watching"
+   ],
+   "ko": "늘 오로라를 보는 걸 꿈꿔 왔어.",
+   "tip": "dream of + -ing · always는 dreamed 앞에",
+   "level": 1
+  },
+  {
+   "id": "r1229-13",
+   "lesson": "review-2026-12-29",
+   "type": "pattern",
+   "topic": "bored vs boring",
+   "sentence": "The meeting was boring, so everyone looked {{bored}}.",
+   "accept": [],
+   "ko": "회의가 지루해서 모두 지루해 보였어.",
+   "tip": "지루하게 만드는 것은 boring, 지루함을 느끼는 사람은 bored (TOP7 #5)",
+   "level": 1
+  },
+  {
+   "id": "r1229-14",
+   "lesson": "review-2026-12-29",
+   "type": "cloze",
+   "topic": "come up with — 생각해 내다",
+   "sentence": "We need to {{come up with}} a better plan.",
+   "accept": [],
+   "ko": "더 나은 계획을 생각해 내야 해.",
+   "tip": "come up with: (아이디어·계획을) 생각해 내다",
+   "level": 1
+  },
+  {
+   "id": "r1229-15",
+   "lesson": "review-2026-12-29",
+   "type": "cloze",
+   "topic": "be into — ~에 푹 빠져 있다",
+   "sentence": "I'm really {{into}} The Lord of the Rings these days.",
+   "accept": [],
+   "ko": "요즘 〈반지의 제왕〉에 푹 빠져 있어.",
+   "tip": "오늘의 문장 · be into + 명사: ~에 푹 빠져 있다",
+   "level": 1
+  },
+  {
+   "id": "r1229-16",
+   "lesson": "review-2026-12-29",
+   "type": "cloze",
+   "topic": "peak season — 성수기",
+   "sentence": "It's {{peak season}}, so the airport will be crowded.",
+   "accept": [
+    "high season"
+   ],
+   "ko": "성수기라 공항이 붐빌 거야.",
+   "tip": "peak season: 성수기",
+   "level": 1
   }
  ]
 }
