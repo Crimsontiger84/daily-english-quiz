@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-29",
+ "syncedAt": "2026-12-30",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -519,6 +519,30 @@
     "감정 -ed vs -ing (TOP7 #5)",
     "다이어리 12/28 교정: interesting to · imagination · take place · over the last holiday",
     "come up with · be into"
+   ]
+  },
+  {
+   "id": "2026-12-29",
+   "title": "Aartie 수업 12/29 (#20)",
+   "kind": "class",
+   "fileId": "1KVn8YAn3lVAWqK_AGs6o2lGDEAIeOcJb",
+   "topics": [
+    "It's a hassle to + 동사원형",
+    "keep my conscience clean",
+    "크리스마스트리 먹는 염소 기사 어휘",
+    "The Museum of My Life (2026 회고 · 2027 계획)"
+   ]
+  },
+  {
+   "id": "review-2026-12-30",
+   "title": "AI 복습 학습지 12/30",
+   "kind": "review",
+   "fileId": "12q0UQ6u9r8eQusbeCHPR1EFnQyIjyEqG",
+   "topics": [
+    "수업 전 워밍업: 12/22 실수 → 새 문장 (nervously · while + -ing · years old · 복수)",
+    "3인칭 -s (TOP7 #4)",
+    "value for money · few / a few",
+    "푸껫 여행 전 스몰토크 (for · Which do you like better · when I get back)"
    ]
   }
  ],
@@ -9532,7 +9556,7 @@
   },
   {
    "id": "r1223-05",
-   "lesson": "review-2026-12-23",
+   "lesson": "review-2026-12-30",
    "type": "pattern",
    "topic": "few — 거의 없는",
    "sentence": "It's a very hard question. {{Few}} people know the answer.",
@@ -11346,6 +11370,459 @@
    ],
    "ko": "성수기라 공항이 붐빌 거야.",
    "tip": "peak season: 성수기",
+   "level": 1
+  },
+  {
+   "id": "c1229-01",
+   "lesson": "2026-12-29",
+   "type": "pattern",
+   "topic": "It's a hassle to + 동사원형 — ~하는 것은 번거롭다",
+   "sentence": "It's a hassle {{to find}} parking in Seoul.",
+   "accept": [],
+   "ko": "서울에서 주차할 곳을 찾는 건 번거로워.",
+   "tip": "It's a hassle 뒤에는 to + 동사원형 · find parking: 주차할 곳을 찾다",
+   "level": 2
+  },
+  {
+   "id": "c1229-02",
+   "lesson": "2026-12-29",
+   "type": "pattern",
+   "topic": "It's a hassle to + 동사원형 — ~하는 것은 번거롭다",
+   "sentence": "It's a hassle {{to cook}} for one person.",
+   "accept": [],
+   "ko": "1인분을 요리하는 건 번거로워.",
+   "tip": "It's a hassle 뒤에는 to + 동사원형",
+   "level": 2
+  },
+  {
+   "id": "c1229-03",
+   "lesson": "2026-12-29",
+   "type": "cloze",
+   "topic": "a hassle — 번거로운 일",
+   "sentence": "It's {{a hassle}} to return something you bought online.",
+   "accept": [],
+   "ko": "온라인으로 산 물건을 반품하는 건 번거로워.",
+   "tip": "a hassle: 번거롭고 귀찮은 일",
+   "level": 2
+  },
+  {
+   "id": "c1229-04",
+   "lesson": "2026-12-29",
+   "type": "cloze",
+   "topic": "get rid of — 없애다, 처분하다",
+   "sentence": "It's a hassle to {{get rid of}} old furniture.",
+   "accept": [
+    "throw away",
+    "throw out"
+   ],
+   "ko": "오래된 가구를 처분하는 건 번거로워.",
+   "tip": "get rid of: ~을 없애다, 처분하다",
+   "level": 2
+  },
+  {
+   "id": "c1229-05",
+   "lesson": "2026-12-29",
+   "type": "cloze",
+   "topic": "keep one's conscience clean — 양심에 거리낌 없이 행동하다",
+   "sentence": "I always recycle to {{keep my conscience clean}}.",
+   "accept": [],
+   "ko": "나는 양심에 거리낌이 없도록 항상 재활용을 해.",
+   "tip": "conscience: 양심 · keep + 목적어 + 형용사",
+   "level": 2
+  },
+  {
+   "id": "c1229-06",
+   "lesson": "2026-12-29",
+   "type": "pattern",
+   "topic": "to + 동사원형 — ~하기 위해",
+   "sentence": "I donated my old clothes {{to keep}} my conscience clean.",
+   "accept": [
+    "in order to keep",
+    "so as to keep"
+   ],
+   "ko": "양심에 거리낌이 없도록 헌 옷을 기부했어.",
+   "tip": "목적(~하기 위해)은 to + 동사원형",
+   "level": 2
+  },
+  {
+   "id": "c1229-07",
+   "lesson": "2026-12-29",
+   "type": "pattern",
+   "topic": "avoid + -ing — ~하는 것을 피하다",
+   "sentence": "I avoid {{wasting}} food to keep my conscience clean.",
+   "accept": [],
+   "ko": "양심에 거리낌이 없도록 음식을 낭비하지 않으려고 해.",
+   "tip": "avoid 뒤에는 -ing (to waste ✕)",
+   "level": 2
+  },
+  {
+   "id": "c1229-08",
+   "lesson": "2026-12-29",
+   "type": "pattern",
+   "topic": "even though — 비록 ~이지만",
+   "sentence": "I helped my coworker {{even though}} I was busy.",
+   "accept": [
+    "although",
+    "though"
+   ],
+   "ko": "바빴지만 동료를 도와줬어.",
+   "tip": "even though + 주어 + 동사: 비록 ~이지만",
+   "level": 2
+  },
+  {
+   "id": "c1229-09",
+   "lesson": "2026-12-29",
+   "type": "cloze",
+   "topic": "end up — 결국 ~하게 되다",
+   "sentence": "Every year, millions of Christmas trees {{end up}} in landfills.",
+   "accept": [],
+   "ko": "매년 크리스마스트리 수백만 그루가 결국 쓰레기 매립지로 가.",
+   "tip": "end up in + 장소: 결국 ~에 가게 되다 · landfill: 쓰레기 매립지",
+   "level": 2
+  },
+  {
+   "id": "c1229-10",
+   "lesson": "2026-12-29",
+   "type": "cloze",
+   "topic": "free of — ~이 없는",
+   "sentence": "Donated trees must be {{free of}} decorations.",
+   "accept": [
+    "free from"
+   ],
+   "ko": "기증하는 트리에는 장식이 없어야 해.",
+   "tip": "free of: ~이 없는 · decoration-free: 장식이 없는",
+   "level": 3
+  },
+  {
+   "id": "c1229-11",
+   "lesson": "2026-12-29",
+   "type": "cloze",
+   "topic": "packed with — ~이 가득한",
+   "sentence": "They are a nutritious snack for the goats, {{packed with}} vitamins A and C.",
+   "accept": [
+    "full of",
+    "loaded with"
+   ],
+   "ko": "그것은 비타민 A와 C가 가득한, 염소들의 영양 간식이야.",
+   "tip": "packed with: ~이 가득 들어 있는",
+   "level": 3
+  },
+  {
+   "id": "c1229-12",
+   "lesson": "2026-12-29",
+   "type": "cloze",
+   "topic": "dump — 버리다",
+   "sentence": "Americans {{dump}} nearly 15 million Christmas trees in landfills every year.",
+   "accept": [
+    "throw away"
+   ],
+   "ko": "미국인들은 매년 크리스마스트리 약 1,500만 그루를 매립지에 버려.",
+   "tip": "dump: (쓰레기를) 버리다",
+   "level": 3
+  },
+  {
+   "id": "c1229-13",
+   "lesson": "2026-12-29",
+   "type": "cloze",
+   "topic": "eco-friendly — 친환경적인",
+   "sentence": "This farm has an {{eco-friendly}} solution for old Christmas trees.",
+   "accept": [
+    "environmentally friendly"
+   ],
+   "ko": "이 농장에는 헌 크리스마스트리를 처리하는 친환경적인 방법이 있어.",
+   "tip": "eco-friendly: 친환경적인",
+   "level": 3
+  },
+  {
+   "id": "c1229-14",
+   "lesson": "2026-12-29",
+   "type": "cloze",
+   "topic": "a waste of — ~의 낭비",
+   "sentence": "For the goats, that's {{a waste of}} a good meal.",
+   "accept": [],
+   "ko": "염소들에게 그건 좋은 먹이를 낭비하는 거야.",
+   "tip": "a waste of + 명사: ~을 낭비하는 것",
+   "level": 2
+  },
+  {
+   "id": "c1229-15",
+   "lesson": "2026-12-29",
+   "type": "pattern",
+   "topic": "help + 목적어 + (to) 동사원형",
+   "sentence": "The trees help the goats {{avoid}} parasites.",
+   "accept": [
+    "to avoid"
+   ],
+   "ko": "그 나무들은 염소들이 기생충을 피하게 도와줘.",
+   "tip": "help + 목적어 + (to) 동사원형 (avoiding ✕)",
+   "level": 2
+  },
+  {
+   "id": "c1229-16",
+   "lesson": "2026-12-29",
+   "type": "pattern",
+   "topic": "want to + 동사원형 (현재완료)",
+   "sentence": "Is there something you have always wanted {{to do}} but haven't done yet?",
+   "accept": [
+    "to try"
+   ],
+   "ko": "늘 하고 싶었지만 아직 못 해 본 일이 있어?",
+   "tip": "have always wanted to + 동사원형: 늘 ~하고 싶었다",
+   "level": 2
+  },
+  {
+   "id": "c1229-17",
+   "lesson": "2026-12-29",
+   "type": "cloze",
+   "topic": "compared to — ~와 비교해서",
+   "sentence": "How have you changed {{compared to}} last year?",
+   "accept": [
+    "compared with"
+   ],
+   "ko": "작년과 비교해서 넌 어떻게 달라졌어?",
+   "tip": "compared to: ~와 비교해서",
+   "level": 2
+  },
+  {
+   "id": "r1230-01",
+   "lesson": "review-2026-12-30",
+   "type": "fix",
+   "topic": "nervously — 긴장하며",
+   "wrong": "She spoke with nervous at first, but she did a great job.",
+   "answer": "She spoke nervously at first, but she did a great job.",
+   "accept": [],
+   "distractors": [
+    "She spoke with nervously at first, but she did a great job.",
+    "She spoke nervousness at first, but she did a great job.",
+    "She was spoke nervously at first, but she did a great job."
+   ],
+   "ko": "그녀는 처음엔 긴장한 채 말했지만 아주 잘 해냈어.",
+   "tip": "동사를 꾸밀 때는 부사(nervously) · with 뒤에는 형용사가 아니라 명사(with fear)",
+   "level": 1
+  },
+  {
+   "id": "r1230-02",
+   "lesson": "review-2026-12-30",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "My brother always go to the same driving range.",
+   "answer": "My brother always goes to the same driving range.",
+   "accept": [],
+   "distractors": [
+    "My brother is always go to the same driving range.",
+    "My brother always going to the same driving range.",
+    "My brother always goes the same driving range."
+   ],
+   "ko": "우리 형은 항상 같은 연습장에 가.",
+   "tip": "he/she/it 주어 → goes (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1230-03",
+   "lesson": "review-2026-12-30",
+   "type": "fix",
+   "topic": "while + -ing — ~하면서",
+   "wrong": "I'm going to read during waiting for our flight.",
+   "answer": "I'm going to read while waiting for our flight.",
+   "accept": [
+    "I am going to read while waiting for our flight.",
+    "I'm going to read while I'm waiting for our flight."
+   ],
+   "distractors": [
+    "I'm going to read while wait for our flight.",
+    "I'm going to read while to wait for our flight.",
+    "I'm going to reading while waiting for our flight."
+   ],
+   "ko": "비행기를 기다리면서 책을 읽을 거야.",
+   "tip": "동시에 하는 두 가지 일 = while + -ing (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1230-04",
+   "lesson": "review-2026-12-30",
+   "type": "fix",
+   "topic": "종류 전체는 복수",
+   "wrong": "My daughter loves elephant.",
+   "answer": "My daughter loves elephants.",
+   "accept": [],
+   "distractors": [
+    "My daughter loves an elephants.",
+    "My daughter loves many elephant.",
+    "My daughter love elephants."
+   ],
+   "ko": "우리 딸은 코끼리를 정말 좋아해.",
+   "tip": "종류 전체를 좋아할 때는 복수(elephants)",
+   "level": 1
+  },
+  {
+   "id": "r1230-05",
+   "lesson": "review-2026-12-30",
+   "type": "fix",
+   "topic": "나이는 years old",
+   "wrong": "My mother is seventy years, and she's still very active.",
+   "answer": "My mother is seventy years old, and she's still very active.",
+   "accept": [
+    "My mother is seventy, and she's still very active."
+   ],
+   "distractors": [
+    "My mother is seventy year old, and she's still very active.",
+    "My mother has seventy years old, and she's still very active.",
+    "My mother is seventy old, and she's still very active."
+   ],
+   "ko": "우리 어머니는 일흔이신데 여전히 아주 활동적이셔.",
+   "tip": "나이는 years old까지 말하거나 숫자만 (She is seventy)",
+   "level": 1
+  },
+  {
+   "id": "r1230-06",
+   "lesson": "review-2026-12-30",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "She want a new swimsuit for the trip.",
+   "answer": "She wants a new swimsuit for the trip.",
+   "accept": [],
+   "distractors": [
+    "She is want a new swimsuit for the trip.",
+    "She wanting a new swimsuit for the trip.",
+    "She wants new swimsuit for the trip."
+   ],
+   "ko": "딸은 여행 때 입을 새 수영복을 갖고 싶어 해.",
+   "tip": "she 주어 → wants (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1230-07",
+   "lesson": "review-2026-12-30",
+   "type": "fix",
+   "topic": "3인칭 -s",
+   "wrong": "My mother want a window seat.",
+   "answer": "My mother wants a window seat.",
+   "accept": [],
+   "distractors": [
+    "My mother is want a window seat.",
+    "My mother wanting a window seat.",
+    "My mother wants window seat."
+   ],
+   "ko": "우리 어머니는 창가 자리를 원하셔.",
+   "tip": "한 사람 주어 → wants (TOP7 #4)",
+   "level": 1
+  },
+  {
+   "id": "r1230-08",
+   "lesson": "review-2026-12-30",
+   "type": "pattern",
+   "topic": "few — 거의 없는",
+   "sentence": "{{Few}} shops are open on New Year's Day.",
+   "accept": [
+    "Very few"
+   ],
+   "ko": "새해 첫날에 문을 여는 가게는 거의 없어.",
+   "tip": "few(거의 없는, 부정) ↔ a few(조금 있는, 긍정)",
+   "level": 1
+  },
+  {
+   "id": "r1230-09",
+   "lesson": "review-2026-12-30",
+   "type": "pattern",
+   "topic": "a few — 조금 있는",
+   "sentence": "I just need {{a few}} more minutes.",
+   "accept": [],
+   "ko": "몇 분만 더 있으면 돼.",
+   "tip": "a few(조금 있는, 긍정) ↔ few(거의 없는, 부정)",
+   "level": 1
+  },
+  {
+   "id": "r1230-10",
+   "lesson": "review-2026-12-30",
+   "type": "pattern",
+   "topic": "while + -ing — ~하면서",
+   "sentence": "I listen to English {{while exercising}}.",
+   "accept": [
+    "while I'm exercising",
+    "while I exercise",
+    "while I am exercising",
+    "while working out"
+   ],
+   "ko": "나는 운동하면서 영어를 들어.",
+   "tip": "~하면서 = while + -ing (during ✕) (TOP7 #7)",
+   "level": 1
+  },
+  {
+   "id": "r1230-11",
+   "lesson": "review-2026-12-30",
+   "type": "pattern",
+   "topic": "when + 현재형 — ~하면",
+   "sentence": "I'll tell you all about it when I {{get back}}.",
+   "accept": [
+    "come back",
+    "return",
+    "am back"
+   ],
+   "ko": "돌아오면 전부 얘기해 줄게.",
+   "tip": "오늘의 문장 · 미래 일이라도 when 뒤에는 현재형 (will ✕)",
+   "level": 1
+  },
+  {
+   "id": "r1230-12",
+   "lesson": "review-2026-12-30",
+   "type": "pattern",
+   "topic": "for + 이유·행사",
+   "sentence": "We're flying to Phuket tomorrow {{for}} my mother's seventieth birthday.",
+   "accept": [
+    "to celebrate"
+   ],
+   "ko": "어머니 칠순을 맞아 내일 푸껫에 가.",
+   "tip": "for + 이유·행사: ~을 맞아, ~ 때문에 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1230-13",
+   "lesson": "review-2026-12-30",
+   "type": "pattern",
+   "topic": "Which do you like better, A or B?",
+   "sentence": "Which do you like {{better}}, the books or the movies?",
+   "accept": [
+    "more"
+   ],
+   "ko": "책이랑 영화 중에 어느 쪽이 더 좋아?",
+   "tip": "둘 중 하나를 고를 때: Which do you like better, A or B?",
+   "level": 1
+  },
+  {
+   "id": "r1230-14",
+   "lesson": "review-2026-12-30",
+   "type": "pattern",
+   "topic": "plans for — ~ 계획",
+   "sentence": "Do you have any plans {{for}} New Year's Eve?",
+   "accept": [
+    "on"
+   ],
+   "ko": "새해 전날에 무슨 계획 있어요?",
+   "tip": "수업 스몰토크 · plans for + 날·행사 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1230-15",
+   "lesson": "review-2026-12-30",
+   "type": "pattern",
+   "topic": "Have you + p.p.? — ~해 봤어?",
+   "sentence": "I'm reading The Silmarillion these days. {{Have you read}} it?",
+   "accept": [
+    "Have you ever read"
+   ],
+   "ko": "요즘 〈실마릴리온〉을 읽고 있어. 읽어 봤어?",
+   "tip": "경험을 물을 때 Have you + p.p. · read의 p.p.도 read",
+   "level": 1
+  },
+  {
+   "id": "r1230-16",
+   "lesson": "review-2026-12-30",
+   "type": "cloze",
+   "topic": "value for money — 가성비",
+   "sentence": "The hotel breakfast is great {{value for money}}.",
+   "accept": [],
+   "ko": "그 호텔 조식은 가성비가 아주 좋아.",
+   "tip": "great/good value for money: 가성비가 좋은",
    "level": 1
   }
  ]
