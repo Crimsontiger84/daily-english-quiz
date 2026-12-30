@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-30",
+ "syncedAt": "2026-12-31",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -543,6 +543,18 @@
     "3인칭 -s (TOP7 #4)",
     "value for money · few / a few",
     "푸껫 여행 전 스몰토크 (for · Which do you like better · when I get back)"
+   ]
+  },
+  {
+   "id": "review-2026-12-31",
+   "title": "AI 복습 학습지 12/31",
+   "kind": "review",
+   "fileId": "1ts320zO9MFtDDkKavvM7sdJL0ztAqufP",
+   "topics": [
+    "12/29 수업 복습: It's a hassle to · keep my conscience clean · I found out that",
+    "impressive vs impressed (TOP7 #5) · good at (TOP7 #2)",
+    "permit · publish · receive A from B",
+    "기사 어휘: end up in · get rid of · greener · litter"
    ]
   }
  ],
@@ -11374,14 +11386,14 @@
   },
   {
    "id": "c1229-01",
-   "lesson": "2026-12-29",
+   "lesson": "review-2026-12-31",
    "type": "pattern",
    "topic": "It's a hassle to + 동사원형 — ~하는 것은 번거롭다",
    "sentence": "It's a hassle {{to find}} parking in Seoul.",
    "accept": [],
    "ko": "서울에서 주차할 곳을 찾는 건 번거로워.",
    "tip": "It's a hassle 뒤에는 to + 동사원형 · find parking: 주차할 곳을 찾다",
-   "level": 2
+   "level": 1
   },
   {
    "id": "c1229-02",
@@ -11396,14 +11408,14 @@
   },
   {
    "id": "c1229-03",
-   "lesson": "2026-12-29",
+   "lesson": "review-2026-12-31",
    "type": "cloze",
    "topic": "a hassle — 번거로운 일",
    "sentence": "It's {{a hassle}} to return something you bought online.",
    "accept": [],
    "ko": "온라인으로 산 물건을 반품하는 건 번거로워.",
    "tip": "a hassle: 번거롭고 귀찮은 일",
-   "level": 2
+   "level": 1
   },
   {
    "id": "c1229-04",
@@ -11824,6 +11836,386 @@
    "ko": "그 호텔 조식은 가성비가 아주 좋아.",
    "tip": "great/good value for money: 가성비가 좋은",
    "level": 1
+  },
+  {
+   "id": "m1229-01",
+   "lesson": "2026-12-29",
+   "type": "fix",
+   "topic": "과거시제 · publish — 출판하다",
+   "wrong": "Tolkien write The Silmarillion, but not released.",
+   "answer": "Tolkien wrote The Silmarillion, but he couldn't publish it.",
+   "accept": [
+    "Tolkien wrote The Silmarillion, but he could not publish it."
+   ],
+   "distractors": [
+    "Tolkien writed The Silmarillion, but he couldn't publish it.",
+    "Tolkien was wrote The Silmarillion, but he couldn't publish it.",
+    "Tolkien wrote The Silmarillion, but he couldn't published it."
+   ],
+   "ko": "톨킨은 〈실마릴리온〉을 썼지만 출판하지는 못했어.",
+   "tip": "write의 과거는 wrote (TOP7 #3) · 책을 내다 = publish",
+   "level": 1
+  },
+  {
+   "id": "m1229-02",
+   "lesson": "2026-12-29",
+   "type": "fix",
+   "topic": "간접의문문 — how + 주어 + 동사",
+   "wrong": "The series showed how is it make the orc.",
+   "answer": "The series showed how the orcs were made.",
+   "accept": [],
+   "distractors": [
+    "The series showed how were the orcs made.",
+    "The series showed how the orcs were make.",
+    "The series showed how the orcs made."
+   ],
+   "ko": "그 시리즈는 오크가 어떻게 만들어졌는지 보여 줬어.",
+   "tip": "문장 안의 how 뒤에는 주어 + 동사 순서 · 만들어지다 = be made",
+   "level": 1
+  },
+  {
+   "id": "m1229-03",
+   "lesson": "2026-12-29",
+   "type": "fix",
+   "topic": "permit — 허락하다",
+   "wrong": "The son didn't commit.",
+   "answer": "The son didn't permit a movie.",
+   "accept": [
+    "The son didn't allow a movie."
+   ],
+   "distractors": [
+    "The son didn't commit a movie.",
+    "The son didn't permitted a movie.",
+    "The son wasn't permit a movie."
+   ],
+   "ko": "아들은 영화화를 허락하지 않았어.",
+   "tip": "허락하다 = permit (commit ✕) · didn't + 동사원형",
+   "level": 1
+  },
+  {
+   "id": "m1229-04",
+   "lesson": "2026-12-29",
+   "type": "fix",
+   "topic": "impressive vs impressed",
+   "wrong": "I think very impressed.",
+   "answer": "I think it's very impressive.",
+   "accept": [
+    "I think it is very impressive.",
+    "I'm very impressed."
+   ],
+   "distractors": [
+    "I think it's very impressed.",
+    "I think it's very impress.",
+    "I think is very impressive."
+   ],
+   "ko": "아주 인상적인 것 같아.",
+   "tip": "감동을 주는 것 = impressive, 감동받은 사람 = impressed (TOP7 #5)",
+   "level": 1
+  },
+  {
+   "id": "m1229-05",
+   "lesson": "2026-12-29",
+   "type": "fix",
+   "topic": "can't + 동사 · receive A from B",
+   "wrong": "Maybe we can't the class because I didn't receive the human resource team.",
+   "answer": "Maybe we can't have the class, because I haven't received the guide from the HR team yet.",
+   "accept": [],
+   "distractors": [
+    "Maybe we can't the class, because I haven't received the guide from the HR team yet.",
+    "Maybe we can't have the class, because I haven't receive the guide from the HR team yet.",
+    "Maybe we can't have the class, because I haven't received the guide the HR team yet."
+   ],
+   "ko": "아직 인사팀에서 안내를 못 받아서 수업을 못 할지도 몰라.",
+   "tip": "can't 뒤에는 동사(have) · receive + 물건 + from + 사람",
+   "level": 1
+  },
+  {
+   "id": "m1229-06",
+   "lesson": "2026-12-29",
+   "type": "fix",
+   "topic": "use the crosswalk — 횡단보도로 건너다",
+   "wrong": "I walk the crosswalk. I'm not jaywalking.",
+   "answer": "I always use the crosswalk to keep my conscience clean.",
+   "accept": [],
+   "distractors": [
+    "I always walk the crosswalk to keep my conscience clean.",
+    "I always use the crosswalk to keeping my conscience clean.",
+    "I always using the crosswalk to keep my conscience clean."
+   ],
+   "ko": "나는 양심에 거리낌이 없도록 항상 횡단보도로 건너.",
+   "tip": "횡단보도로 건너다 = use the crosswalk · 무단횡단하다 = jaywalk",
+   "level": 1
+  },
+  {
+   "id": "m1229-07",
+   "lesson": "2026-12-29",
+   "type": "fix",
+   "topic": "count — 세다 · 과거시제",
+   "wrong": "I read 56 books, but I give up both numbering.",
+   "answer": "I read 56 books, but I didn't count the books that I didn't finish.",
+   "accept": [
+    "I read 56 books, but I didn't count the books I didn't finish."
+   ],
+   "distractors": [
+    "I read 56 books, but I didn't counted the books that I didn't finish.",
+    "I read 56 books, but I wasn't count the books that I didn't finish.",
+    "I read 56 book, but I didn't count the books that I didn't finish."
+   ],
+   "ko": "56권을 읽었는데, 다 못 읽은 책은 세지 않았어.",
+   "tip": "수를 세다 = count · 과거 부정은 didn't + 동사원형 (TOP7 #3)",
+   "level": 1
+  },
+  {
+   "id": "m1229-08",
+   "lesson": "2026-12-29",
+   "type": "fix",
+   "topic": "find out — 알게 되다",
+   "wrong": "I satisfied why I know why the book is famous.",
+   "answer": "I found out why the book is famous.",
+   "accept": [],
+   "distractors": [
+    "I found out why is the book famous.",
+    "I finded out why the book is famous.",
+    "I was found out why the book is famous."
+   ],
+   "ko": "그 책이 왜 유명한지 알게 됐어.",
+   "tip": "새로 알게 됐다 = found out · why 뒤에는 주어 + 동사 순서",
+   "level": 1
+  },
+  {
+   "id": "m1229-09",
+   "lesson": "2026-12-29",
+   "type": "fix",
+   "topic": "good at + 명사",
+   "wrong": "Claude is very good analysis, but he can't design very well.",
+   "answer": "Claude is very good at analysis, but it can't design very well.",
+   "accept": [],
+   "distractors": [
+    "Claude is very good analysis, but it can't design very well.",
+    "Claude is very good to analysis, but it can't design very well.",
+    "Claude is very well at analysis, but it can't design very well."
+   ],
+   "ko": "Claude는 분석은 아주 잘하지만 디자인은 그다지 잘 못해.",
+   "tip": "good at + 명사: ~을 잘하는 (TOP7 #2) · AI는 he가 아니라 it",
+   "level": 1
+  },
+  {
+   "id": "m1229-10",
+   "lesson": "2026-12-29",
+   "type": "fix",
+   "topic": "과거 부정 didn't + 동사원형",
+   "wrong": "It can't help me, because it's for beginners.",
+   "answer": "It didn't help me, because it's for beginners.",
+   "accept": [
+    "It did not help me, because it's for beginners."
+   ],
+   "distractors": [
+    "It didn't helped me, because it's for beginners.",
+    "It wasn't help me, because it's for beginners.",
+    "It doesn't helped me, because it's for beginners."
+   ],
+   "ko": "(이미 읽어 봤는데) 초보자용이라 나한테는 도움이 안 됐어.",
+   "tip": "이미 읽은 책의 결과 → 과거 didn't (TOP7 #3)",
+   "level": 1
+  },
+  {
+   "id": "r1231-01",
+   "lesson": "review-2026-12-31",
+   "type": "fix",
+   "topic": "impressive vs impressed",
+   "wrong": "The hotel was very impressed.",
+   "answer": "The hotel was very impressive.",
+   "accept": [],
+   "distractors": [
+    "The hotel was very impress.",
+    "The hotel very impressive.",
+    "The hotel was very impression."
+   ],
+   "ko": "그 호텔은 아주 인상적이었어.",
+   "tip": "감동을 주는 것 = impressive, 감동받은 사람 = impressed (TOP7 #5)",
+   "level": 1
+  },
+  {
+   "id": "r1231-02",
+   "lesson": "review-2026-12-31",
+   "type": "fix",
+   "topic": "good at + -ing",
+   "wrong": "My daughter is good swimming.",
+   "answer": "My daughter is good at swimming.",
+   "accept": [],
+   "distractors": [
+    "My daughter is good at swim.",
+    "My daughter is good to swimming.",
+    "My daughter is well at swimming."
+   ],
+   "ko": "우리 딸은 수영을 잘해.",
+   "tip": "good at + 명사/-ing: ~을 잘하는 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1231-03",
+   "lesson": "review-2026-12-31",
+   "type": "fix",
+   "topic": "permit — 허락하다",
+   "wrong": "The hotel doesn't commit smoking in the rooms.",
+   "answer": "The hotel doesn't permit smoking in the rooms.",
+   "accept": [
+    "The hotel does not permit smoking in the rooms.",
+    "The hotel doesn't allow smoking in the rooms."
+   ],
+   "distractors": [
+    "The hotel doesn't permits smoking in the rooms.",
+    "The hotel isn't permit smoking in the rooms.",
+    "The hotel doesn't permit to smoking in the rooms."
+   ],
+   "ko": "그 호텔은 객실 내 흡연을 허용하지 않아.",
+   "tip": "허락하다 = permit (commit ✕) · permit + -ing",
+   "level": 1
+  },
+  {
+   "id": "r1231-04",
+   "lesson": "review-2026-12-31",
+   "type": "fix",
+   "topic": "receive + 물건 + from + 사람",
+   "wrong": "I didn't receive the human resource team yet.",
+   "answer": "I haven't received the guide from the HR team yet.",
+   "accept": [
+    "I have not received the guide from the HR team yet.",
+    "I didn't receive the guide from the HR team yet."
+   ],
+   "distractors": [
+    "I haven't received the guide the HR team yet.",
+    "I haven't receive the guide from the HR team yet.",
+    "I haven't received the guide to the HR team yet."
+   ],
+   "ko": "아직 인사팀에서 안내를 못 받았어.",
+   "tip": "받은 물건(the guide)을 먼저, 보낸 쪽은 from + 사람 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1231-05",
+   "lesson": "review-2026-12-31",
+   "type": "pattern",
+   "topic": "It's a hassle to + 동사원형 — ~하는 것은 번거롭다",
+   "sentence": "It's a hassle {{to pack}} for a family trip.",
+   "accept": [],
+   "ko": "가족 여행 짐을 싸는 건 번거로워.",
+   "tip": "It's a hassle 뒤에는 to + 동사원형 · pack: 짐을 싸다",
+   "level": 1
+  },
+  {
+   "id": "r1231-06",
+   "lesson": "review-2026-12-31",
+   "type": "pattern",
+   "topic": "My goal is to + 동사원형",
+   "sentence": "My goal for next year is {{to write}} a paper about the golf industry.",
+   "accept": [
+    "writing"
+   ],
+   "ko": "내년 목표는 골프 산업에 관한 논문을 쓰는 거야.",
+   "tip": "오늘의 문장 · My goal is to + 동사원형: 내 목표는 ~하는 것",
+   "level": 1
+  },
+  {
+   "id": "r1231-07",
+   "lesson": "review-2026-12-31",
+   "type": "pattern",
+   "topic": "과거시제 (read)",
+   "sentence": "I {{read}} fifty-six books this year.",
+   "accept": [
+    "have read",
+    "'ve read"
+   ],
+   "ko": "올해 책을 56권 읽었어.",
+   "tip": "read의 과거형도 read(발음은 '레드') (TOP7 #3)",
+   "level": 1
+  },
+  {
+   "id": "r1231-08",
+   "lesson": "review-2026-12-31",
+   "type": "pattern",
+   "topic": "good at + 명사",
+   "sentence": "Claude is very good {{at}} analysis.",
+   "accept": [],
+   "ko": "Claude는 분석을 아주 잘해.",
+   "tip": "good at + 명사: ~을 잘하는 (TOP7 #2)",
+   "level": 1
+  },
+  {
+   "id": "r1231-09",
+   "lesson": "review-2026-12-31",
+   "type": "cloze",
+   "topic": "find out (that) — 알고 보니 ~였다",
+   "sentence": "I {{found out}} that writing reviews was actually good for me.",
+   "accept": [
+    "discovered",
+    "realized",
+    "learned"
+   ],
+   "ko": "알고 보니 리뷰 쓰기가 실제로 나한테 도움이 됐어.",
+   "tip": "I found out (that) ~: 알고 보니 ~였다",
+   "level": 1
+  },
+  {
+   "id": "r1231-10",
+   "lesson": "review-2026-12-31",
+   "type": "cloze",
+   "topic": "publish — 출판하다",
+   "sentence": "Tolkien's son {{published}} the book after his father died.",
+   "accept": [],
+   "ko": "톨킨의 아들은 아버지가 돌아가신 뒤 그 책을 출판했어.",
+   "tip": "책을 내다 = publish (release ✕)",
+   "level": 1
+  },
+  {
+   "id": "r1231-11",
+   "lesson": "review-2026-12-31",
+   "type": "cloze",
+   "topic": "end up in — 결국 ~로 가게 되다",
+   "sentence": "Most of my old notes {{end up in}} the trash.",
+   "accept": [],
+   "ko": "내 오래된 메모는 대부분 결국 쓰레기통으로 가.",
+   "tip": "end up in + 장소: 결국 ~로 가게 되다",
+   "level": 2
+  },
+  {
+   "id": "r1231-12",
+   "lesson": "review-2026-12-31",
+   "type": "cloze",
+   "topic": "get rid of — 없애다, 처리하다",
+   "sentence": "I need to {{get rid of}} my old golf shoes.",
+   "accept": [
+    "throw away",
+    "throw out"
+   ],
+   "ko": "오래된 골프화를 처분해야 해.",
+   "tip": "get rid of: ~을 없애다, 처리하다",
+   "level": 2
+  },
+  {
+   "id": "r1231-13",
+   "lesson": "review-2026-12-31",
+   "type": "cloze",
+   "topic": "greener — 더 친환경적인",
+   "sentence": "Taking the subway is {{greener}} than driving.",
+   "accept": [
+    "more eco-friendly",
+    "more environmentally friendly"
+   ],
+   "ko": "지하철을 타는 게 운전하는 것보다 더 친환경적이야.",
+   "tip": "green(친환경적인)의 비교급 = greener",
+   "level": 3
+  },
+  {
+   "id": "r1231-14",
+   "lesson": "review-2026-12-31",
+   "type": "cloze",
+   "topic": "litter — 쓰레기를 함부로 버리다",
+   "sentence": "Please don't {{litter}} on the golf course.",
+   "accept": [],
+   "ko": "골프장에 쓰레기를 함부로 버리지 마세요.",
+   "tip": "litter: (공공장소에) 쓰레기를 함부로 버리다",
+   "level": 3
   }
  ]
 }
