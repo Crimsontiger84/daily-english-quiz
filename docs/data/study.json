@@ -1,6 +1,6 @@
 {
  "source": "Aartie 수업 PDF + 수업 분석 노트 + AI 복습 학습지 (규칙: docs/specs/data_rules.md)",
- "syncedAt": "2026-12-31",
+ "syncedAt": "2027-01-01",
  "lessons": [
   {
    "id": "2026-11-04",
@@ -555,6 +555,18 @@
     "impressive vs impressed (TOP7 #5) · good at (TOP7 #2)",
     "permit · publish · receive A from B",
     "기사 어휘: end up in · get rid of · greener · litter"
+   ]
+  },
+  {
+   "id": "review-2027-01-01",
+   "title": "AI 복습 학습지 1/1",
+   "kind": "review",
+   "fileId": "1P6PEvyvuwEowZWSOjASEqNVEQHx3dBdr",
+   "topics": [
+    "12/29 수업 복습 2: didn't help (TOP7 #3) · can't + 동사 · good vs well · 복수 -s",
+    "more and more · motivate + 사람 + to",
+    "기사 어휘: landfill · litter · greener",
+    "The Museum of My Life (2026 회고 · 2027 계획)"
    ]
   }
  ],
@@ -12001,7 +12013,7 @@
   },
   {
    "id": "m1229-10",
-   "lesson": "2026-12-29",
+   "lesson": "review-2027-01-01",
    "type": "fix",
    "topic": "과거 부정 didn't + 동사원형",
    "wrong": "It can't help me, because it's for beginners.",
@@ -12208,13 +12220,317 @@
   },
   {
    "id": "r1231-14",
-   "lesson": "review-2026-12-31",
+   "lesson": "review-2027-01-01",
    "type": "cloze",
    "topic": "litter — 쓰레기를 함부로 버리다",
    "sentence": "Please don't {{litter}} on the golf course.",
    "accept": [],
    "ko": "골프장에 쓰레기를 함부로 버리지 마세요.",
    "tip": "litter: (공공장소에) 쓰레기를 함부로 버리다",
+   "level": 3
+  },
+  {
+   "id": "r0101-01",
+   "lesson": "review-2027-01-01",
+   "type": "fix",
+   "topic": "과거 부정 didn't + 동사원형",
+   "wrong": "I took some medicine, but it can't help.",
+   "answer": "I took some medicine, but it didn't help.",
+   "accept": [
+    "I took some medicine, but it did not help."
+   ],
+   "distractors": [
+    "I took some medicine, but it didn't helped.",
+    "I took some medicine, but it wasn't help.",
+    "I took some medicine, but it not helped."
+   ],
+   "ko": "약을 먹었는데 효과가 없었어.",
+   "tip": "이미 먹은 약의 결과 → 과거 didn't + 동사원형 (TOP7 #3)",
+   "level": 1
+  },
+  {
+   "id": "r0101-02",
+   "lesson": "review-2027-01-01",
+   "type": "fix",
+   "topic": "과거 부정 didn't + 동사원형",
+   "wrong": "I watched the video twice, but it can't help me.",
+   "answer": "I watched the video twice, but it didn't help me.",
+   "accept": [
+    "I watched the video twice, but it did not help me."
+   ],
+   "distractors": [
+    "I watched the video twice, but it didn't helped me.",
+    "I watched the video twice, but it wasn't help me.",
+    "I watched the video twice, but it didn't help to me."
+   ],
+   "ko": "그 영상을 두 번 봤는데 도움이 안 됐어.",
+   "tip": "이미 본 영상의 결과 → 과거 didn't + 동사원형 (TOP7 #3)",
+   "level": 1
+  },
+  {
+   "id": "r0101-03",
+   "lesson": "review-2027-01-01",
+   "type": "fix",
+   "topic": "can't + 동사원형",
+   "wrong": "Maybe we can't the class next week.",
+   "answer": "Maybe we can't have the class next week.",
+   "accept": [
+    "Maybe we cannot have the class next week.",
+    "Maybe we can't have class next week."
+   ],
+   "distractors": [
+    "Maybe we can't having the class next week.",
+    "Maybe we can't to have the class next week.",
+    "Maybe we don't can have the class next week."
+   ],
+   "ko": "다음 주에는 수업을 못 할지도 몰라.",
+   "tip": "can't 뒤에는 반드시 동사원형 · 수업을 하다 = have the class",
+   "level": 1
+  },
+  {
+   "id": "r0101-04",
+   "lesson": "review-2027-01-01",
+   "type": "fix",
+   "topic": "can't + 동사원형",
+   "wrong": "We can't dinner outside, because it's raining.",
+   "answer": "We can't have dinner outside, because it's raining.",
+   "accept": [
+    "We cannot have dinner outside, because it's raining.",
+    "We can't eat dinner outside, because it's raining."
+   ],
+   "distractors": [
+    "We can't having dinner outside, because it's raining.",
+    "We can't to have dinner outside, because it's raining.",
+    "We can't had dinner outside, because it's raining."
+   ],
+   "ko": "비가 와서 밖에서 저녁을 먹을 수 없어.",
+   "tip": "can't 뒤에는 반드시 동사원형 · 저녁을 먹다 = have dinner",
+   "level": 1
+  },
+  {
+   "id": "r0101-05",
+   "lesson": "review-2027-01-01",
+   "type": "fix",
+   "topic": "can't + 동사원형",
+   "wrong": "We can't the meeting today.",
+   "answer": "We can't have the meeting today.",
+   "accept": [
+    "We cannot have the meeting today."
+   ],
+   "distractors": [
+    "We can't having the meeting today.",
+    "We can't to have the meeting today.",
+    "We aren't can have the meeting today."
+   ],
+   "ko": "오늘은 회의를 할 수 없어.",
+   "tip": "can't 뒤에는 반드시 동사원형 · 회의를 하다 = have the meeting",
+   "level": 1
+  },
+  {
+   "id": "r0101-06",
+   "lesson": "review-2027-01-01",
+   "type": "fix",
+   "topic": "good vs well",
+   "wrong": "Gemini can design good.",
+   "answer": "Gemini can design well.",
+   "accept": [],
+   "distractors": [
+    "Gemini can design goodly.",
+    "Gemini can designs well.",
+    "Gemini can well design."
+   ],
+   "ko": "Gemini는 디자인을 잘할 수 있어.",
+   "tip": "good + 명사(a good design) · 동사 + well",
+   "level": 1
+  },
+  {
+   "id": "r0101-07",
+   "lesson": "review-2027-01-01",
+   "type": "fix",
+   "topic": "good vs well",
+   "wrong": "My daughter can swim really good.",
+   "answer": "My daughter can swim really well.",
+   "accept": [
+    "My daughter can swim very well."
+   ],
+   "distractors": [
+    "My daughter can swim real good.",
+    "My daughter can swims really well.",
+    "My daughter can really well swim."
+   ],
+   "ko": "우리 딸은 수영을 정말 잘해.",
+   "tip": "동사(swim)를 꾸밀 때는 well · good은 명사 앞에",
+   "level": 1
+  },
+  {
+   "id": "r0101-08",
+   "lesson": "review-2027-01-01",
+   "type": "fix",
+   "topic": "start + -ing — 무엇을 시작했는지 정확히",
+   "wrong": "I started to read the book maybe three years ago.",
+   "answer": "I started writing book reviews about three years ago.",
+   "accept": [
+    "I started to write book reviews about three years ago."
+   ],
+   "distractors": [
+    "I started write book reviews about three years ago.",
+    "I start writing book reviews about three years ago.",
+    "I started writing book reviews before about three years."
+   ],
+   "ko": "나는 3년 전쯤 독서 리뷰를 쓰기 시작했어.",
+   "tip": "책은 전부터 읽었으니 시작한 일(writing book reviews)을 정확히 말하기 · ~ 전 = 기간 + ago",
+   "level": 1
+  },
+  {
+   "id": "r0101-09",
+   "lesson": "review-2027-01-01",
+   "type": "fix",
+   "topic": "복수 -s",
+   "wrong": "Just three story.",
+   "answer": "There are just three stories.",
+   "accept": [
+    "There are only three stories."
+   ],
+   "distractors": [
+    "There are just three story.",
+    "There is just three stories.",
+    "There are just three storys."
+   ],
+   "ko": "이야기가 딱 세 개 있어.",
+   "tip": "둘 이상이면 복수형 (story → stories) · There are + 복수",
+   "level": 1
+  },
+  {
+   "id": "r0101-10",
+   "lesson": "review-2027-01-01",
+   "type": "fix",
+   "topic": "복수 -s",
+   "wrong": "We have three place to visit today.",
+   "answer": "We have three places to visit today.",
+   "accept": [],
+   "distractors": [
+    "We have three placed to visit today.",
+    "We have three places to visiting today.",
+    "We has three places to visit today."
+   ],
+   "ko": "오늘 가 볼 곳이 세 군데 있어.",
+   "tip": "둘 이상이면 명사에 -s · 명사 + to + 동사원형: ~할 …",
+   "level": 1
+  },
+  {
+   "id": "r0101-11",
+   "lesson": "review-2027-01-01",
+   "type": "pattern",
+   "topic": "good vs well",
+   "sentence": "My boss speaks English very {{well}}.",
+   "accept": [],
+   "ko": "우리 상사는 영어를 아주 잘해.",
+   "tip": "어떻게 말하는지(동사)를 꾸미므로 well (good ✕)",
+   "level": 1
+  },
+  {
+   "id": "r0101-12",
+   "lesson": "review-2027-01-01",
+   "type": "pattern",
+   "topic": "motivate + 사람 + to + 동사원형",
+   "sentence": "My friend's book motivated me {{to write}} my own.",
+   "accept": [],
+   "ko": "친구의 책이 나도 내 책을 쓰도록 동기를 줬어.",
+   "tip": "motivate + 사람 + to + 동사원형: ~하도록 동기를 주다",
+   "level": 1
+  },
+  {
+   "id": "r0101-13",
+   "lesson": "review-2027-01-01",
+   "type": "pattern",
+   "topic": "learn how to + 동사원형",
+   "sentence": "Last year, I learned {{how to build}} a website with AI.",
+   "accept": [
+    "how to make",
+    "how to create",
+    "to build"
+   ],
+   "ko": "작년에 AI로 웹사이트 만드는 법을 배웠어.",
+   "tip": "learn how to + 동사원형: ~하는 법을 배우다",
+   "level": 1
+  },
+  {
+   "id": "r0101-14",
+   "lesson": "review-2027-01-01",
+   "type": "pattern",
+   "topic": "My goal is to + 동사원형",
+   "sentence": "My one big goal for 2027 is {{to finish}} my paper.",
+   "accept": [
+    "finishing",
+    "to complete"
+   ],
+   "ko": "2027년의 가장 큰 목표는 논문을 끝내는 거야.",
+   "tip": "My goal is to + 동사원형: 내 목표는 ~하는 것",
+   "level": 1
+  },
+  {
+   "id": "r0101-15",
+   "lesson": "review-2027-01-01",
+   "type": "cloze",
+   "topic": "more and more + 명사 — 점점 더 많은",
+   "sentence": "I'm reading {{more and more}} books every year.",
+   "accept": [],
+   "ko": "해마다 점점 더 많은 책을 읽고 있어.",
+   "tip": "more and more + 명사: 점점 더 많은",
+   "level": 1
+  },
+  {
+   "id": "r0101-16",
+   "lesson": "review-2027-01-01",
+   "type": "cloze",
+   "topic": "by myself — 혼자서",
+   "sentence": "This year, I'd like to take a trip {{by myself}}.",
+   "accept": [
+    "alone",
+    "on my own"
+   ],
+   "ko": "올해는 혼자 여행을 가 보고 싶어.",
+   "tip": "by myself: 혼자서 · take a trip: 여행을 가다",
+   "level": 1
+  },
+  {
+   "id": "r0101-17",
+   "lesson": "review-2027-01-01",
+   "type": "cloze",
+   "topic": "unforgettable — 잊지 못할",
+   "sentence": "My most {{unforgettable}} moment of 2026 was glamping with my family.",
+   "accept": [
+    "memorable"
+   ],
+   "ko": "2026년에 가장 잊지 못할 순간은 가족과 글램핑한 거야.",
+   "tip": "unforgettable: 잊지 못할 · My most unforgettable moment was ~",
+   "level": 2
+  },
+  {
+   "id": "r0101-18",
+   "lesson": "review-2027-01-01",
+   "type": "cloze",
+   "topic": "even better than — ~보다 훨씬 더 좋은",
+   "sentence": "Let's make this year {{even better}} than last year.",
+   "accept": [
+    "much better",
+    "far better"
+   ],
+   "ko": "올해를 작년보다 훨씬 더 좋은 해로 만들자.",
+   "tip": "오늘의 문장 · even + 비교급: 훨씬 더 ~한",
+   "level": 2
+  },
+  {
+   "id": "r0101-19",
+   "lesson": "review-2027-01-01",
+   "type": "cloze",
+   "topic": "landfill — 쓰레기 매립지",
+   "sentence": "A lot of plastic bottles end up in {{landfills}}.",
+   "accept": [
+    "landfill"
+   ],
+   "ko": "많은 플라스틱병이 결국 쓰레기 매립지로 가.",
+   "tip": "landfill: 쓰레기 매립지 · end up in + 장소: 결국 ~로 가게 되다",
    "level": 3
   }
  ]
